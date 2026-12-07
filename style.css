@@ -780,3 +780,7 @@ body[data-screen="slides"] .container { max-width: 1320px; }
 .how-steps { margin: 8px 0 0; padding-left: 1.7em; }
 .how-steps li { margin: 4px 0 8px; padding-left: 4px; }
 .how-steps li::marker { font-weight: 800; color: var(--pd); }
+/* steps inside a note, a reminder, the answer key, her boxes (12/6: never a paragraph) */
+.fb-why .how-steps, .reminder .how-steps, .kq-note .how-steps, .kq-reminder .how-steps, .t-student-why .how-steps { margin: 4px 0 0; }
+.reminder .how-steps li, .kq-note .how-steps li, .kq-reminder .how-steps li, .t-student-why .how-steps li { margin: 2px 0 4px; }
+.how-steps .step-line { display: block; }

@@ -124,6 +124,8 @@
     pieces.forEach((pc, i) => { if (pc[1] !== null) lastSaid = i; });
     return pieces.map((pc, i) => (pc[1] === null ? pc[0] : wordSpan(pc[0], pc[1], stop && i === lastSaid))).join('');
   }
+  // Every explanation step by step, never a paragraph (Marcos 12/6: "all explanations should never be in paragragh form, step
+  // by step should be the format"): How to solve it, the notes, lesson feedback, reminders, the answer key, her boxes.
   // "How to solve it" as numbered steps (Marcos 12/6: "the explanation is super long. maybe package it differently. looks too
   // long paragraph"): the SAME words (so Ava's recordings still fit), cut where a new step starts — change a mixed number to an
   // improper fraction, write a whole number over 1, multiply, the mixed number, the answer. A sentence that finishes the step
@@ -136,7 +138,9 @@
   }
   const explainHTML = (text, say = true) => {
     const st = explainSteps(text), one = s => (say ? sayHTML(s) : mathHTML(s));
-    return st.length < 2 ? one(text) : `<ol class="how-steps">${st.map(s => `<li>${one(s)}</li>`).join('')}</ol>`;
+    // inside a step, each sentence on its own line ("Change …" / "Multiply the denominator times …" / "Then add …" / "So …")
+    const lines = s => s.split(/(?<=\.)\s+(?=[A-Z{"])/).map(x => `<span class="step-line">${one(x)}</span>`).join(' ');
+    return st.length < 2 ? one(text) : `<ol class="how-steps">${st.map(s => `<li>${lines(s)}</li>`).join('')}</ol>`;
   };
   const linesSayHTML = str => String(str).split('\n').map(l => `<div class="line">${sayHTML(l)}</div>`).join('');
 
@@ -425,7 +429,7 @@
   }
   // the question box: every part, then the question it asks
   const stemHTML = it => `${it.parts.map(partHTML).join('')}${it.ask ? `<p class="ask">${sayHTML(it.ask)}</p>` : ''}`;
-  const reminderHTML = it => `${sayBtn('Read the reminder')}<span class="reminder-text"><span aria-hidden="true">💡</span> <b>${wordSpan('Reminder:', 'Reminder:')}</b> ${sayHTML(it.hint)}</span>`;
+  const reminderHTML = it => `${sayBtn('Read the reminder')}<div class="reminder-text"><span aria-hidden="true">💡</span> <b>${wordSpan('Reminder:', 'Reminder:')}</b> ${explainHTML(it.hint)}</div>`;   // 2+ sentences = steps (12/6)
 
   // the feedback box for one answer: right, a wrong choice, a typed answer that matches a trap, or another wrong answer
   function whyOf(it, ok, picked) {
@@ -479,7 +483,7 @@
           : `<div class="fb-answer">${sayHTML(`The answer is ${keyShow(it)}.`)} ${sayHTML(it.form === 'frac' ? 'Any fraction equal to it is right too.' : 'An equal fraction is right too.')}</div>`;
     return `
       <div class="fb-head"><span>${ok ? '✅' : '❌'} ${sayHTML(ok ? 'Correct!' : 'Not quite.')}</span>${sayBtn('Read the feedback')}</div>
-      ${why ? `<p class="fb-why">${sayHTML(why)}</p>` : ''}
+      ${why ? `<div class="fb-why">${explainHTML(why)}</div>` : ''}
       ${answerLine}
       <div class="fb-explain"><b>${sayHTML('How to solve it:', false)}</b> ${explainHTML(it.explain)}</div>`;
   }
@@ -820,8 +824,8 @@
       <ol class="lesson-lines">${L.card.lines.map(l => `<li>${sayHTML(l)}</li>`).join('')}</ol></div>`;
   const lessonStemHTML = st => `${(st.parts || []).map(partHTML).join('')}<p class="ask">${sayHTML(st.q)}</p>`;
   const lessonFeedbackHTML = (st, i) => (i === st.answer
-    ? `<div class="fb-head"><span>✅ ${sayHTML('Yes!')}</span>${sayBtn('Read the feedback')}</div><p class="fb-why">${sayHTML(st.yes)}</p>`
-    : `<div class="fb-head"><span>🔁 ${sayHTML('Look again.')}</span>${sayBtn('Read the feedback')}</div><p class="fb-why">${sayHTML(st.notes[i])} ${sayHTML('Try again.')}</p>`);
+    ? `<div class="fb-head"><span>✅ ${sayHTML('Yes!')}</span>${sayBtn('Read the feedback')}</div><div class="fb-why">${explainHTML(st.yes)}</div>`
+    : `<div class="fb-head"><span>🔁 ${sayHTML('Look again.')}</span>${sayBtn('Read the feedback')}</div><div class="fb-why">${explainHTML(`${st.notes[i]} Try again.`)}</div>`);
   function renderLesson() {
     const L = lessonAt(state.set, state.lesson.at), k = state.lesson.k;
     document.body.dataset.lesson = `${L.at}:${k}`;   // which lesson and step is showing (the site tests read it)
@@ -1671,7 +1675,7 @@
     const head = `<b>${esc(d.name)}</b> · ${esc(setLabel(d.r.set))} · ${right ? '✓ right' : '✗ missed'}`;
     if (p == null) return `<div class="t-student"><p>${head} · no answer saved for this question.</p></div>`;
     const why = whyOf(it, right, p);
-    const saw = right ? 'Correct!' : `Not quite. ${why ? mathHTML(why) : 'Then the right answer and how to solve it.'}`;
+    const saw = right ? 'Correct!' : `Not quite. ${why ? explainHTML(why, false) : 'Then the right answer and how to solve it.'}`;
     return `<div class="t-student ${right ? 'ok' : 'no'}"><p>${head}</p>
       <div class="t-student-pick"><span class="t-tag">Picked:</span> ${pickHTML(it, p)}</div>
       <div class="t-student-key"><span class="t-tag">Right answer:</span> ${rightHTML(it)}</div>
@@ -2307,17 +2311,17 @@
           <span class="letter">${LETTERS[c]}</span>
           <div class="kq-body">${linesHTML(ch.t)}${isRight(c)
             ? '<div class="kq-note ok">✓ Correct answer</div>'
-            : (ch.why ? `<div class="kq-note"><b>Why it's wrong:</b> ${mathHTML(ch.why)}</div>` : '')}</div>
+            : (ch.why ? `<div class="kq-note"><b>Why it's wrong:</b> ${explainHTML(ch.why, false)}</div>` : '')}</div>
         </div>`).join('')}</div>`
       : it.type === 'table'
         ? `<div class="kq-entry"><span class="kq-entry-label">Answer</span> ${tablePickHTML(it, it.rows.map(r => r.a))}</div>`
         : `<div class="kq-entry"><span class="kq-entry-label">Answer</span> ${mathHTML(keyText(it))}${it.form === 'whole' ? '' : it.type === 'equation' ? ' <span class="key-note">(the same numbers in either order, or equal numbers, count)</span>' : ' <span class="key-note">(any equal number counts)</span>'}</div>
-        ${(it.traps || []).map(t => `<div class="kq-note"><b>Common wrong answer</b> ${mathHTML(numShow(t.v))}: ${mathHTML(t.why)}</div>`).join('')}`;
+        ${(it.traps || []).map(t => `<div class="kq-note"><b>Common wrong answer</b> ${mathHTML(numShow(t.v))}: ${explainHTML(t.why, false)}</div>`).join('')}`;
     return `<article class="kq">
       <header class="kq-head"><span class="item-num">${i + 1}</span><span class="kq-skill">${esc(SKILL_NAMES[it.skill])}</span>
         <span class="kq-type">${it.type === 'mc' ? 'Multiple choice' : it.type === 'multi' ? 'Select all' : it.type === 'equation' ? 'Write an equation' : it.type === 'table' ? 'Table: more, less, or equal' : 'Type-in'}</span></header>
       <div class="stem">${it.parts.map(partHTML).join('')}${it.ask ? `<p class="ask">${mathHTML(it.ask)}</p>` : ''}</div>
-      ${it.hint ? `<div class="kq-reminder"><span aria-hidden="true">💡</span> <b>Reminder students hear:</b> ${mathHTML(it.hint)}</div>` : ''}
+      ${it.hint ? `<div class="kq-reminder"><span aria-hidden="true">💡</span> <b>Reminder students hear:</b> ${explainHTML(it.hint, false)}</div>` : ''}
       ${answer}
       <div class="kq-explain"><b>How to solve it:</b> ${explainHTML(it.explain, false)}</div>
       ${followKeyHTML(it)}
