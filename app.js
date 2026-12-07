@@ -124,6 +124,20 @@
     pieces.forEach((pc, i) => { if (pc[1] !== null) lastSaid = i; });
     return pieces.map((pc, i) => (pc[1] === null ? pc[0] : wordSpan(pc[0], pc[1], stop && i === lastSaid))).join('');
   }
+  // "How to solve it" as numbered steps (Marcos 12/6: "the explanation is super long. maybe package it differently. looks too
+  // long paragraph"): the SAME words (so Ava's recordings still fit), cut where a new step starts — change a mixed number to an
+  // improper fraction, write a whole number over 1, multiply, the mixed number, the answer. A sentence that finishes the step
+  // before it stays with it ("Then add the numerator", "So 4 1/5 = 21/5.", "Multiply the denominators", "The product is").
+  const STEP_GOES_ON = /^(Multiply the denominator times|Then add the numerator|So \{[^}]+\} = \{[^}]+\}\.$|Multiply the denominators|The product is|In simplest form)/;
+  function explainSteps(text) {
+    const steps = [];
+    String(text).split(/(?<=\.)\s+(?=[A-Z{"])/).forEach(s => { if (steps.length && STEP_GOES_ON.test(s)) steps[steps.length - 1] += ` ${s}`; else steps.push(s); });
+    return steps;
+  }
+  const explainHTML = (text, say = true) => {
+    const st = explainSteps(text), one = s => (say ? sayHTML(s) : mathHTML(s));
+    return st.length < 2 ? one(text) : `<ol class="how-steps">${st.map(s => `<li>${one(s)}</li>`).join('')}</ol>`;
+  };
   const linesSayHTML = str => String(str).split('\n').map(l => `<div class="line">${sayHTML(l)}</div>`).join('');
 
   // The words a box says, in order, and where each span's words start in that text
@@ -467,7 +481,7 @@
       <div class="fb-head"><span>${ok ? '✅' : '❌'} ${sayHTML(ok ? 'Correct!' : 'Not quite.')}</span>${sayBtn('Read the feedback')}</div>
       ${why ? `<p class="fb-why">${sayHTML(why)}</p>` : ''}
       ${answerLine}
-      <div class="fb-explain"><b>${sayHTML('How to solve it:', false)}</b> ${sayHTML(it.explain)}</div>`;
+      <div class="fb-explain"><b>${sayHTML('How to solve it:', false)}</b> ${explainHTML(it.explain)}</div>`;
   }
 
   // a one-line summary for the results list and the answer key
@@ -2305,7 +2319,7 @@
       <div class="stem">${it.parts.map(partHTML).join('')}${it.ask ? `<p class="ask">${mathHTML(it.ask)}</p>` : ''}</div>
       ${it.hint ? `<div class="kq-reminder"><span aria-hidden="true">💡</span> <b>Reminder students hear:</b> ${mathHTML(it.hint)}</div>` : ''}
       ${answer}
-      <div class="kq-explain"><b>How to solve it:</b> ${mathHTML(it.explain)}</div>
+      <div class="kq-explain"><b>How to solve it:</b> ${explainHTML(it.explain, false)}</div>
       ${followKeyHTML(it)}
     </article>`;
   }

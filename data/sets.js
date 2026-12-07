@@ -109,7 +109,7 @@ window.SETS = {
     },
     {
      "t": "{1 2/3} × {1 1/4} = {2 11/12}",
-     "why": "That answer is {1 2/3} + {1 1/4}. \"Times as far\" means multiply, not add."
+     "why": "That equation's answer, {2 11/12}, is {1 2/3} + {1 1/4}: it adds. \"Times as far\" means multiply, not add."
     },
     {
      "t": "{3/3} × {5/4} = {15/12}",
@@ -752,7 +752,7 @@ window.SETS = {
     },
     {
      "t": "{1 1/2} × {2 1/4} = {3 3/4}",
-     "why": "That answer is {1 1/2} + {2 1/4}. \"Times as much\" means multiply, not add."
+     "why": "That equation's answer, {3 3/4}, is {1 1/2} + {2 1/4}: it adds. \"Times as much\" means multiply, not add."
     },
     {
      "t": "{1 1/2} × {2 1/4} = {2 1/8}",
@@ -1388,7 +1388,7 @@ window.SETS = {
     },
     {
      "t": "{1 1/4} × {1 1/5} = {2 9/20}",
-     "why": "That answer is {1 1/4} + {1 1/5}. \"Times as long\" means multiply, not add."
+     "why": "That equation's answer, {2 9/20}, is {1 1/4} + {1 1/5}: it adds. \"Times as long\" means multiply, not add."
     }
    ],
    "answer": [
@@ -2010,7 +2010,7 @@ window.SETS = {
    "choices": [
     {
      "t": "{1 1/3} × {3 1/2} = {4 5/6}",
-     "why": "That answer is {1 1/3} + {3 1/2}. \"Times as long\" means multiply, not add."
+     "why": "That equation's answer, {4 5/6}, is {1 1/3} + {3 1/2}: it adds. \"Times as long\" means multiply, not add."
     },
     {
      "t": "{1 1/3} × {3 1/2} = {4 2/3}"
@@ -2644,7 +2644,7 @@ window.SETS = {
    "choices": [
     {
      "t": "{1 3/5} × {1 2/3} = {3 4/15}",
-     "why": "That answer is {1 3/5} + {1 2/3}. \"Times as much\" means multiply, not add."
+     "why": "That equation's answer, {3 4/15}, is {1 3/5} + {1 2/3}: it adds. \"Times as much\" means multiply, not add."
     },
     {
      "t": "{1 3/5} × {1 2/3} = {1 2/5}",
@@ -3271,7 +3271,7 @@ window.SETS = {
     },
     {
      "t": "{1 1/4} × {2 2/3} = {3 11/12}",
-     "why": "That answer is {1 1/4} + {2 2/3}. \"Times as tall\" means multiply, not add."
+     "why": "That equation's answer, {3 11/12}, is {1 1/4} + {2 2/3}: it adds. \"Times as tall\" means multiply, not add."
     },
     {
      "t": "{5/4} × {8/3} = {40/12}"
@@ -3892,7 +3892,7 @@ window.SETS = {
     },
     {
      "t": "{1 7/8} × {1 1/2} = {3 3/8}",
-     "why": "That answer is {1 7/8} + {1 1/2}. \"Times as long\" means multiply, not add."
+     "why": "That equation's answer, {3 3/8}, is {1 7/8} + {1 1/2}: it adds. \"Times as long\" means multiply, not add."
     },
     {
      "t": "{1 7/8} × {1 1/2} = {2 13/16}"
@@ -4504,7 +4504,7 @@ window.SETS = {
    "choices": [
     {
      "t": "{1 1/4} × {1 4/5} = {3 1/20}",
-     "why": "That answer is {1 1/4} + {1 4/5}. \"Times as tall\" means multiply, not add."
+     "why": "That equation's answer, {3 1/20}, is {1 1/4} + {1 4/5}: it adds. \"Times as tall\" means multiply, not add."
     },
     {
      "t": "{1 1/4} × {1 4/5} = {2 1/4}"
@@ -5215,7 +5215,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{1 1/3} × {1 2/3} = 3",
-      "why": "That answer is {1 1/3} + {1 2/3}. \"Times as much\" means multiply, not add."
+      "why": "That equation's answer, 3, is {1 1/3} + {1 2/3}: it adds. \"Times as much\" means multiply, not add."
      },
      {
       "t": "{1 1/3} × {1 2/3} = {2 2/9}"
@@ -5269,7 +5269,7 @@ window.FOLLOW = {
      },
      {
       "t": "{1 1/2} × {2 1/3} = {3 5/6}",
-      "why": "That answer is {1 1/2} + {2 1/3}. \"Times as long\" means multiply, not add."
+      "why": "That equation's answer, {3 5/6}, is {1 1/2} + {2 1/3}: it adds. \"Times as long\" means multiply, not add."
      },
      {
       "t": "{1 1/2} × {2 1/3} = {3 1/2}"
@@ -6513,7 +6513,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{1 1/3} × {1 1/4} = {2 7/12}",
-      "why": "That answer is {1 1/3} + {1 1/4}. \"Times as long\" means multiply, not add."
+      "why": "That equation's answer, {2 7/12}, is {1 1/3} + {1 1/4}: it adds. \"Times as long\" means multiply, not add."
      },
      {
       "t": "{1 1/3} × {1 1/4} = {1 2/3}"
@@ -6566,7 +6566,7 @@ window.FOLLOW = {
      },
      {
       "t": "{1 1/2} × {1 3/4} = {3 1/4}",
-      "why": "That answer is {1 1/2} + {1 3/4}. \"Times as much\" means multiply, not add."
+      "why": "That equation's answer, {3 1/4}, is {1 1/2} + {1 3/4}: it adds. \"Times as much\" means multiply, not add."
      },
      {
       "t": "{2/2} × {7/4} = {14/8}",
@@ -7817,7 +7817,7 @@ window.FOLLOW = {
      },
      {
       "t": "{2 1/2} × {1 1/3} = {3 5/6}",
-      "why": "That answer is {2 1/2} + {1 1/3}. \"Times as tall\" means multiply, not add."
+      "why": "That equation's answer, {3 5/6}, is {2 1/2} + {1 1/3}: it adds. \"Times as tall\" means multiply, not add."
      },
      {
       "t": "{2 1/2} × {1 1/3} = {2 1/6}",
@@ -7869,7 +7869,7 @@ window.FOLLOW = {
      },
      {
       "t": "{2 1/2} × {1 1/4} = {3 3/4}",
-      "why": "That answer is {2 1/2} + {1 1/4}. \"Times as far\" means multiply, not add."
+      "why": "That equation's answer, {3 3/4}, is {2 1/2} + {1 1/4}: it adds. \"Times as far\" means multiply, not add."
      },
      {
       "t": "{2 1/2} × {1 1/4} = {3 1/8}"
@@ -9120,7 +9120,7 @@ window.FOLLOW = {
      },
      {
       "t": "{1 1/3} × {1 1/5} = {2 8/15}",
-      "why": "That answer is {1 1/3} + {1 1/5}. \"Times as much\" means multiply, not add."
+      "why": "That equation's answer, {2 8/15}, is {1 1/3} + {1 1/5}: it adds. \"Times as much\" means multiply, not add."
      },
      {
       "t": "{4/3} × {6/5} = {24/15}"
@@ -9173,7 +9173,7 @@ window.FOLLOW = {
      },
      {
       "t": "{1 1/2} × {1 2/3} = {3 1/6}",
-      "why": "That answer is {1 1/2} + {1 2/3}. \"Times as long\" means multiply, not add."
+      "why": "That equation's answer, {3 1/6}, is {1 1/2} + {1 2/3}: it adds. \"Times as long\" means multiply, not add."
      }
     ],
     "answer": [
@@ -10413,7 +10413,7 @@ window.FOLLOW = {
      },
      {
       "t": "{2 1/2} × {3 1/2} = 6",
-      "why": "That answer is {2 1/2} + {3 1/2}. \"Times as long\" means multiply, not add."
+      "why": "That equation's answer, 6, is {2 1/2} + {3 1/2}: it adds. \"Times as long\" means multiply, not add."
      },
      {
       "t": "{2 1/2} × {3 1/2} = {6 1/4}",
@@ -10452,7 +10452,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{1 1/2} × {3 1/2} = 5",
-      "why": "That answer is {1 1/2} + {3 1/2}. \"Times as much\" means multiply, not add."
+      "why": "That equation's answer, 5, is {1 1/2} + {3 1/2}: it adds. \"Times as much\" means multiply, not add."
      },
      {
       "t": "{3/2} × {7/2} = {21/4}"
@@ -11687,7 +11687,7 @@ window.FOLLOW = {
      },
      {
       "t": "{1 5/6} × {1 1/2} = {3 1/3}",
-      "why": "That answer is {1 5/6} + {1 1/2}. \"Times as tall\" means multiply, not add."
+      "why": "That equation's answer, {3 1/3}, is {1 5/6} + {1 1/2}: it adds. \"Times as tall\" means multiply, not add."
      }
     ],
     "answer": [
@@ -11728,7 +11728,7 @@ window.FOLLOW = {
      },
      {
       "t": "{2 1/3} × {2 1/2} = {4 5/6}",
-      "why": "That answer is {2 1/3} + {2 1/2}. \"Times as far\" means multiply, not add."
+      "why": "That equation's answer, {4 5/6}, is {2 1/3} + {2 1/2}: it adds. \"Times as far\" means multiply, not add."
      },
      {
       "t": "{6/3} × {5/2} = {30/6}",

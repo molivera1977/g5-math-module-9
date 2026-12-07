@@ -723,6 +723,8 @@ body[data-screen="slides"] .container { max-width: 1320px; }
    three small boxes in one row (each a whole number and/or a fraction), narrow enough for a Chromebook. */
 .choices.multi .letter { border-radius: 6px; }
 .choices.multi .choice.picked .letter::after { content: '✓'; margin-left: 2px; font-size: .8em; }
+/* after Check, a wrong pick shows ✗, never ✓ (Marcos 12/6, a screenshot: a red B with a ✓ read as "B is right") */
+.choices.multi .choice.picked.is-wrong .letter::after { content: '✗'; }
 .eq-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; margin-top: 12px; }
 .eq-row .eq-sign { font-size: 2rem; font-weight: 800; color: var(--t); }
 .entry-eq .num-in { gap: 6px; flex-wrap: nowrap; }
@@ -774,3 +776,7 @@ body[data-screen="slides"] .container { max-width: 1320px; }
 .hp-arrow { fill: none; stroke: #ea580c; stroke-width: 3; }
 .hp-ah { fill: #ea580c; }
 .hp-note { font-size: 14px; font-weight: 800; fill: #c2410c; }
+/* "How to solve it" in numbered steps (12/6: "looks too long paragraph") */
+.how-steps { margin: 8px 0 0; padding-left: 1.7em; }
+.how-steps li { margin: 4px 0 8px; padding-left: 4px; }
+.how-steps li::marker { font-weight: 800; color: var(--pd); }
