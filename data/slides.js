@@ -2,84 +2,34 @@
 window.SLIDES = [
  {
   "skill": "area",
-  "title": "Area on a grid",
+  "title": "The area of a rectangle with fraction sides",
   "lesson": "9.1",
   "problem": [
    {
-    "p": "A rug is {1 3/4} feet long and {2 1/4} feet wide. Each small square is {1/4} foot by {1/4} foot."
+    "p": "A sticker is {3/4} inch long and {2/3} inch wide. Find the area."
    },
    {
-    "grid": {
-     "W": 7,
-     "H": 9,
-     "s": 4,
-     "wl": "1 3/4 ft",
-     "hl": "2 1/4 ft"
+    "rect": {
+     "w": "{3/4} in.",
+     "h": "{2/3} in.",
+     "wv": 0.75,
+     "hv": 0.6666666666666666
     }
    }
   ],
   "steps": [
-   "{1 3/4} feet is 7 small squares long. {2 1/4} feet is 9 small squares wide.",
-   "7 × 9 = 63. 63 small squares cover the rug.",
-   "Each small square has an area of {1/4} × {1/4} = {1/16} square foot.",
-   "63 × {1/16} = {63/16} = {3 15/16}."
+   "Area = length × width.",
+   "Multiply the numerators: 3 × 2 = 6.",
+   "Multiply the denominators: 4 × 3 = 12.",
+   "{6/12} = {1/2}."
   ],
-  "answer": "The area is {3 15/16} square feet.",
+  "answer": "The area is {1/2} square inch.",
   "check": {
-   "kind": "mm",
-   "a": [
-    1,
-    3,
-    4
-   ],
-   "b": [
-    2,
-    1,
-    4
-   ]
-  }
- },
- {
-  "skill": "area",
-  "title": "Break apart the mixed numbers",
-  "lesson": "9.1",
-  "problem": [
-   {
-    "eq": "{4 1/3} × {2 1/2} = □"
-   },
-   {
-    "parts": {
-     "a": [
-      4,
-      1,
-      3
-     ],
-     "b": [
-      2,
-      1,
-      2
-     ]
-    }
-   }
-  ],
-  "steps": [
-   "{4 1/3} = 4 + {1/3}. {2 1/2} = 2 + {1/2}.",
-   "The 4 areas: 4 × 2 = 8. 4 × {1/2} = 2. {1/3} × 2 = {2/3}. {1/3} × {1/2} = {1/6}.",
-   "Add the 4 areas: 8 + 2 + {2/3} + {1/6} = {10 5/6}."
-  ],
-  "answer": "{4 1/3} × {2 1/2} = {10 5/6}",
-  "check": {
-   "kind": "mm",
-   "a": [
-    4,
-    1,
-    3
-   ],
-   "b": [
-    2,
-    1,
-    2
-   ]
+   "kind": "ff",
+   "a": 3,
+   "b": 4,
+   "c": 2,
+   "d": 3
   }
  },
  {
@@ -89,12 +39,26 @@ window.SLIDES = [
   "problem": [
    {
     "eq": "{2 2/5} × {1 3/4} = □"
+   },
+   {
+    "imp": [
+     [
+      2,
+      2,
+      5
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ]
    }
   ],
   "steps": [
-   "Rename {2 2/5} as a fraction greater than 1: 2 × 5 + 2 = 12. So {2 2/5} = {12/5}.",
-   "Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}.",
-   "Multiply the tops: 12 × 7 = 84. Multiply the bottoms: 5 × 4 = 20.",
+   "Change {2 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 2 = 12. So {2 2/5} = {12/5}.",
+   "Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}.",
+   "Multiply the numerators: 12 × 7 = 84. Multiply the denominators: 5 × 4 = 20.",
    "{84/20} = {4 1/5}."
   ],
   "answer": "{2 2/5} × {1 3/4} = {4 1/5}",
@@ -119,11 +83,20 @@ window.SLIDES = [
   "problem": [
    {
     "eq": "{3/4} × {5 1/3} = □"
+   },
+   {
+    "imp": [
+     [
+      5,
+      1,
+      3
+     ]
+    ]
    }
   ],
   "steps": [
-   "Rename {5 1/3} as a fraction greater than 1: 5 × 3 + 1 = 16. So {5 1/3} = {16/3}.",
-   "Multiply the tops: 3 × 16 = 48. Multiply the bottoms: 4 × 3 = 12.",
+   "Change {5 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 1 = 16. So {5 1/3} = {16/3}.",
+   "Multiply the numerators: 3 × 16 = 48. Multiply the denominators: 4 × 3 = 12.",
    "{48/12} = 4."
   ],
   "answer": "{3/4} × {5 1/3} = 4",
@@ -143,12 +116,21 @@ window.SLIDES = [
   "problem": [
    {
     "eq": "5 × {2 3/8} = □"
+   },
+   {
+    "imp": [
+     [
+      2,
+      3,
+      8
+     ]
+    ]
    }
   ],
   "steps": [
    "Write 5 as {5/1}.",
-   "Rename {2 3/8} as a fraction greater than 1: 2 × 8 + 3 = 19. So {2 3/8} = {19/8}.",
-   "Multiply the tops: 5 × 19 = 95. Multiply the bottoms: 1 × 8 = 8.",
+   "Change {2 3/8} to an improper fraction. Multiply the denominator times the whole number: 8 × 2 = 16. Then add the numerator: 16 + 3 = 19. So {2 3/8} = {19/8}.",
+   "Multiply the numerators: 5 × 19 = 95. Multiply the denominators: 1 × 8 = 8.",
    "{95/8} = {11 7/8}."
   ],
   "answer": "5 × {2 3/8} = {11 7/8}",
@@ -199,13 +181,27 @@ window.SLIDES = [
      "wv": 6.25,
      "hv": 3.6666666666666665
     }
+   },
+   {
+    "imp": [
+     [
+      6,
+      1,
+      4
+     ],
+     [
+      3,
+      2,
+      3
+     ]
+    ]
    }
   ],
   "steps": [
    "Area = length × width.",
-   "Rename {6 1/4} as a fraction greater than 1: 6 × 4 + 1 = 25. So {6 1/4} = {25/4}.",
-   "Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}.",
-   "Multiply the tops: 25 × 11 = 275. Multiply the bottoms: 4 × 3 = 12.",
+   "Change {6 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 6 = 24. Then add the numerator: 24 + 1 = 25. So {6 1/4} = {25/4}.",
+   "Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}.",
+   "Multiply the numerators: 25 × 11 = 275. Multiply the denominators: 4 × 3 = 12.",
    "{275/12} = {22 11/12}."
   ],
   "answer": "The area is {22 11/12} square feet.",

@@ -29,23 +29,23 @@ window.SETS = {
    "choices": [
     {
      "t": "{6/3}",
-     "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+     "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
     },
     {
      "t": "{2/9}"
     },
     {
      "t": "{3/6}",
-     "why": "You added the tops and you added the bottoms. To find the area, multiply."
+     "why": "You added the numerators and you added the denominators. To find the area, multiply."
     },
     {
      "t": "{2/6}",
-     "why": "You added the bottoms. Multiply the bottoms too."
+     "why": "You added the denominators. Multiply the denominators too."
     }
    ],
    "answer": 1,
-   "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-   "explain": "Area = length × width = {2/3} × {1/3}. Multiply the tops: 2 × 1 = 2. Multiply the bottoms: 3 × 3 = 9. The product is {2/9}. So the area is {2/9} square unit.",
+   "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+   "explain": "Area = length × width = {2/3} × {1/3}. Multiply the numerators: 2 × 1 = 2. Multiply the denominators: 3 × 3 = 9. The product is {2/9}. So the area is {2/9} square unit.",
    "check": {
     "kind": "ff",
     "a": 2,
@@ -67,11 +67,11 @@ window.SETS = {
    "choices": [
     {
      "t": "{3 3/16}",
-     "why": "You found {1/4} of the fraction part only, and kept the 3. Rename {3 3/4} as a fraction greater than 1 first. Then multiply."
+     "why": "You found {1/4} of the fraction part only, and kept the 3. Change {3 3/4} to an improper fraction first. Then multiply."
     },
     {
      "t": "{3/4}",
-     "why": "You found {1/4} of the whole number 3 only. Use all of {3 3/4}: rename it as a fraction greater than 1."
+     "why": "You found {1/4} of the whole number 3 only. Use all of {3 3/4}: change it to an improper fraction."
     },
     {
      "t": "{15/16}"
@@ -82,8 +82,8 @@ window.SETS = {
     }
    ],
    "answer": 2,
-   "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Find {1/4} of {3 3/4}. Rename {3 3/4} as a fraction greater than 1: 3 × 4 + 3 = 15. So {3 3/4} = {15/4}. {1/4} × {15/4}: Multiply the tops: 1 × 15 = 15. Multiply the bottoms: 4 × 4 = 16. The product is {15/16}.",
+   "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Find {1/4} of {3 3/4}. Change {3 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 3 = 15. So {3 3/4} = {15/4}. {1/4} × {15/4}: Multiply the numerators: 1 × 15 = 15. Multiply the denominators: 4 × 4 = 16. The product is {15/16}.",
    "check": {
     "kind": "fm",
     "u": 1,
@@ -113,11 +113,11 @@ window.SETS = {
     },
     {
      "t": "{3/3} × {5/4} = {15/12}",
-     "why": "{1 2/3} is not {3/3}. Multiply the whole number by the bottom, then add the top: 1 × 3 + 2 = 5."
+     "why": "{1 2/3} is not {3/3}. Multiply the denominator times the whole number, then add the numerator: 3 × 1 + 2 = 5."
     },
     {
      "t": "{1 2/3} × {1 1/4} = {1 1/6}",
-     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({2/3} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({2/3} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "t": "{1 2/3} × {1 1/4} = {2 1/12}"
@@ -127,8 +127,8 @@ window.SETS = {
     0,
     4
    ],
-   "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the tops: 5 × 5 = 25. Multiply the bottoms: 3 × 4 = 12. The product is {25/12}. As a mixed number: {2 1/12}. So {5/3} × {5/4} = {25/12} and {1 2/3} × {1 1/4} = {2 1/12} both model the problem.",
+   "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the numerators: 5 × 5 = 25. Multiply the denominators: 3 × 4 = 12. The product is {25/12}. As a mixed number: {2 1/12}. So {5/3} × {5/4} = {25/12} and {1 2/3} × {1 1/4} = {2 1/12} both model the problem.",
    "check": {
     "kind": "mm",
     "a": [
@@ -167,12 +167,12 @@ window.SETS = {
     },
     {
      "t": "{9 1/2}",
-     "why": "You multiplied the whole numbers (3 × 3) and the fractions ({3/4} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (3 × 3) and the fractions ({3/4} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     }
    ],
    "answer": 0,
-   "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = length × width = {3 3/4} × {3 2/3}. Rename {3 3/4} as a fraction greater than 1: 3 × 4 + 3 = 15. So {3 3/4} = {15/4}. Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. Multiply the tops: 15 × 11 = 165. Multiply the bottoms: 4 × 3 = 12. The product is {165/12}. As a mixed number: {13 9/12} = {13 3/4}. The area is {13 3/4} square yards.",
+   "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = length × width = {3 3/4} × {3 2/3}. Change {3 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 3 = 15. So {3 3/4} = {15/4}. Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. Multiply the numerators: 15 × 11 = 165. Multiply the denominators: 4 × 3 = 12. The product is {165/12}. As a mixed number: {13 9/12} = {13 3/4}. The area is {13 3/4} square yards.",
    "check": {
     "kind": "mm",
     "a": [
@@ -205,19 +205,19 @@ window.SETS = {
    "traps": [
     {
      "v": "3 4/15",
-     "why": "You multiplied only the fraction part of {3 2/3} and kept the 3. Rename {3 2/3} as a fraction greater than 1 first."
+     "why": "You multiplied only the fraction part of {3 2/3} and kept the 3. Change {3 2/3} to an improper fraction first."
     },
     {
      "v": "1 1/5",
-     "why": "You multiplied only the whole number part of {3 2/3}. Rename all of {3 2/3} as a fraction greater than 1."
+     "why": "You multiplied only the whole number part of {3 2/3}. Change all of {3 2/3} to an improper fraction."
     },
     {
      "v": "4 1/15",
      "why": "You added the two numbers. Multiply them."
     }
    ],
-   "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-   "explain": "Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. Multiply the tops: 11 × 2 = 22. Multiply the bottoms: 3 × 5 = 15. The product is {22/15}. As a mixed number: {1 7/15}.",
+   "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. Multiply the numerators: 11 × 2 = 22. Multiply the denominators: 3 × 5 = 15. The product is {22/15}. As a mixed number: {1 7/15}.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -253,11 +253,11 @@ window.SETS = {
     },
     {
      "v": "2 3/4",
-     "why": "Your answer is {2 3/4}, the number you started with. Multiply only the top by 3, not the bottom."
+     "why": "Your answer is {2 3/4}, the number you started with. Multiply only the numerator by 3, not the denominator."
     }
    ],
-   "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Write 3 as {3/1}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Multiply the tops: 3 × 11 = 33. Multiply the bottoms: 1 × 4 = 4. The product is {33/4}. As a mixed number: {8 1/4}.",
+   "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Write 3 as {3/1}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Multiply the numerators: 3 × 11 = 33. Multiply the denominators: 1 × 4 = 4. The product is {33/4}. As a mixed number: {8 1/4}.",
    "check": {
     "kind": "wm",
     "k": 3,
@@ -284,15 +284,15 @@ window.SETS = {
    "traps": [
     {
      "v": "4 1/2",
-     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({2/3} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({2/3} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "5 5/12",
      "why": "You added the two mixed numbers. Multiply them."
     }
    ],
-   "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-   "explain": "Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Multiply the tops: 8 × 11 = 88. Multiply the bottoms: 3 × 4 = 12. The product is {88/12}. As a mixed number: {7 4/12} = {7 1/3}.",
+   "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Multiply the numerators: 8 × 11 = 88. Multiply the denominators: 3 × 4 = 12. The product is {88/12}. As a mixed number: {7 4/12} = {7 1/3}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -332,8 +332,8 @@ window.SETS = {
    "eqp": null,
    "key": "{3/4} × {9/4}",
    "traps": [],
-   "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-   "explain": "Area = length × width. The two side lengths are {3/4} and {2 1/4}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. So you multiply {3/4} × {9/4}.",
+   "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+   "explain": "Area = length × width. The two side lengths are {3/4} and {2 1/4}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. So you multiply {3/4} × {9/4}.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -367,15 +367,15 @@ window.SETS = {
    "traps": [
     {
      "v": "1 1/2",
-     "why": "You multiplied {3/4} by 2 only. Use all of {2 1/4}: rename it as a fraction greater than 1."
+     "why": "You multiplied {3/4} by 2 only. Use all of {2 1/4}: change it to an improper fraction."
     },
     {
      "v": "3",
      "why": "You added {3/4} and {2 1/4}. For the area, multiply."
     }
    ],
-   "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = {3/4} × {2 1/4}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Multiply the tops: 3 × 9 = 27. Multiply the bottoms: 4 × 4 = 16. The product is {27/16}. As a mixed number: {1 11/16} square meters.",
+   "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = {3/4} × {2 1/4}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Multiply the numerators: 3 × 9 = 27. Multiply the denominators: 4 × 4 = 16. The product is {27/16}. As a mixed number: {1 11/16} square meters.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -403,7 +403,7 @@ window.SETS = {
    "key": "{5/4} × {2/1}",
    "traps": [],
    "hint": "The same amount 2 times: multiply {1 1/4} by 2.",
-   "explain": "The same amount, 2 times: multiply. The two numbers are {1 1/4} and 2. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Write 2 as {2/1}. So you multiply {5/4} × {2/1}.",
+   "explain": "The same amount, 2 times: multiply. The two numbers are {1 1/4} and 2. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Write 2 as {2/1}. So you multiply {5/4} × {2/1}.",
    "check": {
     "kind": "wm",
     "k": 2,
@@ -436,7 +436,7 @@ window.SETS = {
     }
    ],
    "hint": "The same amount 2 times: multiply {1 1/4} by 2.",
-   "explain": "Multiply {1 1/4} by 2. Write 2 as {2/1}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the tops: 5 × 2 = 10. Multiply the bottoms: 4 × 1 = 4. The product is {10/4}. As a mixed number: {2 2/4} = {2 1/2} cups.",
+   "explain": "Multiply {1 1/4} by 2. Write 2 as {2/1}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the numerators: 5 × 2 = 10. Multiply the denominators: 4 × 1 = 4. The product is {10/4}. As a mixed number: {2 2/4} = {2 1/2} cups.",
    "check": {
     "kind": "wm",
     "k": 2,
@@ -461,15 +461,15 @@ window.SETS = {
    "traps": [
     {
      "v": "6 1/3",
-     "why": "You multiplied the whole numbers (2 × 3) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 3) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "6 1/6",
      "why": "You added. \"{3 1/2} times as much\" means multiply."
     }
    ],
-   "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-   "explain": "Multiply: {2 2/3} × {3 1/2}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 8 × 7 = 56. Multiply the bottoms: 3 × 2 = 6. The product is {56/6}. As a mixed number: {9 2/6} = {9 1/3} feet.",
+   "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+   "explain": "Multiply: {2 2/3} × {3 1/2}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 8 × 7 = 56. Multiply the denominators: 3 × 2 = 6. The product is {56/6}. As a mixed number: {9 2/6} = {9 1/3} feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -500,7 +500,7 @@ window.SETS = {
    "traps": [
     {
      "v": "3 2/12",
-     "why": "You found {2/3} of the fraction part only, and kept the 3. Rename {3 1/4} as a fraction greater than 1 first."
+     "why": "You found {2/3} of the fraction part only, and kept the 3. Change {3 1/4} to an improper fraction first."
     },
     {
      "v": "2",
@@ -511,8 +511,8 @@ window.SETS = {
      "why": "You found the part that is left. The question asks about {2/3} of {3 1/4}."
     }
    ],
-   "hint": "Find {2/3} of {3 1/4}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-   "explain": "Find {2/3} of {3 1/4}. Rename {3 1/4} as a fraction greater than 1: 3 × 4 + 1 = 13. So {3 1/4} = {13/4}. {2/3} × {13/4}: Multiply the tops: 2 × 13 = 26. Multiply the bottoms: 3 × 4 = 12. The product is {26/12}. As a mixed number: {2 2/12} = {2 1/6} pounds.",
+   "hint": "Find {2/3} of {3 1/4}: multiply. Change the mixed number to an improper fraction first.",
+   "explain": "Find {2/3} of {3 1/4}. Change {3 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 1 = 13. So {3 1/4} = {13/4}. {2/3} × {13/4}: Multiply the numerators: 2 × 13 = 26. Multiply the denominators: 3 × 4 = 12. The product is {26/12}. As a mixed number: {2 2/12} = {2 1/6} pounds.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -546,7 +546,7 @@ window.SETS = {
    "traps": [
     {
      "v": "2 1/4",
-     "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/3} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/3} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "8 1/6",
@@ -557,8 +557,8 @@ window.SETS = {
      "why": "You added the two sides. To find the area, multiply them."
     }
    ],
-   "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = {1 1/3} × {2 3/4}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Multiply the tops: 4 × 11 = 44. Multiply the bottoms: 3 × 4 = 12. The product is {44/12}. As a mixed number: {3 8/12} = {3 2/3} square inches.",
+   "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = {1 1/3} × {2 3/4}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Multiply the numerators: 4 × 11 = 44. Multiply the denominators: 3 × 4 = 12. The product is {44/12}. As a mixed number: {3 8/12} = {3 2/3} square inches.",
    "check": {
     "kind": "mm",
     "a": [
@@ -591,7 +591,7 @@ window.SETS = {
    "key": "{7/3} × {5/3}",
    "traps": [],
    "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-   "explain": "\"Times as many\" means multiply. The two numbers are {2 1/3} and {1 2/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {7/3} × {5/3}.",
+   "explain": "\"Times as many\" means multiply. The two numbers are {2 1/3} and {1 2/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {7/3} × {5/3}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -622,15 +622,15 @@ window.SETS = {
    "traps": [
     {
      "v": "2 2/9",
-     "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/3} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/3} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "4",
      "why": "You added the two mixed numbers. \"Times as many\" means multiply."
     }
    ],
-   "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-   "explain": "{2 1/3} × {1 2/3}: Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 7 × 5 = 35. Multiply the bottoms: 3 × 3 = 9. The product is {35/9}. As a mixed number: {3 8/9} rolls.",
+   "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+   "explain": "{2 1/3} × {1 2/3}: Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 7 × 5 = 35. Multiply the denominators: 3 × 3 = 9. The product is {35/9}. As a mixed number: {3 8/9} rolls.",
    "check": {
     "kind": "mm",
     "a": [
@@ -665,23 +665,23 @@ window.SETS = {
    "choices": [
     {
      "t": "{2/6}",
-     "why": "You added the tops and you added the bottoms. To find the area, multiply."
+     "why": "You added the numerators and you added the denominators. To find the area, multiply."
     },
     {
      "t": "{1/9}"
     },
     {
      "t": "{1/6}",
-     "why": "You added the bottoms. Multiply the bottoms too."
+     "why": "You added the denominators. Multiply the denominators too."
     },
     {
      "t": "{3/3}",
-     "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+     "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
     }
    ],
    "answer": 1,
-   "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-   "explain": "Area = length × width = {1/3} × {1/3}. Multiply the tops: 1 × 1 = 1. Multiply the bottoms: 3 × 3 = 9. The product is {1/9}. So the area is {1/9} square unit.",
+   "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+   "explain": "Area = length × width = {1/3} × {1/3}. Multiply the numerators: 1 × 1 = 1. Multiply the denominators: 3 × 3 = 9. The product is {1/9}. So the area is {1/9} square unit.",
    "check": {
     "kind": "ff",
     "a": 1,
@@ -703,7 +703,7 @@ window.SETS = {
    "choices": [
     {
      "t": "{3/4}",
-     "why": "You found {3/4} of the whole number 1 only. Use all of {1 2/3}: rename it as a fraction greater than 1."
+     "why": "You found {3/4} of the whole number 1 only. Use all of {1 2/3}: change it to an improper fraction."
     },
     {
      "t": "{2 5/12}",
@@ -711,15 +711,15 @@ window.SETS = {
     },
     {
      "t": "{1 1/2}",
-     "why": "You found {3/4} of the fraction part only, and kept the 1. Rename {1 2/3} as a fraction greater than 1 first. Then multiply."
+     "why": "You found {3/4} of the fraction part only, and kept the 1. Change {1 2/3} to an improper fraction first. Then multiply."
     },
     {
      "t": "{1 1/4}"
     }
    ],
    "answer": 3,
-   "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Find {3/4} of {1 2/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. {3/4} × {5/3}: Multiply the tops: 3 × 5 = 15. Multiply the bottoms: 4 × 3 = 12. The product is {15/12}. As a mixed number: {1 3/12} = {1 1/4}.",
+   "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Find {3/4} of {1 2/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. {3/4} × {5/3}: Multiply the numerators: 3 × 5 = 15. Multiply the denominators: 4 × 3 = 12. The product is {15/12}. As a mixed number: {1 3/12} = {1 1/4}.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -745,7 +745,7 @@ window.SETS = {
     },
     {
      "t": "{2/2} × {9/4} = {18/8}",
-     "why": "{1 1/2} is not {2/2}. Multiply the whole number by the bottom, then add the top: 1 × 2 + 1 = 3."
+     "why": "{1 1/2} is not {2/2}. Multiply the denominator times the whole number, then add the numerator: 2 × 1 + 1 = 3."
     },
     {
      "t": "{3/2} × {9/4} = {27/8}"
@@ -756,15 +756,15 @@ window.SETS = {
     },
     {
      "t": "{1 1/2} × {2 1/4} = {2 1/8}",
-     "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     }
    ],
    "answer": [
     0,
     2
    ],
-   "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Multiply the tops: 3 × 9 = 27. Multiply the bottoms: 2 × 4 = 8. The product is {27/8}. As a mixed number: {3 3/8}. So {3/2} × {9/4} = {27/8} and {1 1/2} × {2 1/4} = {3 3/8} both model the problem.",
+   "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Multiply the numerators: 3 × 9 = 27. Multiply the denominators: 2 × 4 = 8. The product is {27/8}. As a mixed number: {3 3/8}. So {3/2} × {9/4} = {27/8} and {1 1/2} × {2 1/4} = {3 3/8} both model the problem.",
    "check": {
     "kind": "mm",
     "a": [
@@ -803,12 +803,12 @@ window.SETS = {
     },
     {
      "t": "{9 1/4}",
-     "why": "You multiplied the whole numbers (3 × 3) and the fractions ({3/4} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (3 × 3) and the fractions ({3/4} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     }
    ],
    "answer": 0,
-   "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = length × width = {3 3/4} × {3 1/3}. Rename {3 3/4} as a fraction greater than 1: 3 × 4 + 3 = 15. So {3 3/4} = {15/4}. Rename {3 1/3} as a fraction greater than 1: 3 × 3 + 1 = 10. So {3 1/3} = {10/3}. Multiply the tops: 15 × 10 = 150. Multiply the bottoms: 4 × 3 = 12. The product is {150/12}. As a mixed number: {12 6/12} = {12 1/2}. The area is {12 1/2} square feet.",
+   "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = length × width = {3 3/4} × {3 1/3}. Change {3 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 3 = 15. So {3 3/4} = {15/4}. Change {3 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 1 = 10. So {3 1/3} = {10/3}. Multiply the numerators: 15 × 10 = 150. Multiply the denominators: 4 × 3 = 12. The product is {150/12}. As a mixed number: {12 6/12} = {12 1/2}. The area is {12 1/2} square feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -841,19 +841,19 @@ window.SETS = {
    "traps": [
     {
      "v": "3 4/9",
-     "why": "You multiplied only the fraction part of {3 2/3} and kept the 3. Rename {3 2/3} as a fraction greater than 1 first."
+     "why": "You multiplied only the fraction part of {3 2/3} and kept the 3. Change {3 2/3} to an improper fraction first."
     },
     {
      "v": "2",
-     "why": "You multiplied only the whole number part of {3 2/3}. Rename all of {3 2/3} as a fraction greater than 1."
+     "why": "You multiplied only the whole number part of {3 2/3}. Change all of {3 2/3} to an improper fraction."
     },
     {
      "v": "4 1/3",
      "why": "You added the two numbers. Multiply them."
     }
    ],
-   "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-   "explain": "Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. Multiply the tops: 2 × 11 = 22. Multiply the bottoms: 3 × 3 = 9. The product is {22/9}. As a mixed number: {2 4/9}.",
+   "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. Multiply the numerators: 2 × 11 = 22. Multiply the denominators: 3 × 3 = 9. The product is {22/9}. As a mixed number: {2 4/9}.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -889,11 +889,11 @@ window.SETS = {
     },
     {
      "v": "2 2/3",
-     "why": "Your answer is {2 2/3}, the number you started with. Multiply only the top by 4, not the bottom."
+     "why": "Your answer is {2 2/3}, the number you started with. Multiply only the numerator by 4, not the denominator."
     }
    ],
-   "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Write 4 as {4/1}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Multiply the tops: 8 × 4 = 32. Multiply the bottoms: 3 × 1 = 3. The product is {32/3}. As a mixed number: {10 2/3}.",
+   "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Write 4 as {4/1}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Multiply the numerators: 8 × 4 = 32. Multiply the denominators: 3 × 1 = 3. The product is {32/3}. As a mixed number: {10 2/3}.",
    "check": {
     "kind": "wm",
     "k": 4,
@@ -920,15 +920,15 @@ window.SETS = {
    "traps": [
     {
      "v": "4 1/4",
-     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "5 1/12",
      "why": "You added the two mixed numbers. Multiply them."
     }
    ],
-   "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-   "explain": "Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Multiply the tops: 7 × 11 = 77. Multiply the bottoms: 3 × 4 = 12. The product is {77/12}. As a mixed number: {6 5/12}.",
+   "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Multiply the numerators: 7 × 11 = 77. Multiply the denominators: 3 × 4 = 12. The product is {77/12}. As a mixed number: {6 5/12}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -968,8 +968,8 @@ window.SETS = {
    "eqp": null,
    "key": "{2/3} × {11/4}",
    "traps": [],
-   "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-   "explain": "Area = length × width. The two side lengths are {2/3} and {2 3/4}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. So you multiply {2/3} × {11/4}.",
+   "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+   "explain": "Area = length × width. The two side lengths are {2/3} and {2 3/4}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. So you multiply {2/3} × {11/4}.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -1003,15 +1003,15 @@ window.SETS = {
    "traps": [
     {
      "v": "1 1/3",
-     "why": "You multiplied {2/3} by 2 only. Use all of {2 3/4}: rename it as a fraction greater than 1."
+     "why": "You multiplied {2/3} by 2 only. Use all of {2 3/4}: change it to an improper fraction."
     },
     {
      "v": "3 5/12",
      "why": "You added {2/3} and {2 3/4}. For the area, multiply."
     }
    ],
-   "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = {2/3} × {2 3/4}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Multiply the tops: 2 × 11 = 22. Multiply the bottoms: 3 × 4 = 12. The product is {22/12}. As a mixed number: {1 10/12} = {1 5/6} square feet.",
+   "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = {2/3} × {2 3/4}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Multiply the numerators: 2 × 11 = 22. Multiply the denominators: 3 × 4 = 12. The product is {22/12}. As a mixed number: {1 10/12} = {1 5/6} square feet.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -1039,7 +1039,7 @@ window.SETS = {
    "key": "{7/3} × {2/1}",
    "traps": [],
    "hint": "The same amount 2 times: multiply {2 1/3} by 2.",
-   "explain": "The same amount, 2 times: multiply. The two numbers are {2 1/3} and 2. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Write 2 as {2/1}. So you multiply {7/3} × {2/1}.",
+   "explain": "The same amount, 2 times: multiply. The two numbers are {2 1/3} and 2. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Write 2 as {2/1}. So you multiply {7/3} × {2/1}.",
    "check": {
     "kind": "wm",
     "k": 2,
@@ -1068,7 +1068,7 @@ window.SETS = {
     }
    ],
    "hint": "The same amount 2 times: multiply {2 1/3} by 2.",
-   "explain": "Multiply {2 1/3} by 2. Write 2 as {2/1}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Multiply the tops: 7 × 2 = 14. Multiply the bottoms: 3 × 1 = 3. The product is {14/3}. As a mixed number: {4 2/3} miles.",
+   "explain": "Multiply {2 1/3} by 2. Write 2 as {2/1}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Multiply the numerators: 7 × 2 = 14. Multiply the denominators: 3 × 1 = 3. The product is {14/3}. As a mixed number: {4 2/3} miles.",
    "check": {
     "kind": "wm",
     "k": 2,
@@ -1093,15 +1093,15 @@ window.SETS = {
    "traps": [
     {
      "v": "4 2/9",
-     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "5",
      "why": "You added. \"{2 1/3} times as much\" means multiply."
     }
    ],
-   "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-   "explain": "Multiply: {2 2/3} × {2 1/3}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Multiply the tops: 8 × 7 = 56. Multiply the bottoms: 3 × 3 = 9. The product is {56/9}. As a mixed number: {6 2/9} feet.",
+   "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+   "explain": "Multiply: {2 2/3} × {2 1/3}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Multiply the numerators: 8 × 7 = 56. Multiply the denominators: 3 × 3 = 9. The product is {56/9}. As a mixed number: {6 2/9} feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1132,7 +1132,7 @@ window.SETS = {
    "traps": [
     {
      "v": "3 6/12",
-     "why": "You found {2/3} of the fraction part only, and kept the 3. Rename {3 3/4} as a fraction greater than 1 first."
+     "why": "You found {2/3} of the fraction part only, and kept the 3. Change {3 3/4} to an improper fraction first."
     },
     {
      "v": "2",
@@ -1143,8 +1143,8 @@ window.SETS = {
      "why": "You found the part that is left. The question asks about {2/3} of {3 3/4}."
     }
    ],
-   "hint": "Find {2/3} of {3 3/4}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-   "explain": "Find {2/3} of {3 3/4}. Rename {3 3/4} as a fraction greater than 1: 3 × 4 + 3 = 15. So {3 3/4} = {15/4}. {2/3} × {15/4}: Multiply the tops: 2 × 15 = 30. Multiply the bottoms: 3 × 4 = 12. The product is {30/12}. As a mixed number: {2 6/12} = {2 1/2} hours.",
+   "hint": "Find {2/3} of {3 3/4}: multiply. Change the mixed number to an improper fraction first.",
+   "explain": "Find {2/3} of {3 3/4}. Change {3 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 3 = 15. So {3 3/4} = {15/4}. {2/3} × {15/4}: Multiply the numerators: 2 × 15 = 30. Multiply the denominators: 3 × 4 = 12. The product is {30/12}. As a mixed number: {2 6/12} = {2 1/2} hours.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -1178,7 +1178,7 @@ window.SETS = {
    "traps": [
     {
      "v": "2 4/9",
-     "why": "You multiplied the whole numbers (2 × 1) and the fractions ({2/3} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 1) and the fractions ({2/3} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "8 2/3",
@@ -1189,8 +1189,8 @@ window.SETS = {
      "why": "You added the two sides. To find the area, multiply them."
     }
    ],
-   "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = {2 2/3} × {1 2/3}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 8 × 5 = 40. Multiply the bottoms: 3 × 3 = 9. The product is {40/9}. As a mixed number: {4 4/9} square inches.",
+   "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = {2 2/3} × {1 2/3}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 8 × 5 = 40. Multiply the denominators: 3 × 3 = 9. The product is {40/9}. As a mixed number: {4 4/9} square inches.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1223,7 +1223,7 @@ window.SETS = {
    "key": "{8/3} × {4/3}",
    "traps": [],
    "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-   "explain": "\"Times as many\" means multiply. The two numbers are {2 2/3} and {1 1/3}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. So you multiply {8/3} × {4/3}.",
+   "explain": "\"Times as many\" means multiply. The two numbers are {2 2/3} and {1 1/3}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. So you multiply {8/3} × {4/3}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1254,15 +1254,15 @@ window.SETS = {
    "traps": [
     {
      "v": "2 2/9",
-     "why": "You multiplied the whole numbers (2 × 1) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 1) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "4",
      "why": "You added the two mixed numbers. \"Times as many\" means multiply."
     }
    ],
-   "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-   "explain": "{2 2/3} × {1 1/3}: Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 8 × 4 = 32. Multiply the bottoms: 3 × 3 = 9. The product is {32/9}. As a mixed number: {3 5/9} pizzas.",
+   "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+   "explain": "{2 2/3} × {1 1/3}: Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 8 × 4 = 32. Multiply the denominators: 3 × 3 = 9. The product is {32/9}. As a mixed number: {3 5/9} pizzas.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1300,20 +1300,20 @@ window.SETS = {
     },
     {
      "t": "{3/7}",
-     "why": "You added the tops and you added the bottoms. To find the area, multiply."
+     "why": "You added the numerators and you added the denominators. To find the area, multiply."
     },
     {
      "t": "{3/8}",
-     "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+     "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
     },
     {
      "t": "{2/7}",
-     "why": "You added the bottoms. Multiply the bottoms too."
+     "why": "You added the denominators. Multiply the denominators too."
     }
    ],
    "answer": 0,
-   "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-   "explain": "Area = length × width = {1/4} × {2/3}. Multiply the tops: 1 × 2 = 2. Multiply the bottoms: 4 × 3 = 12. The product is {2/12}. In simplest form: {2/12} = {1/6}. So the area is {2/12} square unit.",
+   "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+   "explain": "Area = length × width = {1/4} × {2/3}. Multiply the numerators: 1 × 2 = 2. Multiply the denominators: 4 × 3 = 12. The product is {2/12}. In simplest form: {2/12} = {1/6}. So the area is {2/12} square unit.",
    "check": {
     "kind": "ff",
     "a": 1,
@@ -1335,11 +1335,11 @@ window.SETS = {
    "choices": [
     {
      "t": "{5 1/24}",
-     "why": "You found {1/4} of the fraction part only, and kept the 5. Rename {5 1/6} as a fraction greater than 1 first. Then multiply."
+     "why": "You found {1/4} of the fraction part only, and kept the 5. Change {5 1/6} to an improper fraction first. Then multiply."
     },
     {
      "t": "{1 1/4}",
-     "why": "You found {1/4} of the whole number 5 only. Use all of {5 1/6}: rename it as a fraction greater than 1."
+     "why": "You found {1/4} of the whole number 5 only. Use all of {5 1/6}: change it to an improper fraction."
     },
     {
      "t": "{1 7/24}"
@@ -1350,8 +1350,8 @@ window.SETS = {
     }
    ],
    "answer": 2,
-   "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Find {1/4} of {5 1/6}. Rename {5 1/6} as a fraction greater than 1: 5 × 6 + 1 = 31. So {5 1/6} = {31/6}. {1/4} × {31/6}: Multiply the tops: 1 × 31 = 31. Multiply the bottoms: 4 × 6 = 24. The product is {31/24}. As a mixed number: {1 7/24}.",
+   "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Find {1/4} of {5 1/6}. Change {5 1/6} to an improper fraction. Multiply the denominator times the whole number: 6 × 5 = 30. Then add the numerator: 30 + 1 = 31. So {5 1/6} = {31/6}. {1/4} × {31/6}: Multiply the numerators: 1 × 31 = 31. Multiply the denominators: 4 × 6 = 24. The product is {31/24}. As a mixed number: {1 7/24}.",
    "check": {
     "kind": "fm",
     "u": 1,
@@ -1374,11 +1374,11 @@ window.SETS = {
    "choices": [
     {
      "t": "{4/4} × {6/5} = {24/20}",
-     "why": "{1 1/4} is not {4/4}. Multiply the whole number by the bottom, then add the top: 1 × 4 + 1 = 5."
+     "why": "{1 1/4} is not {4/4}. Multiply the denominator times the whole number, then add the numerator: 4 × 1 + 1 = 5."
     },
     {
      "t": "{1 1/4} × {1 1/5} = {1 1/20}",
-     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/4} × {1/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/4} × {1/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "t": "{1 1/4} × {1 1/5} = {1 1/2}"
@@ -1395,8 +1395,8 @@ window.SETS = {
     2,
     3
    ],
-   "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the tops: 5 × 6 = 30. Multiply the bottoms: 4 × 5 = 20. The product is {30/20}. As a mixed number: {1 10/20} = {1 1/2}. So {5/4} × {6/5} = {30/20} and {1 1/4} × {1 1/5} = {1 1/2} both model the problem.",
+   "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the numerators: 5 × 6 = 30. Multiply the denominators: 4 × 5 = 20. The product is {30/20}. As a mixed number: {1 10/20} = {1 1/2}. So {5/4} × {6/5} = {30/20} and {1 1/4} × {1 1/5} = {1 1/2} both model the problem.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1428,7 +1428,7 @@ window.SETS = {
     },
     {
      "t": "{20 1/6}",
-     "why": "You multiplied the whole numbers (5 × 4) and the fractions ({2/3} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (5 × 4) and the fractions ({2/3} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "t": "{19 5/6}",
@@ -1439,8 +1439,8 @@ window.SETS = {
     }
    ],
    "answer": 3,
-   "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = length × width = {5 2/3} × {4 1/4}. Rename {5 2/3} as a fraction greater than 1: 5 × 3 + 2 = 17. So {5 2/3} = {17/3}. Rename {4 1/4} as a fraction greater than 1: 4 × 4 + 1 = 17. So {4 1/4} = {17/4}. Multiply the tops: 17 × 17 = 289. Multiply the bottoms: 3 × 4 = 12. The product is {289/12}. As a mixed number: {24 1/12}. The area is {24 1/12} square yards.",
+   "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = length × width = {5 2/3} × {4 1/4}. Change {5 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 2 = 17. So {5 2/3} = {17/3}. Change {4 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 4 = 16. Then add the numerator: 16 + 1 = 17. So {4 1/4} = {17/4}. Multiply the numerators: 17 × 17 = 289. Multiply the denominators: 3 × 4 = 12. The product is {289/12}. As a mixed number: {24 1/12}. The area is {24 1/12} square yards.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1473,19 +1473,19 @@ window.SETS = {
    "traps": [
     {
      "v": "4 6/12",
-     "why": "You multiplied only the fraction part of {4 2/3} and kept the 4. Rename {4 2/3} as a fraction greater than 1 first."
+     "why": "You multiplied only the fraction part of {4 2/3} and kept the 4. Change {4 2/3} to an improper fraction first."
     },
     {
      "v": "3",
-     "why": "You multiplied only the whole number part of {4 2/3}. Rename all of {4 2/3} as a fraction greater than 1."
+     "why": "You multiplied only the whole number part of {4 2/3}. Change all of {4 2/3} to an improper fraction."
     },
     {
      "v": "5 5/12",
      "why": "You added the two numbers. Multiply them."
     }
    ],
-   "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-   "explain": "Rename {4 2/3} as a fraction greater than 1: 4 × 3 + 2 = 14. So {4 2/3} = {14/3}. Multiply the tops: 14 × 3 = 42. Multiply the bottoms: 3 × 4 = 12. The product is {42/12}. As a mixed number: {3 6/12} = {3 1/2}.",
+   "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {4 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 4 = 12. Then add the numerator: 12 + 2 = 14. So {4 2/3} = {14/3}. Multiply the numerators: 14 × 3 = 42. Multiply the denominators: 3 × 4 = 12. The product is {42/12}. As a mixed number: {3 6/12} = {3 1/2}.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -1521,11 +1521,11 @@ window.SETS = {
     },
     {
      "v": "4 5/6",
-     "why": "Your answer is {4 5/6}, the number you started with. Multiply only the top by 3, not the bottom."
+     "why": "Your answer is {4 5/6}, the number you started with. Multiply only the numerator by 3, not the denominator."
     }
    ],
-   "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Write 3 as {3/1}. Rename {4 5/6} as a fraction greater than 1: 4 × 6 + 5 = 29. So {4 5/6} = {29/6}. Multiply the tops: 3 × 29 = 87. Multiply the bottoms: 1 × 6 = 6. The product is {87/6}. As a mixed number: {14 3/6} = {14 1/2}.",
+   "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Write 3 as {3/1}. Change {4 5/6} to an improper fraction. Multiply the denominator times the whole number: 6 × 4 = 24. Then add the numerator: 24 + 5 = 29. So {4 5/6} = {29/6}. Multiply the numerators: 3 × 29 = 87. Multiply the denominators: 1 × 6 = 6. The product is {87/6}. As a mixed number: {14 3/6} = {14 1/2}.",
    "check": {
     "kind": "wm",
     "k": 3,
@@ -1552,15 +1552,15 @@ window.SETS = {
    "traps": [
     {
      "v": "8 3/10",
-     "why": "You multiplied the whole numbers (4 × 2) and the fractions ({2/5} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (4 × 2) and the fractions ({2/5} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "7 3/20",
      "why": "You added the two mixed numbers. Multiply them."
     }
    ],
-   "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-   "explain": "Rename {4 2/5} as a fraction greater than 1: 4 × 5 + 2 = 22. So {4 2/5} = {22/5}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Multiply the tops: 22 × 11 = 242. Multiply the bottoms: 5 × 4 = 20. The product is {242/20}. As a mixed number: {12 2/20} = {12 1/10}.",
+   "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {4 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 2 = 22. So {4 2/5} = {22/5}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Multiply the numerators: 22 × 11 = 242. Multiply the denominators: 5 × 4 = 20. The product is {242/20}. As a mixed number: {12 2/20} = {12 1/10}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1600,8 +1600,8 @@ window.SETS = {
    "eqp": null,
    "key": "{4/5} × {13/4}",
    "traps": [],
-   "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-   "explain": "Area = length × width. The two side lengths are {4/5} and {3 1/4}. Rename {3 1/4} as a fraction greater than 1: 3 × 4 + 1 = 13. So {3 1/4} = {13/4}. So you multiply {4/5} × {13/4}.",
+   "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+   "explain": "Area = length × width. The two side lengths are {4/5} and {3 1/4}. Change {3 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 1 = 13. So {3 1/4} = {13/4}. So you multiply {4/5} × {13/4}.",
    "check": {
     "kind": "fm",
     "u": 4,
@@ -1635,15 +1635,15 @@ window.SETS = {
    "traps": [
     {
      "v": "2 2/5",
-     "why": "You multiplied {4/5} by 3 only. Use all of {3 1/4}: rename it as a fraction greater than 1."
+     "why": "You multiplied {4/5} by 3 only. Use all of {3 1/4}: change it to an improper fraction."
     },
     {
      "v": "4 1/20",
      "why": "You added {4/5} and {3 1/4}. For the area, multiply."
     }
    ],
-   "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = {4/5} × {3 1/4}. Rename {3 1/4} as a fraction greater than 1: 3 × 4 + 1 = 13. So {3 1/4} = {13/4}. Multiply the tops: 4 × 13 = 52. Multiply the bottoms: 5 × 4 = 20. The product is {52/20}. As a mixed number: {2 12/20} = {2 3/5} square yards.",
+   "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = {4/5} × {3 1/4}. Change {3 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 1 = 13. So {3 1/4} = {13/4}. Multiply the numerators: 4 × 13 = 52. Multiply the denominators: 5 × 4 = 20. The product is {52/20}. As a mixed number: {2 12/20} = {2 3/5} square yards.",
    "check": {
     "kind": "fm",
     "u": 4,
@@ -1671,7 +1671,7 @@ window.SETS = {
    "key": "{9/5} × {2/1}",
    "traps": [],
    "hint": "The same amount 2 times: multiply {1 4/5} by 2.",
-   "explain": "The same amount, 2 times: multiply. The two numbers are {1 4/5} and 2. Rename {1 4/5} as a fraction greater than 1: 1 × 5 + 4 = 9. So {1 4/5} = {9/5}. Write 2 as {2/1}. So you multiply {9/5} × {2/1}.",
+   "explain": "The same amount, 2 times: multiply. The two numbers are {1 4/5} and 2. Change {1 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 4 = 9. So {1 4/5} = {9/5}. Write 2 as {2/1}. So you multiply {9/5} × {2/1}.",
    "check": {
     "kind": "wm",
     "k": 2,
@@ -1704,7 +1704,7 @@ window.SETS = {
     }
    ],
    "hint": "The same amount 2 times: multiply {1 4/5} by 2.",
-   "explain": "Multiply {1 4/5} by 2. Write 2 as {2/1}. Rename {1 4/5} as a fraction greater than 1: 1 × 5 + 4 = 9. So {1 4/5} = {9/5}. Multiply the tops: 9 × 2 = 18. Multiply the bottoms: 5 × 1 = 5. The product is {18/5}. As a mixed number: {3 3/5} cups.",
+   "explain": "Multiply {1 4/5} by 2. Write 2 as {2/1}. Change {1 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 4 = 9. So {1 4/5} = {9/5}. Multiply the numerators: 9 × 2 = 18. Multiply the denominators: 5 × 1 = 5. The product is {18/5}. As a mixed number: {3 3/5} cups.",
    "check": {
     "kind": "wm",
     "k": 2,
@@ -1729,15 +1729,15 @@ window.SETS = {
    "traps": [
     {
      "v": "4 3/20",
-     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({3/5} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({3/5} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "4 17/20",
      "why": "You added. \"{2 1/4} times as much\" means multiply."
     }
    ],
-   "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-   "explain": "Multiply: {2 3/5} × {2 1/4}. Rename {2 3/5} as a fraction greater than 1: 2 × 5 + 3 = 13. So {2 3/5} = {13/5}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Multiply the tops: 13 × 9 = 117. Multiply the bottoms: 5 × 4 = 20. The product is {117/20}. As a mixed number: {5 17/20} hours.",
+   "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+   "explain": "Multiply: {2 3/5} × {2 1/4}. Change {2 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 3 = 13. So {2 3/5} = {13/5}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Multiply the numerators: 13 × 9 = 117. Multiply the denominators: 5 × 4 = 20. The product is {117/20}. As a mixed number: {5 17/20} hours.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1768,7 +1768,7 @@ window.SETS = {
    "traps": [
     {
      "v": "4 2/18",
-     "why": "You found {2/3} of the fraction part only, and kept the 4. Rename {4 1/6} as a fraction greater than 1 first."
+     "why": "You found {2/3} of the fraction part only, and kept the 4. Change {4 1/6} to an improper fraction first."
     },
     {
      "v": "2 2/3",
@@ -1779,8 +1779,8 @@ window.SETS = {
      "why": "You found the part that is left. The question asks about {2/3} of {4 1/6}."
     }
    ],
-   "hint": "Find {2/3} of {4 1/6}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-   "explain": "Find {2/3} of {4 1/6}. Rename {4 1/6} as a fraction greater than 1: 4 × 6 + 1 = 25. So {4 1/6} = {25/6}. {2/3} × {25/6}: Multiply the tops: 2 × 25 = 50. Multiply the bottoms: 3 × 6 = 18. The product is {50/18}. As a mixed number: {2 14/18} = {2 7/9} liters.",
+   "hint": "Find {2/3} of {4 1/6}: multiply. Change the mixed number to an improper fraction first.",
+   "explain": "Find {2/3} of {4 1/6}. Change {4 1/6} to an improper fraction. Multiply the denominator times the whole number: 6 × 4 = 24. Then add the numerator: 24 + 1 = 25. So {4 1/6} = {25/6}. {2/3} × {25/6}: Multiply the numerators: 2 × 25 = 50. Multiply the denominators: 3 × 6 = 18. The product is {50/18}. As a mixed number: {2 14/18} = {2 7/9} liters.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -1814,7 +1814,7 @@ window.SETS = {
    "traps": [
     {
      "v": "2 9/16",
-     "why": "You multiplied the whole numbers (1 × 2) and the fractions ({3/4} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 2) and the fractions ({3/4} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "9",
@@ -1825,8 +1825,8 @@ window.SETS = {
      "why": "You added the two sides. To find the area, multiply them."
     }
    ],
-   "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = {1 3/4} × {2 3/4}. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Multiply the tops: 7 × 11 = 77. Multiply the bottoms: 4 × 4 = 16. The product is {77/16}. As a mixed number: {4 13/16} square feet.",
+   "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = {1 3/4} × {2 3/4}. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Multiply the numerators: 7 × 11 = 77. Multiply the denominators: 4 × 4 = 16. The product is {77/16}. As a mixed number: {4 13/16} square feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1859,7 +1859,7 @@ window.SETS = {
    "key": "{9/4} × {7/2}",
    "traps": [],
    "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-   "explain": "\"Times as many\" means multiply. The two numbers are {2 1/4} and {3 1/2}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. So you multiply {9/4} × {7/2}.",
+   "explain": "\"Times as many\" means multiply. The two numbers are {2 1/4} and {3 1/2}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. So you multiply {9/4} × {7/2}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1890,15 +1890,15 @@ window.SETS = {
    "traps": [
     {
      "v": "6 1/8",
-     "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/4} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/4} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "5 3/4",
      "why": "You added the two mixed numbers. \"Times as many\" means multiply."
     }
    ],
-   "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-   "explain": "{2 1/4} × {3 1/2}: Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 9 × 7 = 63. Multiply the bottoms: 4 × 2 = 8. The product is {63/8}. As a mixed number: {7 7/8} laps.",
+   "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+   "explain": "{2 1/4} × {3 1/2}: Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 9 × 7 = 63. Multiply the denominators: 4 × 2 = 8. The product is {63/8}. As a mixed number: {7 7/8} laps.",
    "check": {
     "kind": "mm",
     "a": [
@@ -1933,23 +1933,23 @@ window.SETS = {
    "choices": [
     {
      "t": "{3/7}",
-     "why": "You added the bottoms. Multiply the bottoms too."
+     "why": "You added the denominators. Multiply the denominators too."
     },
     {
      "t": "{4/7}",
-     "why": "You added the tops and you added the bottoms. To find the area, multiply."
+     "why": "You added the numerators and you added the denominators. To find the area, multiply."
     },
     {
      "t": "{9/4}",
-     "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+     "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
     },
     {
      "t": "{3/12}"
     }
    ],
    "answer": 3,
-   "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-   "explain": "Area = length × width = {3/4} × {1/3}. Multiply the tops: 3 × 1 = 3. Multiply the bottoms: 4 × 3 = 12. The product is {3/12}. In simplest form: {3/12} = {1/4}. So the area is {3/12} square unit.",
+   "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+   "explain": "Area = length × width = {3/4} × {1/3}. Multiply the numerators: 3 × 1 = 3. Multiply the denominators: 4 × 3 = 12. The product is {3/12}. In simplest form: {3/12} = {1/4}. So the area is {3/12} square unit.",
    "check": {
     "kind": "ff",
     "a": 3,
@@ -1971,14 +1971,14 @@ window.SETS = {
    "choices": [
     {
      "t": "2",
-     "why": "You found {2/3} of the whole number 3 only. Use all of {3 1/5}: rename it as a fraction greater than 1."
+     "why": "You found {2/3} of the whole number 3 only. Use all of {3 1/5}: change it to an improper fraction."
     },
     {
      "t": "{2 2/15}"
     },
     {
      "t": "{3 2/15}",
-     "why": "You found {2/3} of the fraction part only, and kept the 3. Rename {3 1/5} as a fraction greater than 1 first. Then multiply."
+     "why": "You found {2/3} of the fraction part only, and kept the 3. Change {3 1/5} to an improper fraction first. Then multiply."
     },
     {
      "t": "{3 13/15}",
@@ -1986,8 +1986,8 @@ window.SETS = {
     }
    ],
    "answer": 1,
-   "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Find {2/3} of {3 1/5}. Rename {3 1/5} as a fraction greater than 1: 3 × 5 + 1 = 16. So {3 1/5} = {16/5}. {2/3} × {16/5}: Multiply the tops: 2 × 16 = 32. Multiply the bottoms: 3 × 5 = 15. The product is {32/15}. As a mixed number: {2 2/15}.",
+   "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Find {2/3} of {3 1/5}. Change {3 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 1 = 16. So {3 1/5} = {16/5}. {2/3} × {16/5}: Multiply the numerators: 2 × 16 = 32. Multiply the denominators: 3 × 5 = 15. The product is {32/15}. As a mixed number: {2 2/15}.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -2020,19 +2020,19 @@ window.SETS = {
     },
     {
      "t": "{1 1/3} × {3 1/2} = {3 1/6}",
-     "why": "You multiplied the whole numbers (1 × 3) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 3) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "t": "{3/3} × {7/2} = {21/6}",
-     "why": "{1 1/3} is not {3/3}. Multiply the whole number by the bottom, then add the top: 1 × 3 + 1 = 4."
+     "why": "{1 1/3} is not {3/3}. Multiply the denominator times the whole number, then add the numerator: 3 × 1 + 1 = 4."
     }
    ],
    "answer": [
     1,
     2
    ],
-   "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 4 × 7 = 28. Multiply the bottoms: 3 × 2 = 6. The product is {28/6}. As a mixed number: {4 4/6} = {4 2/3}. So {4/3} × {7/2} = {28/6} and {1 1/3} × {3 1/2} = {4 2/3} both model the problem.",
+   "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 4 × 7 = 28. Multiply the denominators: 3 × 2 = 6. The product is {28/6}. As a mixed number: {4 4/6} = {4 2/3}. So {4/3} × {7/2} = {28/6} and {1 1/3} × {3 1/2} = {4 2/3} both model the problem.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2071,12 +2071,12 @@ window.SETS = {
     },
     {
      "t": "{12 3/20}",
-     "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/4} × {3/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/4} × {3/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     }
    ],
    "answer": 2,
-   "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = length × width = {4 1/4} × {3 3/5}. Rename {4 1/4} as a fraction greater than 1: 4 × 4 + 1 = 17. So {4 1/4} = {17/4}. Rename {3 3/5} as a fraction greater than 1: 3 × 5 + 3 = 18. So {3 3/5} = {18/5}. Multiply the tops: 17 × 18 = 306. Multiply the bottoms: 4 × 5 = 20. The product is {306/20}. As a mixed number: {15 6/20} = {15 3/10}. The area is {15 3/10} square feet.",
+   "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = length × width = {4 1/4} × {3 3/5}. Change {4 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 4 = 16. Then add the numerator: 16 + 1 = 17. So {4 1/4} = {17/4}. Change {3 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 3 = 18. So {3 3/5} = {18/5}. Multiply the numerators: 17 × 18 = 306. Multiply the denominators: 4 × 5 = 20. The product is {306/20}. As a mixed number: {15 6/20} = {15 3/10}. The area is {15 3/10} square feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2109,19 +2109,19 @@ window.SETS = {
    "traps": [
     {
      "v": "5 2/20",
-     "why": "You multiplied only the fraction part of {5 1/4} and kept the 5. Rename {5 1/4} as a fraction greater than 1 first."
+     "why": "You multiplied only the fraction part of {5 1/4} and kept the 5. Change {5 1/4} to an improper fraction first."
     },
     {
      "v": "2",
-     "why": "You multiplied only the whole number part of {5 1/4}. Rename all of {5 1/4} as a fraction greater than 1."
+     "why": "You multiplied only the whole number part of {5 1/4}. Change all of {5 1/4} to an improper fraction."
     },
     {
      "v": "5 13/20",
      "why": "You added the two numbers. Multiply them."
     }
    ],
-   "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-   "explain": "Rename {5 1/4} as a fraction greater than 1: 5 × 4 + 1 = 21. So {5 1/4} = {21/4}. Multiply the tops: 2 × 21 = 42. Multiply the bottoms: 5 × 4 = 20. The product is {42/20}. As a mixed number: {2 2/20} = {2 1/10}.",
+   "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {5 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 5 = 20. Then add the numerator: 20 + 1 = 21. So {5 1/4} = {21/4}. Multiply the numerators: 2 × 21 = 42. Multiply the denominators: 5 × 4 = 20. The product is {42/20}. As a mixed number: {2 2/20} = {2 1/10}.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -2157,11 +2157,11 @@ window.SETS = {
     },
     {
      "v": "4 2/5",
-     "why": "Your answer is {4 2/5}, the number you started with. Multiply only the top by 4, not the bottom."
+     "why": "Your answer is {4 2/5}, the number you started with. Multiply only the numerator by 4, not the denominator."
     }
    ],
-   "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Write 4 as {4/1}. Rename {4 2/5} as a fraction greater than 1: 4 × 5 + 2 = 22. So {4 2/5} = {22/5}. Multiply the tops: 22 × 4 = 88. Multiply the bottoms: 5 × 1 = 5. The product is {88/5}. As a mixed number: {17 3/5}.",
+   "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Write 4 as {4/1}. Change {4 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 2 = 22. So {4 2/5} = {22/5}. Multiply the numerators: 22 × 4 = 88. Multiply the denominators: 5 × 1 = 5. The product is {88/5}. As a mixed number: {17 3/5}.",
    "check": {
     "kind": "wm",
     "k": 4,
@@ -2188,15 +2188,15 @@ window.SETS = {
    "traps": [
     {
      "v": "8 2/25",
-     "why": "You multiplied the whole numbers (4 × 2) and the fractions ({1/5} × {2/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (4 × 2) and the fractions ({1/5} × {2/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "6 3/5",
      "why": "You added the two mixed numbers. Multiply them."
     }
    ],
-   "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-   "explain": "Rename {4 1/5} as a fraction greater than 1: 4 × 5 + 1 = 21. So {4 1/5} = {21/5}. Rename {2 2/5} as a fraction greater than 1: 2 × 5 + 2 = 12. So {2 2/5} = {12/5}. Multiply the tops: 21 × 12 = 252. Multiply the bottoms: 5 × 5 = 25. The product is {252/25}. As a mixed number: {10 2/25}.",
+   "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Change {4 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 1 = 21. So {4 1/5} = {21/5}. Change {2 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 2 = 12. So {2 2/5} = {12/5}. Multiply the numerators: 21 × 12 = 252. Multiply the denominators: 5 × 5 = 25. The product is {252/25}. As a mixed number: {10 2/25}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2236,8 +2236,8 @@ window.SETS = {
    "eqp": null,
    "key": "{3/4} × {17/5}",
    "traps": [],
-   "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-   "explain": "Area = length × width. The two side lengths are {3/4} and {3 2/5}. Rename {3 2/5} as a fraction greater than 1: 3 × 5 + 2 = 17. So {3 2/5} = {17/5}. So you multiply {3/4} × {17/5}.",
+   "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+   "explain": "Area = length × width. The two side lengths are {3/4} and {3 2/5}. Change {3 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 2 = 17. So {3 2/5} = {17/5}. So you multiply {3/4} × {17/5}.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -2271,15 +2271,15 @@ window.SETS = {
    "traps": [
     {
      "v": "2 1/4",
-     "why": "You multiplied {3/4} by 3 only. Use all of {3 2/5}: rename it as a fraction greater than 1."
+     "why": "You multiplied {3/4} by 3 only. Use all of {3 2/5}: change it to an improper fraction."
     },
     {
      "v": "4 3/20",
      "why": "You added {3/4} and {3 2/5}. For the area, multiply."
     }
    ],
-   "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = {3/4} × {3 2/5}. Rename {3 2/5} as a fraction greater than 1: 3 × 5 + 2 = 17. So {3 2/5} = {17/5}. Multiply the tops: 3 × 17 = 51. Multiply the bottoms: 4 × 5 = 20. The product is {51/20}. As a mixed number: {2 11/20} square feet.",
+   "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = {3/4} × {3 2/5}. Change {3 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 2 = 17. So {3 2/5} = {17/5}. Multiply the numerators: 3 × 17 = 51. Multiply the denominators: 4 × 5 = 20. The product is {51/20}. As a mixed number: {2 11/20} square feet.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -2307,7 +2307,7 @@ window.SETS = {
    "key": "{8/5} × {2/1}",
    "traps": [],
    "hint": "The same amount 2 times: multiply {1 3/5} by 2.",
-   "explain": "The same amount, 2 times: multiply. The two numbers are {1 3/5} and 2. Rename {1 3/5} as a fraction greater than 1: 1 × 5 + 3 = 8. So {1 3/5} = {8/5}. Write 2 as {2/1}. So you multiply {8/5} × {2/1}.",
+   "explain": "The same amount, 2 times: multiply. The two numbers are {1 3/5} and 2. Change {1 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 3 = 8. So {1 3/5} = {8/5}. Write 2 as {2/1}. So you multiply {8/5} × {2/1}.",
    "check": {
     "kind": "wm",
     "k": 2,
@@ -2340,7 +2340,7 @@ window.SETS = {
     }
    ],
    "hint": "The same amount 2 times: multiply {1 3/5} by 2.",
-   "explain": "Multiply {1 3/5} by 2. Write 2 as {2/1}. Rename {1 3/5} as a fraction greater than 1: 1 × 5 + 3 = 8. So {1 3/5} = {8/5}. Multiply the tops: 8 × 2 = 16. Multiply the bottoms: 5 × 1 = 5. The product is {16/5}. As a mixed number: {3 1/5} pounds.",
+   "explain": "Multiply {1 3/5} by 2. Write 2 as {2/1}. Change {1 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 3 = 8. So {1 3/5} = {8/5}. Multiply the numerators: 8 × 2 = 16. Multiply the denominators: 5 × 1 = 5. The product is {16/5}. As a mixed number: {3 1/5} pounds.",
    "check": {
     "kind": "wm",
     "k": 2,
@@ -2365,15 +2365,15 @@ window.SETS = {
    "traps": [
     {
      "v": "8 3/10",
-     "why": "You multiplied the whole numbers (2 × 4) and the fractions ({3/5} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 4) and the fractions ({3/5} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "7 1/10",
      "why": "You added. \"{4 1/2} times as much\" means multiply."
     }
    ],
-   "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-   "explain": "Multiply: {2 3/5} × {4 1/2}. Rename {2 3/5} as a fraction greater than 1: 2 × 5 + 3 = 13. So {2 3/5} = {13/5}. Rename {4 1/2} as a fraction greater than 1: 4 × 2 + 1 = 9. So {4 1/2} = {9/2}. Multiply the tops: 13 × 9 = 117. Multiply the bottoms: 5 × 2 = 10. The product is {117/10}. As a mixed number: {11 7/10} pounds.",
+   "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+   "explain": "Multiply: {2 3/5} × {4 1/2}. Change {2 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 3 = 13. So {2 3/5} = {13/5}. Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}. Multiply the numerators: 13 × 9 = 117. Multiply the denominators: 5 × 2 = 10. The product is {117/10}. As a mixed number: {11 7/10} pounds.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2404,7 +2404,7 @@ window.SETS = {
    "traps": [
     {
      "v": "5 6/12",
-     "why": "You found {3/4} of the fraction part only, and kept the 5. Rename {5 2/3} as a fraction greater than 1 first."
+     "why": "You found {3/4} of the fraction part only, and kept the 5. Change {5 2/3} to an improper fraction first."
     },
     {
      "v": "3 3/4",
@@ -2415,8 +2415,8 @@ window.SETS = {
      "why": "You found the part that is left. The question asks about {3/4} of {5 2/3}."
     }
    ],
-   "hint": "Find {3/4} of {5 2/3}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-   "explain": "Find {3/4} of {5 2/3}. Rename {5 2/3} as a fraction greater than 1: 5 × 3 + 2 = 17. So {5 2/3} = {17/3}. {3/4} × {17/3}: Multiply the tops: 3 × 17 = 51. Multiply the bottoms: 4 × 3 = 12. The product is {51/12}. As a mixed number: {4 3/12} = {4 1/4} hours.",
+   "hint": "Find {3/4} of {5 2/3}: multiply. Change the mixed number to an improper fraction first.",
+   "explain": "Find {3/4} of {5 2/3}. Change {5 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 2 = 17. So {5 2/3} = {17/3}. {3/4} × {17/3}: Multiply the numerators: 3 × 17 = 51. Multiply the denominators: 4 × 3 = 12. The product is {51/12}. As a mixed number: {4 3/12} = {4 1/4} hours.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -2450,7 +2450,7 @@ window.SETS = {
    "traps": [
     {
      "v": "6 1/10",
-     "why": "You multiplied the whole numbers (3 × 2) and the fractions ({1/2} × {1/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (3 × 2) and the fractions ({1/2} × {1/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "11 2/5",
@@ -2461,8 +2461,8 @@ window.SETS = {
      "why": "You added the two sides. To find the area, multiply them."
     }
    ],
-   "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-   "explain": "Area = {3 1/2} × {2 1/5}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Rename {2 1/5} as a fraction greater than 1: 2 × 5 + 1 = 11. So {2 1/5} = {11/5}. Multiply the tops: 7 × 11 = 77. Multiply the bottoms: 2 × 5 = 10. The product is {77/10}. As a mixed number: {7 7/10} square feet.",
+   "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+   "explain": "Area = {3 1/2} × {2 1/5}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Change {2 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 1 = 11. So {2 1/5} = {11/5}. Multiply the numerators: 7 × 11 = 77. Multiply the denominators: 2 × 5 = 10. The product is {77/10}. As a mixed number: {7 7/10} square feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2495,7 +2495,7 @@ window.SETS = {
    "key": "{7/3} × {9/4}",
    "traps": [],
    "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-   "explain": "\"Times as many\" means multiply. The two numbers are {2 1/3} and {2 1/4}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. So you multiply {7/3} × {9/4}.",
+   "explain": "\"Times as many\" means multiply. The two numbers are {2 1/3} and {2 1/4}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. So you multiply {7/3} × {9/4}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2526,15 +2526,15 @@ window.SETS = {
    "traps": [
     {
      "v": "4 1/12",
-     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "4 7/12",
      "why": "You added the two mixed numbers. \"Times as many\" means multiply."
     }
    ],
-   "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-   "explain": "{2 1/3} × {2 1/4}: Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Multiply the tops: 7 × 9 = 63. Multiply the bottoms: 3 × 4 = 12. The product is {63/12}. As a mixed number: {5 3/12} = {5 1/4} baskets.",
+   "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+   "explain": "{2 1/3} × {2 1/4}: Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Multiply the numerators: 7 × 9 = 63. Multiply the denominators: 3 × 4 = 12. The product is {63/12}. As a mixed number: {5 3/12} = {5 1/4} baskets.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2569,22 +2569,22 @@ window.SETS = {
    "choices": [
     {
      "t": "{12/12}",
-     "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+     "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
     },
     {
      "t": "{9/8}",
-     "why": "You added the bottoms. Multiply the bottoms too."
+     "why": "You added the denominators. Multiply the denominators too."
     },
     {
      "t": "{9/16}"
     },
     {
      "t": "{6/8}",
-     "why": "You added the tops and you added the bottoms. To find the area, multiply."
+     "why": "You added the numerators and you added the denominators. To find the area, multiply."
     }
    ],
    "answer": 2,
-   "explain": "Area = length × width = {3/4} × {3/4}. Multiply the tops: 3 × 3 = 9. Multiply the bottoms: 4 × 4 = 16. The product is {9/16}. So the area is {9/16} square unit.",
+   "explain": "Area = length × width = {3/4} × {3/4}. Multiply the numerators: 3 × 3 = 9. Multiply the denominators: 4 × 4 = 16. The product is {9/16}. So the area is {9/16} square unit.",
    "check": {
     "kind": "ff",
     "a": 3,
@@ -2606,7 +2606,7 @@ window.SETS = {
    "choices": [
     {
      "t": "{2 1/2}",
-     "why": "You found {1/2} of the whole number 5 only. Use all of {5 5/7}: rename it as a fraction greater than 1."
+     "why": "You found {1/2} of the whole number 5 only. Use all of {5 5/7}: change it to an improper fraction."
     },
     {
      "t": "{2 6/7}"
@@ -2617,11 +2617,11 @@ window.SETS = {
     },
     {
      "t": "{5 5/14}",
-     "why": "You found {1/2} of the fraction part only, and kept the 5. Rename {5 5/7} as a fraction greater than 1 first. Then multiply."
+     "why": "You found {1/2} of the fraction part only, and kept the 5. Change {5 5/7} to an improper fraction first. Then multiply."
     }
    ],
    "answer": 1,
-   "explain": "Find {1/2} of {5 5/7}. Rename {5 5/7} as a fraction greater than 1: 5 × 7 + 5 = 40. So {5 5/7} = {40/7}. {1/2} × {40/7}: Multiply the tops: 1 × 40 = 40. Multiply the bottoms: 2 × 7 = 14. The product is {40/14}. As a mixed number: {2 12/14} = {2 6/7}.",
+   "explain": "Find {1/2} of {5 5/7}. Change {5 5/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 5 = 35. Then add the numerator: 35 + 5 = 40. So {5 5/7} = {40/7}. {1/2} × {40/7}: Multiply the numerators: 1 × 40 = 40. Multiply the denominators: 2 × 7 = 14. The product is {40/14}. As a mixed number: {2 12/14} = {2 6/7}.",
    "check": {
     "kind": "fm",
     "u": 1,
@@ -2648,14 +2648,14 @@ window.SETS = {
     },
     {
      "t": "{1 3/5} × {1 2/3} = {1 2/5}",
-     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({3/5} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({3/5} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "t": "{8/5} × {5/3} = {40/15}"
     },
     {
      "t": "{5/5} × {5/3} = {25/15}",
-     "why": "{1 3/5} is not {5/5}. Multiply the whole number by the bottom, then add the top: 1 × 5 + 3 = 8."
+     "why": "{1 3/5} is not {5/5}. Multiply the denominator times the whole number, then add the numerator: 5 × 1 + 3 = 8."
     },
     {
      "t": "{1 3/5} × {1 2/3} = {2 2/3}"
@@ -2665,7 +2665,7 @@ window.SETS = {
     2,
     4
    ],
-   "explain": "Rename {1 3/5} as a fraction greater than 1: 1 × 5 + 3 = 8. So {1 3/5} = {8/5}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 8 × 5 = 40. Multiply the bottoms: 5 × 3 = 15. The product is {40/15}. As a mixed number: {2 10/15} = {2 2/3}. So {8/5} × {5/3} = {40/15} and {1 3/5} × {1 2/3} = {2 2/3} both model the problem.",
+   "explain": "Change {1 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 3 = 8. So {1 3/5} = {8/5}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 8 × 5 = 40. Multiply the denominators: 5 × 3 = 15. The product is {40/15}. As a mixed number: {2 10/15} = {2 2/3}. So {8/5} × {5/3} = {40/15} and {1 3/5} × {1 2/3} = {2 2/3} both model the problem.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2704,11 +2704,11 @@ window.SETS = {
     },
     {
      "t": "{15 3/20}",
-     "why": "You multiplied the whole numbers (5 × 3) and the fractions ({1/5} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (5 × 3) and the fractions ({1/5} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     }
    ],
    "answer": 0,
-   "explain": "Area = length × width = {5 1/5} × {3 3/4}. Rename {5 1/5} as a fraction greater than 1: 5 × 5 + 1 = 26. So {5 1/5} = {26/5}. Rename {3 3/4} as a fraction greater than 1: 3 × 4 + 3 = 15. So {3 3/4} = {15/4}. Multiply the tops: 26 × 15 = 390. Multiply the bottoms: 5 × 4 = 20. The product is {390/20}. As a mixed number: {19 10/20} = {19 1/2}. The area is {19 1/2} square meters.",
+   "explain": "Area = length × width = {5 1/5} × {3 3/4}. Change {5 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 5 = 25. Then add the numerator: 25 + 1 = 26. So {5 1/5} = {26/5}. Change {3 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 3 = 15. So {3 3/4} = {15/4}. Multiply the numerators: 26 × 15 = 390. Multiply the denominators: 5 × 4 = 20. The product is {390/20}. As a mixed number: {19 10/20} = {19 1/2}. The area is {19 1/2} square meters.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2741,18 +2741,18 @@ window.SETS = {
    "traps": [
     {
      "v": "7 2/12",
-     "why": "You multiplied only the fraction part of {7 1/4} and kept the 7. Rename {7 1/4} as a fraction greater than 1 first."
+     "why": "You multiplied only the fraction part of {7 1/4} and kept the 7. Change {7 1/4} to an improper fraction first."
     },
     {
      "v": "4 2/3",
-     "why": "You multiplied only the whole number part of {7 1/4}. Rename all of {7 1/4} as a fraction greater than 1."
+     "why": "You multiplied only the whole number part of {7 1/4}. Change all of {7 1/4} to an improper fraction."
     },
     {
      "v": "7 11/12",
      "why": "You added the two numbers. Multiply them."
     }
    ],
-   "explain": "Rename {7 1/4} as a fraction greater than 1: 7 × 4 + 1 = 29. So {7 1/4} = {29/4}. Multiply the tops: 29 × 2 = 58. Multiply the bottoms: 4 × 3 = 12. The product is {58/12}. As a mixed number: {4 10/12} = {4 5/6}.",
+   "explain": "Change {7 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 7 = 28. Then add the numerator: 28 + 1 = 29. So {7 1/4} = {29/4}. Multiply the numerators: 29 × 2 = 58. Multiply the denominators: 4 × 3 = 12. The product is {58/12}. As a mixed number: {4 10/12} = {4 5/6}.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -2788,10 +2788,10 @@ window.SETS = {
     },
     {
      "v": "3 2/7",
-     "why": "Your answer is {3 2/7}, the number you started with. Multiply only the top by 5, not the bottom."
+     "why": "Your answer is {3 2/7}, the number you started with. Multiply only the numerator by 5, not the denominator."
     }
    ],
-   "explain": "Write 5 as {5/1}. Rename {3 2/7} as a fraction greater than 1: 3 × 7 + 2 = 23. So {3 2/7} = {23/7}. Multiply the tops: 5 × 23 = 115. Multiply the bottoms: 1 × 7 = 7. The product is {115/7}. As a mixed number: {16 3/7}.",
+   "explain": "Write 5 as {5/1}. Change {3 2/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 3 = 21. Then add the numerator: 21 + 2 = 23. So {3 2/7} = {23/7}. Multiply the numerators: 5 × 23 = 115. Multiply the denominators: 1 × 7 = 7. The product is {115/7}. As a mixed number: {16 3/7}.",
    "check": {
     "kind": "wm",
     "k": 5,
@@ -2818,14 +2818,14 @@ window.SETS = {
    "traps": [
     {
      "v": "12 5/18",
-     "why": "You multiplied the whole numbers (6 × 2) and the fractions ({1/3} × {5/6}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (6 × 2) and the fractions ({1/3} × {5/6}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "9 1/6",
      "why": "You added the two mixed numbers. Multiply them."
     }
    ],
-   "explain": "Rename {6 1/3} as a fraction greater than 1: 6 × 3 + 1 = 19. So {6 1/3} = {19/3}. Rename {2 5/6} as a fraction greater than 1: 2 × 6 + 5 = 17. So {2 5/6} = {17/6}. Multiply the tops: 19 × 17 = 323. Multiply the bottoms: 3 × 6 = 18. The product is {323/18}. As a mixed number: {17 17/18}.",
+   "explain": "Change {6 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 6 = 18. Then add the numerator: 18 + 1 = 19. So {6 1/3} = {19/3}. Change {2 5/6} to an improper fraction. Multiply the denominator times the whole number: 6 × 2 = 12. Then add the numerator: 12 + 5 = 17. So {2 5/6} = {17/6}. Multiply the numerators: 19 × 17 = 323. Multiply the denominators: 3 × 6 = 18. The product is {323/18}. As a mixed number: {17 17/18}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -2865,7 +2865,7 @@ window.SETS = {
    "eqp": null,
    "key": "{4/5} × {17/4}",
    "traps": [],
-   "explain": "Area = length × width. The two side lengths are {4/5} and {4 1/4}. Rename {4 1/4} as a fraction greater than 1: 4 × 4 + 1 = 17. So {4 1/4} = {17/4}. So you multiply {4/5} × {17/4}.",
+   "explain": "Area = length × width. The two side lengths are {4/5} and {4 1/4}. Change {4 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 4 = 16. Then add the numerator: 16 + 1 = 17. So {4 1/4} = {17/4}. So you multiply {4/5} × {17/4}.",
    "check": {
     "kind": "fm",
     "u": 4,
@@ -2899,14 +2899,14 @@ window.SETS = {
    "traps": [
     {
      "v": "3 1/5",
-     "why": "You multiplied {4/5} by 4 only. Use all of {4 1/4}: rename it as a fraction greater than 1."
+     "why": "You multiplied {4/5} by 4 only. Use all of {4 1/4}: change it to an improper fraction."
     },
     {
      "v": "5 1/20",
      "why": "You added {4/5} and {4 1/4}. For the area, multiply."
     }
    ],
-   "explain": "Area = {4/5} × {4 1/4}. Rename {4 1/4} as a fraction greater than 1: 4 × 4 + 1 = 17. So {4 1/4} = {17/4}. Multiply the tops: 4 × 17 = 68. Multiply the bottoms: 5 × 4 = 20. The product is {68/20}. As a mixed number: {3 8/20} = {3 2/5} square meters.",
+   "explain": "Area = {4/5} × {4 1/4}. Change {4 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 4 = 16. Then add the numerator: 16 + 1 = 17. So {4 1/4} = {17/4}. Multiply the numerators: 4 × 17 = 68. Multiply the denominators: 5 × 4 = 20. The product is {68/20}. As a mixed number: {3 8/20} = {3 2/5} square meters.",
    "check": {
     "kind": "fm",
     "u": 4,
@@ -2933,7 +2933,7 @@ window.SETS = {
    "eqp": null,
    "key": "{6/5} × {4/1}",
    "traps": [],
-   "explain": "The same amount, 4 times: multiply. The two numbers are {1 1/5} and 4. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Write 4 as {4/1}. So you multiply {6/5} × {4/1}.",
+   "explain": "The same amount, 4 times: multiply. The two numbers are {1 1/5} and 4. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Write 4 as {4/1}. So you multiply {6/5} × {4/1}.",
    "check": {
     "kind": "wm",
     "k": 4,
@@ -2965,7 +2965,7 @@ window.SETS = {
      "why": "You added 4. The same amount 4 times means multiply."
     }
    ],
-   "explain": "Multiply {1 1/5} by 4. Write 4 as {4/1}. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the tops: 6 × 4 = 24. Multiply the bottoms: 5 × 1 = 5. The product is {24/5}. As a mixed number: {4 4/5} yards.",
+   "explain": "Multiply {1 1/5} by 4. Write 4 as {4/1}. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the numerators: 6 × 4 = 24. Multiply the denominators: 5 × 1 = 5. The product is {24/5}. As a mixed number: {4 4/5} yards.",
    "check": {
     "kind": "wm",
     "k": 4,
@@ -2990,14 +2990,14 @@ window.SETS = {
    "traps": [
     {
      "v": "10 2/5",
-     "why": "You multiplied the whole numbers (2 × 5) and the fractions ({4/5} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (2 × 5) and the fractions ({4/5} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "8 3/10",
      "why": "You added. \"{5 1/2} times as much\" means multiply."
     }
    ],
-   "explain": "Multiply: {2 4/5} × {5 1/2}. Rename {2 4/5} as a fraction greater than 1: 2 × 5 + 4 = 14. So {2 4/5} = {14/5}. Rename {5 1/2} as a fraction greater than 1: 5 × 2 + 1 = 11. So {5 1/2} = {11/2}. Multiply the tops: 14 × 11 = 154. Multiply the bottoms: 5 × 2 = 10. The product is {154/10}. As a mixed number: {15 4/10} = {15 2/5} miles.",
+   "explain": "Multiply: {2 4/5} × {5 1/2}. Change {2 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 4 = 14. So {2 4/5} = {14/5}. Change {5 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 5 = 10. Then add the numerator: 10 + 1 = 11. So {5 1/2} = {11/2}. Multiply the numerators: 14 × 11 = 154. Multiply the denominators: 5 × 2 = 10. The product is {154/10}. As a mixed number: {15 4/10} = {15 2/5} miles.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3028,7 +3028,7 @@ window.SETS = {
    "traps": [
     {
      "v": "5 6/14",
-     "why": "You found {6/7} of the fraction part only, and kept the 5. Rename {5 1/2} as a fraction greater than 1 first."
+     "why": "You found {6/7} of the fraction part only, and kept the 5. Change {5 1/2} to an improper fraction first."
     },
     {
      "v": "4 2/7",
@@ -3039,7 +3039,7 @@ window.SETS = {
      "why": "You found the part that is left. The question asks about {6/7} of {5 1/2}."
     }
    ],
-   "explain": "Find {6/7} of {5 1/2}. Rename {5 1/2} as a fraction greater than 1: 5 × 2 + 1 = 11. So {5 1/2} = {11/2}. {6/7} × {11/2}: Multiply the tops: 6 × 11 = 66. Multiply the bottoms: 7 × 2 = 14. The product is {66/14}. As a mixed number: {4 10/14} = {4 5/7} quarts.",
+   "explain": "Find {6/7} of {5 1/2}. Change {5 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 5 = 10. Then add the numerator: 10 + 1 = 11. So {5 1/2} = {11/2}. {6/7} × {11/2}: Multiply the numerators: 6 × 11 = 66. Multiply the denominators: 7 × 2 = 14. The product is {66/14}. As a mixed number: {4 10/14} = {4 5/7} quarts.",
    "check": {
     "kind": "fm",
     "u": 6,
@@ -3073,7 +3073,7 @@ window.SETS = {
    "traps": [
     {
      "v": "12 1/3",
-     "why": "You multiplied the whole numbers (6 × 2) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (6 × 2) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "18 1/3",
@@ -3084,7 +3084,7 @@ window.SETS = {
      "why": "You added the two sides. To find the area, multiply them."
     }
    ],
-   "explain": "Area = {6 1/2} × {2 2/3}. Rename {6 1/2} as a fraction greater than 1: 6 × 2 + 1 = 13. So {6 1/2} = {13/2}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Multiply the tops: 13 × 8 = 104. Multiply the bottoms: 2 × 3 = 6. The product is {104/6}. As a mixed number: {17 2/6} = {17 1/3} square meters.",
+   "explain": "Area = {6 1/2} × {2 2/3}. Change {6 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 6 = 12. Then add the numerator: 12 + 1 = 13. So {6 1/2} = {13/2}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Multiply the numerators: 13 × 8 = 104. Multiply the denominators: 2 × 3 = 6. The product is {104/6}. As a mixed number: {17 2/6} = {17 1/3} square meters.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3116,7 +3116,7 @@ window.SETS = {
    "eqp": null,
    "key": "{16/5} × {5/3}",
    "traps": [],
-   "explain": "\"Times as many\" means multiply. The two numbers are {3 1/5} and {1 2/3}. Rename {3 1/5} as a fraction greater than 1: 3 × 5 + 1 = 16. So {3 1/5} = {16/5}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {16/5} × {5/3}.",
+   "explain": "\"Times as many\" means multiply. The two numbers are {3 1/5} and {1 2/3}. Change {3 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 1 = 16. So {3 1/5} = {16/5}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {16/5} × {5/3}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3147,14 +3147,14 @@ window.SETS = {
    "traps": [
     {
      "v": "3 2/15",
-     "why": "You multiplied the whole numbers (3 × 1) and the fractions ({1/5} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (3 × 1) and the fractions ({1/5} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "4 13/15",
      "why": "You added the two mixed numbers. \"Times as many\" means multiply."
     }
    ],
-   "explain": "{3 1/5} × {1 2/3}: Rename {3 1/5} as a fraction greater than 1: 3 × 5 + 1 = 16. So {3 1/5} = {16/5}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 16 × 5 = 80. Multiply the bottoms: 5 × 3 = 15. The product is {80/15}. As a mixed number: {5 5/15} = {5 1/3} buckets.",
+   "explain": "{3 1/5} × {1 2/3}: Change {3 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 1 = 16. So {3 1/5} = {16/5}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 16 × 5 = 80. Multiply the denominators: 5 × 3 = 15. The product is {80/15}. As a mixed number: {5 5/15} = {5 1/3} buckets.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3189,22 +3189,22 @@ window.SETS = {
    "choices": [
     {
      "t": "{3/8}",
-     "why": "You added the bottoms. Multiply the bottoms too."
+     "why": "You added the denominators. Multiply the denominators too."
     },
     {
      "t": "{4/12}",
-     "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+     "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
     },
     {
      "t": "{4/8}",
-     "why": "You added the tops and you added the bottoms. To find the area, multiply."
+     "why": "You added the numerators and you added the denominators. To find the area, multiply."
     },
     {
      "t": "{3/16}"
     }
    ],
    "answer": 3,
-   "explain": "Area = length × width = {1/4} × {3/4}. Multiply the tops: 1 × 3 = 3. Multiply the bottoms: 4 × 4 = 16. The product is {3/16}. So the area is {3/16} square unit.",
+   "explain": "Area = length × width = {1/4} × {3/4}. Multiply the numerators: 1 × 3 = 3. Multiply the denominators: 4 × 4 = 16. The product is {3/16}. So the area is {3/16} square unit.",
    "check": {
     "kind": "ff",
     "a": 1,
@@ -3226,14 +3226,14 @@ window.SETS = {
    "choices": [
     {
      "t": "{3 4/15}",
-     "why": "You found {4/5} of the fraction part only, and kept the 3. Rename {3 1/3} as a fraction greater than 1 first. Then multiply."
+     "why": "You found {4/5} of the fraction part only, and kept the 3. Change {3 1/3} to an improper fraction first. Then multiply."
     },
     {
      "t": "{2 2/3}"
     },
     {
      "t": "{2 2/5}",
-     "why": "You found {4/5} of the whole number 3 only. Use all of {3 1/3}: rename it as a fraction greater than 1."
+     "why": "You found {4/5} of the whole number 3 only. Use all of {3 1/3}: change it to an improper fraction."
     },
     {
      "t": "{4 2/15}",
@@ -3241,7 +3241,7 @@ window.SETS = {
     }
    ],
    "answer": 1,
-   "explain": "Find {4/5} of {3 1/3}. Rename {3 1/3} as a fraction greater than 1: 3 × 3 + 1 = 10. So {3 1/3} = {10/3}. {4/5} × {10/3}: Multiply the tops: 4 × 10 = 40. Multiply the bottoms: 5 × 3 = 15. The product is {40/15}. As a mixed number: {2 10/15} = {2 2/3}.",
+   "explain": "Find {4/5} of {3 1/3}. Change {3 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 1 = 10. So {3 1/3} = {10/3}. {4/5} × {10/3}: Multiply the numerators: 4 × 10 = 40. Multiply the denominators: 5 × 3 = 15. The product is {40/15}. As a mixed number: {2 10/15} = {2 2/3}.",
    "check": {
     "kind": "fm",
     "u": 4,
@@ -3267,7 +3267,7 @@ window.SETS = {
     },
     {
      "t": "{4/4} × {8/3} = {32/12}",
-     "why": "{1 1/4} is not {4/4}. Multiply the whole number by the bottom, then add the top: 1 × 4 + 1 = 5."
+     "why": "{1 1/4} is not {4/4}. Multiply the denominator times the whole number, then add the numerator: 4 × 1 + 1 = 5."
     },
     {
      "t": "{1 1/4} × {2 2/3} = {3 11/12}",
@@ -3278,14 +3278,14 @@ window.SETS = {
     },
     {
      "t": "{1 1/4} × {2 2/3} = {2 1/6}",
-     "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/4} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/4} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     }
    ],
    "answer": [
     0,
     3
    ],
-   "explain": "Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Multiply the tops: 5 × 8 = 40. Multiply the bottoms: 4 × 3 = 12. The product is {40/12}. As a mixed number: {3 4/12} = {3 1/3}. So {5/4} × {8/3} = {40/12} and {1 1/4} × {2 2/3} = {3 1/3} both model the problem.",
+   "explain": "Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Multiply the numerators: 5 × 8 = 40. Multiply the denominators: 4 × 3 = 12. The product is {40/12}. As a mixed number: {3 4/12} = {3 1/3}. So {5/4} × {8/3} = {40/12} and {1 1/4} × {2 2/3} = {3 1/3} both model the problem.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3324,11 +3324,11 @@ window.SETS = {
     },
     {
      "t": "{25 1/2}",
-     "why": "You multiplied the whole numbers (5 × 5) and the fractions ({3/4} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (5 × 5) and the fractions ({3/4} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     }
    ],
    "answer": 0,
-   "explain": "Area = length × width = {5 3/4} × {5 2/3}. Rename {5 3/4} as a fraction greater than 1: 5 × 4 + 3 = 23. So {5 3/4} = {23/4}. Rename {5 2/3} as a fraction greater than 1: 5 × 3 + 2 = 17. So {5 2/3} = {17/3}. Multiply the tops: 23 × 17 = 391. Multiply the bottoms: 4 × 3 = 12. The product is {391/12}. As a mixed number: {32 7/12}. The area is {32 7/12} square meters.",
+   "explain": "Area = length × width = {5 3/4} × {5 2/3}. Change {5 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 5 = 20. Then add the numerator: 20 + 3 = 23. So {5 3/4} = {23/4}. Change {5 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 2 = 17. So {5 2/3} = {17/3}. Multiply the numerators: 23 × 17 = 391. Multiply the denominators: 4 × 3 = 12. The product is {391/12}. As a mixed number: {32 7/12}. The area is {32 7/12} square meters.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3361,18 +3361,18 @@ window.SETS = {
    "traps": [
     {
      "v": "5 8/15",
-     "why": "You multiplied only the fraction part of {5 4/5} and kept the 5. Rename {5 4/5} as a fraction greater than 1 first."
+     "why": "You multiplied only the fraction part of {5 4/5} and kept the 5. Change {5 4/5} to an improper fraction first."
     },
     {
      "v": "3 1/3",
-     "why": "You multiplied only the whole number part of {5 4/5}. Rename all of {5 4/5} as a fraction greater than 1."
+     "why": "You multiplied only the whole number part of {5 4/5}. Change all of {5 4/5} to an improper fraction."
     },
     {
      "v": "6 7/15",
      "why": "You added the two numbers. Multiply them."
     }
    ],
-   "explain": "Rename {5 4/5} as a fraction greater than 1: 5 × 5 + 4 = 29. So {5 4/5} = {29/5}. Multiply the tops: 2 × 29 = 58. Multiply the bottoms: 3 × 5 = 15. The product is {58/15}. As a mixed number: {3 13/15}.",
+   "explain": "Change {5 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 5 = 25. Then add the numerator: 25 + 4 = 29. So {5 4/5} = {29/5}. Multiply the numerators: 2 × 29 = 58. Multiply the denominators: 3 × 5 = 15. The product is {58/15}. As a mixed number: {3 13/15}.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -3408,10 +3408,10 @@ window.SETS = {
     },
     {
      "v": "5 3/4",
-     "why": "Your answer is {5 3/4}, the number you started with. Multiply only the top by 5, not the bottom."
+     "why": "Your answer is {5 3/4}, the number you started with. Multiply only the numerator by 5, not the denominator."
     }
    ],
-   "explain": "Write 5 as {5/1}. Rename {5 3/4} as a fraction greater than 1: 5 × 4 + 3 = 23. So {5 3/4} = {23/4}. Multiply the tops: 23 × 5 = 115. Multiply the bottoms: 4 × 1 = 4. The product is {115/4}. As a mixed number: {28 3/4}.",
+   "explain": "Write 5 as {5/1}. Change {5 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 5 = 20. Then add the numerator: 20 + 3 = 23. So {5 3/4} = {23/4}. Multiply the numerators: 23 × 5 = 115. Multiply the denominators: 4 × 1 = 4. The product is {115/4}. As a mixed number: {28 3/4}.",
    "check": {
     "kind": "wm",
     "k": 5,
@@ -3438,14 +3438,14 @@ window.SETS = {
    "traps": [
     {
      "v": "16 3/16",
-     "why": "You multiplied the whole numbers (4 × 4) and the fractions ({3/4} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (4 × 4) and the fractions ({3/4} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "9",
      "why": "You added the two mixed numbers. Multiply them."
     }
    ],
-   "explain": "Rename {4 3/4} as a fraction greater than 1: 4 × 4 + 3 = 19. So {4 3/4} = {19/4}. Rename {4 1/4} as a fraction greater than 1: 4 × 4 + 1 = 17. So {4 1/4} = {17/4}. Multiply the tops: 19 × 17 = 323. Multiply the bottoms: 4 × 4 = 16. The product is {323/16}. As a mixed number: {20 3/16}.",
+   "explain": "Change {4 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 4 = 16. Then add the numerator: 16 + 3 = 19. So {4 3/4} = {19/4}. Change {4 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 4 = 16. Then add the numerator: 16 + 1 = 17. So {4 1/4} = {17/4}. Multiply the numerators: 19 × 17 = 323. Multiply the denominators: 4 × 4 = 16. The product is {323/16}. As a mixed number: {20 3/16}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3485,7 +3485,7 @@ window.SETS = {
    "eqp": null,
    "key": "{3/8} × {22/5}",
    "traps": [],
-   "explain": "Area = length × width. The two side lengths are {3/8} and {4 2/5}. Rename {4 2/5} as a fraction greater than 1: 4 × 5 + 2 = 22. So {4 2/5} = {22/5}. So you multiply {3/8} × {22/5}.",
+   "explain": "Area = length × width. The two side lengths are {3/8} and {4 2/5}. Change {4 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 2 = 22. So {4 2/5} = {22/5}. So you multiply {3/8} × {22/5}.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -3519,14 +3519,14 @@ window.SETS = {
    "traps": [
     {
      "v": "1 1/2",
-     "why": "You multiplied {3/8} by 4 only. Use all of {4 2/5}: rename it as a fraction greater than 1."
+     "why": "You multiplied {3/8} by 4 only. Use all of {4 2/5}: change it to an improper fraction."
     },
     {
      "v": "4 31/40",
      "why": "You added {3/8} and {4 2/5}. For the area, multiply."
     }
    ],
-   "explain": "Area = {3/8} × {4 2/5}. Rename {4 2/5} as a fraction greater than 1: 4 × 5 + 2 = 22. So {4 2/5} = {22/5}. Multiply the tops: 3 × 22 = 66. Multiply the bottoms: 8 × 5 = 40. The product is {66/40}. As a mixed number: {1 26/40} = {1 13/20} square feet.",
+   "explain": "Area = {3/8} × {4 2/5}. Change {4 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 2 = 22. So {4 2/5} = {22/5}. Multiply the numerators: 3 × 22 = 66. Multiply the denominators: 8 × 5 = 40. The product is {66/40}. As a mixed number: {1 26/40} = {1 13/20} square feet.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -3553,7 +3553,7 @@ window.SETS = {
    "eqp": null,
    "key": "{5/3} × {5/1}",
    "traps": [],
-   "explain": "The same amount, 5 times: multiply. The two numbers are {1 2/3} and 5. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Write 5 as {5/1}. So you multiply {5/3} × {5/1}.",
+   "explain": "The same amount, 5 times: multiply. The two numbers are {1 2/3} and 5. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Write 5 as {5/1}. So you multiply {5/3} × {5/1}.",
    "check": {
     "kind": "wm",
     "k": 5,
@@ -3585,7 +3585,7 @@ window.SETS = {
      "why": "You added 5. The same amount 5 times means multiply."
     }
    ],
-   "explain": "Multiply {1 2/3} by 5. Write 5 as {5/1}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 5 × 5 = 25. Multiply the bottoms: 3 × 1 = 3. The product is {25/3}. As a mixed number: {8 1/3} liters.",
+   "explain": "Multiply {1 2/3} by 5. Write 5 as {5/1}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 5 × 5 = 25. Multiply the denominators: 3 × 1 = 3. The product is {25/3}. As a mixed number: {8 1/3} liters.",
    "check": {
     "kind": "wm",
     "k": 5,
@@ -3610,14 +3610,14 @@ window.SETS = {
    "traps": [
     {
      "v": "8 2/15",
-     "why": "You multiplied the whole numbers (4 × 2) and the fractions ({2/3} × {1/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (4 × 2) and the fractions ({2/3} × {1/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "6 13/15",
      "why": "You added. \"{2 1/5} times as much\" means multiply."
     }
    ],
-   "explain": "Multiply: {4 2/3} × {2 1/5}. Rename {4 2/3} as a fraction greater than 1: 4 × 3 + 2 = 14. So {4 2/3} = {14/3}. Rename {2 1/5} as a fraction greater than 1: 2 × 5 + 1 = 11. So {2 1/5} = {11/5}. Multiply the tops: 14 × 11 = 154. Multiply the bottoms: 3 × 5 = 15. The product is {154/15}. As a mixed number: {10 4/15} quarts.",
+   "explain": "Multiply: {4 2/3} × {2 1/5}. Change {4 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 4 = 12. Then add the numerator: 12 + 2 = 14. So {4 2/3} = {14/3}. Change {2 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 1 = 11. So {2 1/5} = {11/5}. Multiply the numerators: 14 × 11 = 154. Multiply the denominators: 3 × 5 = 15. The product is {154/15}. As a mixed number: {10 4/15} quarts.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3648,7 +3648,7 @@ window.SETS = {
    "traps": [
     {
      "v": "4 6/20",
-     "why": "You found {3/4} of the fraction part only, and kept the 4. Rename {4 2/5} as a fraction greater than 1 first."
+     "why": "You found {3/4} of the fraction part only, and kept the 4. Change {4 2/5} to an improper fraction first."
     },
     {
      "v": "3",
@@ -3659,7 +3659,7 @@ window.SETS = {
      "why": "You found the part that is left. The question asks about {3/4} of {4 2/5}."
     }
    ],
-   "explain": "Find {3/4} of {4 2/5}. Rename {4 2/5} as a fraction greater than 1: 4 × 5 + 2 = 22. So {4 2/5} = {22/5}. {3/4} × {22/5}: Multiply the tops: 3 × 22 = 66. Multiply the bottoms: 4 × 5 = 20. The product is {66/20}. As a mixed number: {3 6/20} = {3 3/10} yards.",
+   "explain": "Find {3/4} of {4 2/5}. Change {4 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 2 = 22. So {4 2/5} = {22/5}. {3/4} × {22/5}: Multiply the numerators: 3 × 22 = 66. Multiply the denominators: 4 × 5 = 20. The product is {66/20}. As a mixed number: {3 6/20} = {3 3/10} yards.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -3693,7 +3693,7 @@ window.SETS = {
    "traps": [
     {
      "v": "6 3/10",
-     "why": "You multiplied the whole numbers (6 × 1) and the fractions ({1/2} × {3/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (6 × 1) and the fractions ({1/2} × {3/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "16 1/5",
@@ -3704,7 +3704,7 @@ window.SETS = {
      "why": "You added the two sides. To find the area, multiply them."
     }
    ],
-   "explain": "Area = {6 1/2} × {1 3/5}. Rename {6 1/2} as a fraction greater than 1: 6 × 2 + 1 = 13. So {6 1/2} = {13/2}. Rename {1 3/5} as a fraction greater than 1: 1 × 5 + 3 = 8. So {1 3/5} = {8/5}. Multiply the tops: 13 × 8 = 104. Multiply the bottoms: 2 × 5 = 10. The product is {104/10}. As a mixed number: {10 4/10} = {10 2/5} square feet.",
+   "explain": "Area = {6 1/2} × {1 3/5}. Change {6 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 6 = 12. Then add the numerator: 12 + 1 = 13. So {6 1/2} = {13/2}. Change {1 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 3 = 8. So {1 3/5} = {8/5}. Multiply the numerators: 13 × 8 = 104. Multiply the denominators: 2 × 5 = 10. The product is {104/10}. As a mixed number: {10 4/10} = {10 2/5} square feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3736,7 +3736,7 @@ window.SETS = {
    "eqp": null,
    "key": "{11/3} × {7/3}",
    "traps": [],
-   "explain": "\"Times as many\" means multiply. The two numbers are {3 2/3} and {2 1/3}. Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. So you multiply {11/3} × {7/3}.",
+   "explain": "\"Times as many\" means multiply. The two numbers are {3 2/3} and {2 1/3}. Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. So you multiply {11/3} × {7/3}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3767,14 +3767,14 @@ window.SETS = {
    "traps": [
     {
      "v": "6 2/9",
-     "why": "You multiplied the whole numbers (3 × 2) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (3 × 2) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "6",
      "why": "You added the two mixed numbers. \"Times as many\" means multiply."
     }
    ],
-   "explain": "{3 2/3} × {2 1/3}: Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Multiply the tops: 11 × 7 = 77. Multiply the bottoms: 3 × 3 = 9. The product is {77/9}. As a mixed number: {8 5/9} jugs.",
+   "explain": "{3 2/3} × {2 1/3}: Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Multiply the numerators: 11 × 7 = 77. Multiply the denominators: 3 × 3 = 9. The product is {77/9}. As a mixed number: {8 5/9} jugs.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3812,19 +3812,19 @@ window.SETS = {
     },
     {
      "t": "{9/10}",
-     "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+     "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
     },
     {
      "t": "{6/11}",
-     "why": "You added the tops and you added the bottoms. To find the area, multiply."
+     "why": "You added the numerators and you added the denominators. To find the area, multiply."
     },
     {
      "t": "{5/11}",
-     "why": "You added the bottoms. Multiply the bottoms too."
+     "why": "You added the denominators. Multiply the denominators too."
     }
    ],
    "answer": 0,
-   "explain": "Area = length × width = {1/2} × {5/9}. Multiply the tops: 1 × 5 = 5. Multiply the bottoms: 2 × 9 = 18. The product is {5/18}. So the area is {5/18} square unit.",
+   "explain": "Area = length × width = {1/2} × {5/9}. Multiply the numerators: 1 × 5 = 5. Multiply the denominators: 2 × 9 = 18. The product is {5/18}. So the area is {5/18} square unit.",
    "check": {
     "kind": "ff",
     "a": 1,
@@ -3846,11 +3846,11 @@ window.SETS = {
    "choices": [
     {
      "t": "{6 1/14}",
-     "why": "You found {1/6} of the fraction part only, and kept the 6. Rename {6 3/7} as a fraction greater than 1 first. Then multiply."
+     "why": "You found {1/6} of the fraction part only, and kept the 6. Change {6 3/7} to an improper fraction first. Then multiply."
     },
     {
      "t": "1",
-     "why": "You found {1/6} of the whole number 6 only. Use all of {6 3/7}: rename it as a fraction greater than 1."
+     "why": "You found {1/6} of the whole number 6 only. Use all of {6 3/7}: change it to an improper fraction."
     },
     {
      "t": "{1 1/14}"
@@ -3861,7 +3861,7 @@ window.SETS = {
     }
    ],
    "answer": 2,
-   "explain": "Find {1/6} of {6 3/7}. Rename {6 3/7} as a fraction greater than 1: 6 × 7 + 3 = 45. So {6 3/7} = {45/7}. {1/6} × {45/7}: Multiply the tops: 1 × 45 = 45. Multiply the bottoms: 6 × 7 = 42. The product is {45/42}. As a mixed number: {1 3/42} = {1 1/14}.",
+   "explain": "Find {1/6} of {6 3/7}. Change {6 3/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 6 = 42. Then add the numerator: 42 + 3 = 45. So {6 3/7} = {45/7}. {1/6} × {45/7}: Multiply the numerators: 1 × 45 = 45. Multiply the denominators: 6 × 7 = 42. The product is {45/42}. As a mixed number: {1 3/42} = {1 1/14}.",
    "check": {
     "kind": "fm",
     "u": 1,
@@ -3884,11 +3884,11 @@ window.SETS = {
    "choices": [
     {
      "t": "{8/8} × {3/2} = {24/16}",
-     "why": "{1 7/8} is not {8/8}. Multiply the whole number by the bottom, then add the top: 1 × 8 + 7 = 15."
+     "why": "{1 7/8} is not {8/8}. Multiply the denominator times the whole number, then add the numerator: 8 × 1 + 7 = 15."
     },
     {
      "t": "{1 7/8} × {1 1/2} = {1 7/16}",
-     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({7/8} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({7/8} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "t": "{1 7/8} × {1 1/2} = {3 3/8}",
@@ -3905,7 +3905,7 @@ window.SETS = {
     3,
     4
    ],
-   "explain": "Rename {1 7/8} as a fraction greater than 1: 1 × 8 + 7 = 15. So {1 7/8} = {15/8}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 15 × 3 = 45. Multiply the bottoms: 8 × 2 = 16. The product is {45/16}. As a mixed number: {2 13/16}. So {15/8} × {3/2} = {45/16} and {1 7/8} × {1 1/2} = {2 13/16} both model the problem.",
+   "explain": "Change {1 7/8} to an improper fraction. Multiply the denominator times the whole number: 8 × 1 = 8. Then add the numerator: 8 + 7 = 15. So {1 7/8} = {15/8}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 15 × 3 = 45. Multiply the denominators: 8 × 2 = 16. The product is {45/16}. As a mixed number: {2 13/16}. So {15/8} × {3/2} = {45/16} and {1 7/8} × {1 1/2} = {2 13/16} both model the problem.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3937,7 +3937,7 @@ window.SETS = {
     },
     {
      "t": "{21 8/15}",
-     "why": "You multiplied the whole numbers (7 × 3) and the fractions ({2/3} × {4/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (7 × 3) and the fractions ({2/3} × {4/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "t": "{22 14/15}",
@@ -3948,7 +3948,7 @@ window.SETS = {
     }
    ],
    "answer": 3,
-   "explain": "Area = length × width = {7 2/3} × {3 4/5}. Rename {7 2/3} as a fraction greater than 1: 7 × 3 + 2 = 23. So {7 2/3} = {23/3}. Rename {3 4/5} as a fraction greater than 1: 3 × 5 + 4 = 19. So {3 4/5} = {19/5}. Multiply the tops: 23 × 19 = 437. Multiply the bottoms: 3 × 5 = 15. The product is {437/15}. As a mixed number: {29 2/15}. The area is {29 2/15} square feet.",
+   "explain": "Area = length × width = {7 2/3} × {3 4/5}. Change {7 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 7 = 21. Then add the numerator: 21 + 2 = 23. So {7 2/3} = {23/3}. Change {3 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 4 = 19. So {3 4/5} = {19/5}. Multiply the numerators: 23 × 19 = 437. Multiply the denominators: 3 × 5 = 15. The product is {437/15}. As a mixed number: {29 2/15}. The area is {29 2/15} square feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -3981,18 +3981,18 @@ window.SETS = {
    "traps": [
     {
      "v": "7 3/12",
-     "why": "You multiplied only the fraction part of {7 1/3} and kept the 7. Rename {7 1/3} as a fraction greater than 1 first."
+     "why": "You multiplied only the fraction part of {7 1/3} and kept the 7. Change {7 1/3} to an improper fraction first."
     },
     {
      "v": "5 1/4",
-     "why": "You multiplied only the whole number part of {7 1/3}. Rename all of {7 1/3} as a fraction greater than 1."
+     "why": "You multiplied only the whole number part of {7 1/3}. Change all of {7 1/3} to an improper fraction."
     },
     {
      "v": "8 1/12",
      "why": "You added the two numbers. Multiply them."
     }
    ],
-   "explain": "Rename {7 1/3} as a fraction greater than 1: 7 × 3 + 1 = 22. So {7 1/3} = {22/3}. Multiply the tops: 22 × 3 = 66. Multiply the bottoms: 3 × 4 = 12. The product is {66/12}. As a mixed number: {5 6/12} = {5 1/2}.",
+   "explain": "Change {7 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 7 = 21. Then add the numerator: 21 + 1 = 22. So {7 1/3} = {22/3}. Multiply the numerators: 22 × 3 = 66. Multiply the denominators: 3 × 4 = 12. The product is {66/12}. As a mixed number: {5 6/12} = {5 1/2}.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -4028,10 +4028,10 @@ window.SETS = {
     },
     {
      "v": "5 1/3",
-     "why": "Your answer is {5 1/3}, the number you started with. Multiply only the top by 8, not the bottom."
+     "why": "Your answer is {5 1/3}, the number you started with. Multiply only the numerator by 8, not the denominator."
     }
    ],
-   "explain": "Write 8 as {8/1}. Rename {5 1/3} as a fraction greater than 1: 5 × 3 + 1 = 16. So {5 1/3} = {16/3}. Multiply the tops: 8 × 16 = 128. Multiply the bottoms: 1 × 3 = 3. The product is {128/3}. As a mixed number: {42 2/3}.",
+   "explain": "Write 8 as {8/1}. Change {5 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 1 = 16. So {5 1/3} = {16/3}. Multiply the numerators: 8 × 16 = 128. Multiply the denominators: 1 × 3 = 3. The product is {128/3}. As a mixed number: {42 2/3}.",
    "check": {
     "kind": "wm",
     "k": 8,
@@ -4058,14 +4058,14 @@ window.SETS = {
    "traps": [
     {
      "v": "12 2/25",
-     "why": "You multiplied the whole numbers (6 × 2) and the fractions ({2/5} × {1/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (6 × 2) and the fractions ({2/5} × {1/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "8 3/5",
      "why": "You added the two mixed numbers. Multiply them."
     }
    ],
-   "explain": "Rename {6 2/5} as a fraction greater than 1: 6 × 5 + 2 = 32. So {6 2/5} = {32/5}. Rename {2 1/5} as a fraction greater than 1: 2 × 5 + 1 = 11. So {2 1/5} = {11/5}. Multiply the tops: 32 × 11 = 352. Multiply the bottoms: 5 × 5 = 25. The product is {352/25}. As a mixed number: {14 2/25}.",
+   "explain": "Change {6 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 6 = 30. Then add the numerator: 30 + 2 = 32. So {6 2/5} = {32/5}. Change {2 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 1 = 11. So {2 1/5} = {11/5}. Multiply the numerators: 32 × 11 = 352. Multiply the denominators: 5 × 5 = 25. The product is {352/25}. As a mixed number: {14 2/25}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4105,7 +4105,7 @@ window.SETS = {
    "eqp": null,
    "key": "{3/7} × {25/9}",
    "traps": [],
-   "explain": "Area = length × width. The two side lengths are {3/7} and {2 7/9}. Rename {2 7/9} as a fraction greater than 1: 2 × 9 + 7 = 25. So {2 7/9} = {25/9}. So you multiply {3/7} × {25/9}.",
+   "explain": "Area = length × width. The two side lengths are {3/7} and {2 7/9}. Change {2 7/9} to an improper fraction. Multiply the denominator times the whole number: 9 × 2 = 18. Then add the numerator: 18 + 7 = 25. So {2 7/9} = {25/9}. So you multiply {3/7} × {25/9}.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -4139,14 +4139,14 @@ window.SETS = {
    "traps": [
     {
      "v": "6/7",
-     "why": "You multiplied {3/7} by 2 only. Use all of {2 7/9}: rename it as a fraction greater than 1."
+     "why": "You multiplied {3/7} by 2 only. Use all of {2 7/9}: change it to an improper fraction."
     },
     {
      "v": "3 13/63",
      "why": "You added {3/7} and {2 7/9}. For the area, multiply."
     }
    ],
-   "explain": "Area = {3/7} × {2 7/9}. Rename {2 7/9} as a fraction greater than 1: 2 × 9 + 7 = 25. So {2 7/9} = {25/9}. Multiply the tops: 3 × 25 = 75. Multiply the bottoms: 7 × 9 = 63. The product is {75/63}. As a mixed number: {1 12/63} = {1 4/21} square feet.",
+   "explain": "Area = {3/7} × {2 7/9}. Change {2 7/9} to an improper fraction. Multiply the denominator times the whole number: 9 × 2 = 18. Then add the numerator: 18 + 7 = 25. So {2 7/9} = {25/9}. Multiply the numerators: 3 × 25 = 75. Multiply the denominators: 7 × 9 = 63. The product is {75/63}. As a mixed number: {1 12/63} = {1 4/21} square feet.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -4173,7 +4173,7 @@ window.SETS = {
    "eqp": null,
    "key": "{9/5} × {3/1}",
    "traps": [],
-   "explain": "The same amount, 3 times: multiply. The two numbers are {1 4/5} and 3. Rename {1 4/5} as a fraction greater than 1: 1 × 5 + 4 = 9. So {1 4/5} = {9/5}. Write 3 as {3/1}. So you multiply {9/5} × {3/1}.",
+   "explain": "The same amount, 3 times: multiply. The two numbers are {1 4/5} and 3. Change {1 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 4 = 9. So {1 4/5} = {9/5}. Write 3 as {3/1}. So you multiply {9/5} × {3/1}.",
    "check": {
     "kind": "wm",
     "k": 3,
@@ -4205,7 +4205,7 @@ window.SETS = {
      "why": "You added 3. The same amount 3 times means multiply."
     }
    ],
-   "explain": "Multiply {1 4/5} by 3. Write 3 as {3/1}. Rename {1 4/5} as a fraction greater than 1: 1 × 5 + 4 = 9. So {1 4/5} = {9/5}. Multiply the tops: 9 × 3 = 27. Multiply the bottoms: 5 × 1 = 5. The product is {27/5}. As a mixed number: {5 2/5} pounds.",
+   "explain": "Multiply {1 4/5} by 3. Write 3 as {3/1}. Change {1 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 4 = 9. So {1 4/5} = {9/5}. Multiply the numerators: 9 × 3 = 27. Multiply the denominators: 5 × 1 = 5. The product is {27/5}. As a mixed number: {5 2/5} pounds.",
    "check": {
     "kind": "wm",
     "k": 3,
@@ -4230,14 +4230,14 @@ window.SETS = {
    "traps": [
     {
      "v": "12 1/12",
-     "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/2} × {1/6}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/2} × {1/6}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "7 2/3",
      "why": "You added. \"{3 1/6} times as much\" means multiply."
     }
    ],
-   "explain": "Multiply: {4 1/2} × {3 1/6}. Rename {4 1/2} as a fraction greater than 1: 4 × 2 + 1 = 9. So {4 1/2} = {9/2}. Rename {3 1/6} as a fraction greater than 1: 3 × 6 + 1 = 19. So {3 1/6} = {19/6}. Multiply the tops: 9 × 19 = 171. Multiply the bottoms: 2 × 6 = 12. The product is {171/12}. As a mixed number: {14 3/12} = {14 1/4} pounds.",
+   "explain": "Multiply: {4 1/2} × {3 1/6}. Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}. Change {3 1/6} to an improper fraction. Multiply the denominator times the whole number: 6 × 3 = 18. Then add the numerator: 18 + 1 = 19. So {3 1/6} = {19/6}. Multiply the numerators: 9 × 19 = 171. Multiply the denominators: 2 × 6 = 12. The product is {171/12}. As a mixed number: {14 3/12} = {14 1/4} pounds.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4268,7 +4268,7 @@ window.SETS = {
    "traps": [
     {
      "v": "7 4/25",
-     "why": "You found {2/5} of the fraction part only, and kept the 7. Rename {7 2/5} as a fraction greater than 1 first."
+     "why": "You found {2/5} of the fraction part only, and kept the 7. Change {7 2/5} to an improper fraction first."
     },
     {
      "v": "2 4/5",
@@ -4279,7 +4279,7 @@ window.SETS = {
      "why": "You found the part that is left. The question asks about {2/5} of {7 2/5}."
     }
    ],
-   "explain": "Find {2/5} of {7 2/5}. Rename {7 2/5} as a fraction greater than 1: 7 × 5 + 2 = 37. So {7 2/5} = {37/5}. {2/5} × {37/5}: Multiply the tops: 2 × 37 = 74. Multiply the bottoms: 5 × 5 = 25. The product is {74/25}. As a mixed number: {2 24/25} hours.",
+   "explain": "Find {2/5} of {7 2/5}. Change {7 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 7 = 35. Then add the numerator: 35 + 2 = 37. So {7 2/5} = {37/5}. {2/5} × {37/5}: Multiply the numerators: 2 × 37 = 74. Multiply the denominators: 5 × 5 = 25. The product is {74/25}. As a mixed number: {2 24/25} hours.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -4313,7 +4313,7 @@ window.SETS = {
    "traps": [
     {
      "v": "7 4/9",
-     "why": "You multiplied the whole numbers (7 × 1) and the fractions ({2/3} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (7 × 1) and the fractions ({2/3} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "18 2/3",
@@ -4324,7 +4324,7 @@ window.SETS = {
      "why": "You added the two sides. To find the area, multiply them."
     }
    ],
-   "explain": "Area = {7 2/3} × {1 2/3}. Rename {7 2/3} as a fraction greater than 1: 7 × 3 + 2 = 23. So {7 2/3} = {23/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 23 × 5 = 115. Multiply the bottoms: 3 × 3 = 9. The product is {115/9}. As a mixed number: {12 7/9} square feet.",
+   "explain": "Area = {7 2/3} × {1 2/3}. Change {7 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 7 = 21. Then add the numerator: 21 + 2 = 23. So {7 2/3} = {23/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 23 × 5 = 115. Multiply the denominators: 3 × 3 = 9. The product is {115/9}. As a mixed number: {12 7/9} square feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4356,7 +4356,7 @@ window.SETS = {
    "eqp": null,
    "key": "{8/5} × {11/3}",
    "traps": [],
-   "explain": "\"Times as many\" means multiply. The two numbers are {1 3/5} and {3 2/3}. Rename {1 3/5} as a fraction greater than 1: 1 × 5 + 3 = 8. So {1 3/5} = {8/5}. Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. So you multiply {8/5} × {11/3}.",
+   "explain": "\"Times as many\" means multiply. The two numbers are {1 3/5} and {3 2/3}. Change {1 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 3 = 8. So {1 3/5} = {8/5}. Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. So you multiply {8/5} × {11/3}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4387,14 +4387,14 @@ window.SETS = {
    "traps": [
     {
      "v": "3 2/5",
-     "why": "You multiplied the whole numbers (1 × 3) and the fractions ({3/5} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 3) and the fractions ({3/5} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "5 4/15",
      "why": "You added the two mixed numbers. \"Times as many\" means multiply."
     }
    ],
-   "explain": "{1 3/5} × {3 2/3}: Rename {1 3/5} as a fraction greater than 1: 1 × 5 + 3 = 8. So {1 3/5} = {8/5}. Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. Multiply the tops: 8 × 11 = 88. Multiply the bottoms: 5 × 3 = 15. The product is {88/15}. As a mixed number: {5 13/15} baskets.",
+   "explain": "{1 3/5} × {3 2/3}: Change {1 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 3 = 8. So {1 3/5} = {8/5}. Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. Multiply the numerators: 8 × 11 = 88. Multiply the denominators: 5 × 3 = 15. The product is {88/15}. As a mixed number: {5 13/15} baskets.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4429,22 +4429,22 @@ window.SETS = {
    "choices": [
     {
      "t": "{9/11}",
-     "why": "You added the tops and you added the bottoms. To find the area, multiply."
+     "why": "You added the numerators and you added the denominators. To find the area, multiply."
     },
     {
      "t": "{8/18}"
     },
     {
      "t": "{16/9}",
-     "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+     "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
     },
     {
      "t": "{8/11}",
-     "why": "You added the bottoms. Multiply the bottoms too."
+     "why": "You added the denominators. Multiply the denominators too."
     }
    ],
    "answer": 1,
-   "explain": "Area = length × width = {8/9} × {1/2}. Multiply the tops: 8 × 1 = 8. Multiply the bottoms: 9 × 2 = 18. The product is {8/18}. In simplest form: {8/18} = {4/9}. So the area is {8/18} square unit.",
+   "explain": "Area = length × width = {8/9} × {1/2}. Multiply the numerators: 8 × 1 = 8. Multiply the denominators: 9 × 2 = 18. The product is {8/18}. In simplest form: {8/18} = {4/9}. So the area is {8/18} square unit.",
    "check": {
     "kind": "ff",
     "a": 8,
@@ -4466,11 +4466,11 @@ window.SETS = {
    "choices": [
     {
      "t": "{1 1/7}",
-     "why": "You found {2/7} of the whole number 4 only. Use all of {4 2/5}: rename it as a fraction greater than 1."
+     "why": "You found {2/7} of the whole number 4 only. Use all of {4 2/5}: change it to an improper fraction."
     },
     {
      "t": "{4 4/35}",
-     "why": "You found {2/7} of the fraction part only, and kept the 4. Rename {4 2/5} as a fraction greater than 1 first. Then multiply."
+     "why": "You found {2/7} of the fraction part only, and kept the 4. Change {4 2/5} to an improper fraction first. Then multiply."
     },
     {
      "t": "{1 9/35}"
@@ -4481,7 +4481,7 @@ window.SETS = {
     }
    ],
    "answer": 2,
-   "explain": "Find {2/7} of {4 2/5}. Rename {4 2/5} as a fraction greater than 1: 4 × 5 + 2 = 22. So {4 2/5} = {22/5}. {2/7} × {22/5}: Multiply the tops: 2 × 22 = 44. Multiply the bottoms: 7 × 5 = 35. The product is {44/35}. As a mixed number: {1 9/35}.",
+   "explain": "Find {2/7} of {4 2/5}. Change {4 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 2 = 22. So {4 2/5} = {22/5}. {2/7} × {22/5}: Multiply the numerators: 2 × 22 = 44. Multiply the denominators: 7 × 5 = 35. The product is {44/35}. As a mixed number: {1 9/35}.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -4514,18 +4514,18 @@ window.SETS = {
     },
     {
      "t": "{1 1/4} × {1 4/5} = {1 1/5}",
-     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/4} × {4/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/4} × {4/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "t": "{4/4} × {9/5} = {36/20}",
-     "why": "{1 1/4} is not {4/4}. Multiply the whole number by the bottom, then add the top: 1 × 4 + 1 = 5."
+     "why": "{1 1/4} is not {4/4}. Multiply the denominator times the whole number, then add the numerator: 4 × 1 + 1 = 5."
     }
    ],
    "answer": [
     1,
     2
    ],
-   "explain": "Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Rename {1 4/5} as a fraction greater than 1: 1 × 5 + 4 = 9. So {1 4/5} = {9/5}. Multiply the tops: 5 × 9 = 45. Multiply the bottoms: 4 × 5 = 20. The product is {45/20}. As a mixed number: {2 5/20} = {2 1/4}. So {5/4} × {9/5} = {45/20} and {1 1/4} × {1 4/5} = {2 1/4} both model the problem.",
+   "explain": "Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Change {1 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 4 = 9. So {1 4/5} = {9/5}. Multiply the numerators: 5 × 9 = 45. Multiply the denominators: 4 × 5 = 20. The product is {45/20}. As a mixed number: {2 5/20} = {2 1/4}. So {5/4} × {9/5} = {45/20} and {1 1/4} × {1 4/5} = {2 1/4} both model the problem.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4553,7 +4553,7 @@ window.SETS = {
    "choices": [
     {
      "t": "{20 1/9}",
-     "why": "You multiplied the whole numbers (5 × 4) and the fractions ({1/6} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (5 × 4) and the fractions ({1/6} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "t": "{19 2/3}",
@@ -4568,7 +4568,7 @@ window.SETS = {
     }
    ],
    "answer": 3,
-   "explain": "Area = length × width = {5 1/6} × {4 2/3}. Rename {5 1/6} as a fraction greater than 1: 5 × 6 + 1 = 31. So {5 1/6} = {31/6}. Rename {4 2/3} as a fraction greater than 1: 4 × 3 + 2 = 14. So {4 2/3} = {14/3}. Multiply the tops: 31 × 14 = 434. Multiply the bottoms: 6 × 3 = 18. The product is {434/18}. As a mixed number: {24 2/18} = {24 1/9}. The area is {24 1/9} square meters.",
+   "explain": "Area = length × width = {5 1/6} × {4 2/3}. Change {5 1/6} to an improper fraction. Multiply the denominator times the whole number: 6 × 5 = 30. Then add the numerator: 30 + 1 = 31. So {5 1/6} = {31/6}. Change {4 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 4 = 12. Then add the numerator: 12 + 2 = 14. So {4 2/3} = {14/3}. Multiply the numerators: 31 × 14 = 434. Multiply the denominators: 6 × 3 = 18. The product is {434/18}. As a mixed number: {24 2/18} = {24 1/9}. The area is {24 1/9} square meters.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4601,18 +4601,18 @@ window.SETS = {
    "traps": [
     {
      "v": "4 6/35",
-     "why": "You multiplied only the fraction part of {4 2/5} and kept the 4. Rename {4 2/5} as a fraction greater than 1 first."
+     "why": "You multiplied only the fraction part of {4 2/5} and kept the 4. Change {4 2/5} to an improper fraction first."
     },
     {
      "v": "1 5/7",
-     "why": "You multiplied only the whole number part of {4 2/5}. Rename all of {4 2/5} as a fraction greater than 1."
+     "why": "You multiplied only the whole number part of {4 2/5}. Change all of {4 2/5} to an improper fraction."
     },
     {
      "v": "4 29/35",
      "why": "You added the two numbers. Multiply them."
     }
    ],
-   "explain": "Rename {4 2/5} as a fraction greater than 1: 4 × 5 + 2 = 22. So {4 2/5} = {22/5}. Multiply the tops: 3 × 22 = 66. Multiply the bottoms: 7 × 5 = 35. The product is {66/35}. As a mixed number: {1 31/35}.",
+   "explain": "Change {4 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 2 = 22. So {4 2/5} = {22/5}. Multiply the numerators: 3 × 22 = 66. Multiply the denominators: 7 × 5 = 35. The product is {66/35}. As a mixed number: {1 31/35}.",
    "check": {
     "kind": "fm",
     "u": 3,
@@ -4648,10 +4648,10 @@ window.SETS = {
     },
     {
      "v": "4 4/7",
-     "why": "Your answer is {4 4/7}, the number you started with. Multiply only the top by 4, not the bottom."
+     "why": "Your answer is {4 4/7}, the number you started with. Multiply only the numerator by 4, not the denominator."
     }
    ],
-   "explain": "Write 4 as {4/1}. Rename {4 4/7} as a fraction greater than 1: 4 × 7 + 4 = 32. So {4 4/7} = {32/7}. Multiply the tops: 32 × 4 = 128. Multiply the bottoms: 7 × 1 = 7. The product is {128/7}. As a mixed number: {18 2/7}.",
+   "explain": "Write 4 as {4/1}. Change {4 4/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 4 = 28. Then add the numerator: 28 + 4 = 32. So {4 4/7} = {32/7}. Multiply the numerators: 32 × 4 = 128. Multiply the denominators: 7 × 1 = 7. The product is {128/7}. As a mixed number: {18 2/7}.",
    "check": {
     "kind": "wm",
     "k": 4,
@@ -4678,14 +4678,14 @@ window.SETS = {
    "traps": [
     {
      "v": "14 4/9",
-     "why": "You multiplied the whole numbers (7 × 2) and the fractions ({8/9} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (7 × 2) and the fractions ({8/9} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "10 7/18",
      "why": "You added the two mixed numbers. Multiply them."
     }
    ],
-   "explain": "Rename {7 8/9} as a fraction greater than 1: 7 × 9 + 8 = 71. So {7 8/9} = {71/9}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 71 × 5 = 355. Multiply the bottoms: 9 × 2 = 18. The product is {355/18}. As a mixed number: {19 13/18}.",
+   "explain": "Change {7 8/9} to an improper fraction. Multiply the denominator times the whole number: 9 × 7 = 63. Then add the numerator: 63 + 8 = 71. So {7 8/9} = {71/9}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 71 × 5 = 355. Multiply the denominators: 9 × 2 = 18. The product is {355/18}. As a mixed number: {19 13/18}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4725,7 +4725,7 @@ window.SETS = {
    "eqp": null,
    "key": "{5/6} × {15/7}",
    "traps": [],
-   "explain": "Area = length × width. The two side lengths are {5/6} and {2 1/7}. Rename {2 1/7} as a fraction greater than 1: 2 × 7 + 1 = 15. So {2 1/7} = {15/7}. So you multiply {5/6} × {15/7}.",
+   "explain": "Area = length × width. The two side lengths are {5/6} and {2 1/7}. Change {2 1/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 2 = 14. Then add the numerator: 14 + 1 = 15. So {2 1/7} = {15/7}. So you multiply {5/6} × {15/7}.",
    "check": {
     "kind": "fm",
     "u": 5,
@@ -4759,14 +4759,14 @@ window.SETS = {
    "traps": [
     {
      "v": "1 2/3",
-     "why": "You multiplied {5/6} by 2 only. Use all of {2 1/7}: rename it as a fraction greater than 1."
+     "why": "You multiplied {5/6} by 2 only. Use all of {2 1/7}: change it to an improper fraction."
     },
     {
      "v": "2 41/42",
      "why": "You added {5/6} and {2 1/7}. For the area, multiply."
     }
    ],
-   "explain": "Area = {5/6} × {2 1/7}. Rename {2 1/7} as a fraction greater than 1: 2 × 7 + 1 = 15. So {2 1/7} = {15/7}. Multiply the tops: 5 × 15 = 75. Multiply the bottoms: 6 × 7 = 42. The product is {75/42}. As a mixed number: {1 33/42} = {1 11/14} square feet.",
+   "explain": "Area = {5/6} × {2 1/7}. Change {2 1/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 2 = 14. Then add the numerator: 14 + 1 = 15. So {2 1/7} = {15/7}. Multiply the numerators: 5 × 15 = 75. Multiply the denominators: 6 × 7 = 42. The product is {75/42}. As a mixed number: {1 33/42} = {1 11/14} square feet.",
    "check": {
     "kind": "fm",
     "u": 5,
@@ -4793,7 +4793,7 @@ window.SETS = {
    "eqp": null,
    "key": "{9/4} × {3/1}",
    "traps": [],
-   "explain": "The same amount, 3 times: multiply. The two numbers are {2 1/4} and 3. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Write 3 as {3/1}. So you multiply {9/4} × {3/1}.",
+   "explain": "The same amount, 3 times: multiply. The two numbers are {2 1/4} and 3. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Write 3 as {3/1}. So you multiply {9/4} × {3/1}.",
    "check": {
     "kind": "wm",
     "k": 3,
@@ -4825,7 +4825,7 @@ window.SETS = {
      "why": "You added 3. The same amount 3 times means multiply."
     }
    ],
-   "explain": "Multiply {2 1/4} by 3. Write 3 as {3/1}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Multiply the tops: 9 × 3 = 27. Multiply the bottoms: 4 × 1 = 4. The product is {27/4}. As a mixed number: {6 3/4} liters.",
+   "explain": "Multiply {2 1/4} by 3. Write 3 as {3/1}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Multiply the numerators: 9 × 3 = 27. Multiply the denominators: 4 × 1 = 4. The product is {27/4}. As a mixed number: {6 3/4} liters.",
    "check": {
     "kind": "wm",
     "k": 3,
@@ -4850,14 +4850,14 @@ window.SETS = {
    "traps": [
     {
      "v": "24 1/6",
-     "why": "You multiplied the whole numbers (4 × 6) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (4 × 6) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "10 5/6",
      "why": "You added. \"{6 1/3} times as much\" means multiply."
     }
    ],
-   "explain": "Multiply: {4 1/2} × {6 1/3}. Rename {4 1/2} as a fraction greater than 1: 4 × 2 + 1 = 9. So {4 1/2} = {9/2}. Rename {6 1/3} as a fraction greater than 1: 6 × 3 + 1 = 19. So {6 1/3} = {19/3}. Multiply the tops: 9 × 19 = 171. Multiply the bottoms: 2 × 3 = 6. The product is {171/6}. As a mixed number: {28 3/6} = {28 1/2} quarts.",
+   "explain": "Multiply: {4 1/2} × {6 1/3}. Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}. Change {6 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 6 = 18. Then add the numerator: 18 + 1 = 19. So {6 1/3} = {19/3}. Multiply the numerators: 9 × 19 = 171. Multiply the denominators: 2 × 3 = 6. The product is {171/6}. As a mixed number: {28 3/6} = {28 1/2} quarts.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4888,7 +4888,7 @@ window.SETS = {
    "traps": [
     {
      "v": "5 4/49",
-     "why": "You found {2/7} of the fraction part only, and kept the 5. Rename {5 2/7} as a fraction greater than 1 first."
+     "why": "You found {2/7} of the fraction part only, and kept the 5. Change {5 2/7} to an improper fraction first."
     },
     {
      "v": "1 3/7",
@@ -4899,7 +4899,7 @@ window.SETS = {
      "why": "You found the part that is left. The question asks about {2/7} of {5 2/7}."
     }
    ],
-   "explain": "Find {2/7} of {5 2/7}. Rename {5 2/7} as a fraction greater than 1: 5 × 7 + 2 = 37. So {5 2/7} = {37/7}. {2/7} × {37/7}: Multiply the tops: 2 × 37 = 74. Multiply the bottoms: 7 × 7 = 49. The product is {74/49}. As a mixed number: {1 25/49} yards.",
+   "explain": "Find {2/7} of {5 2/7}. Change {5 2/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 5 = 35. Then add the numerator: 35 + 2 = 37. So {5 2/7} = {37/7}. {2/7} × {37/7}: Multiply the numerators: 2 × 37 = 74. Multiply the denominators: 7 × 7 = 49. The product is {74/49}. As a mixed number: {1 25/49} yards.",
    "check": {
     "kind": "fm",
     "u": 2,
@@ -4933,7 +4933,7 @@ window.SETS = {
    "traps": [
     {
      "v": "3 5/24",
-     "why": "You multiplied the whole numbers (3 × 1) and the fractions ({5/8} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (3 × 1) and the fractions ({5/8} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "9 11/12",
@@ -4944,7 +4944,7 @@ window.SETS = {
      "why": "You added the two sides. To find the area, multiply them."
     }
    ],
-   "explain": "Area = {3 5/8} × {1 1/3}. Rename {3 5/8} as a fraction greater than 1: 3 × 8 + 5 = 29. So {3 5/8} = {29/8}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 29 × 4 = 116. Multiply the bottoms: 8 × 3 = 24. The product is {116/24}. As a mixed number: {4 20/24} = {4 5/6} square feet.",
+   "explain": "Area = {3 5/8} × {1 1/3}. Change {3 5/8} to an improper fraction. Multiply the denominator times the whole number: 8 × 3 = 24. Then add the numerator: 24 + 5 = 29. So {3 5/8} = {29/8}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 29 × 4 = 116. Multiply the denominators: 8 × 3 = 24. The product is {116/24}. As a mixed number: {4 20/24} = {4 5/6} square feet.",
    "check": {
     "kind": "mm",
     "a": [
@@ -4976,7 +4976,7 @@ window.SETS = {
    "eqp": null,
    "key": "{6/5} × {15/8}",
    "traps": [],
-   "explain": "\"Times as many\" means multiply. The two numbers are {1 1/5} and {1 7/8}. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Rename {1 7/8} as a fraction greater than 1: 1 × 8 + 7 = 15. So {1 7/8} = {15/8}. So you multiply {6/5} × {15/8}.",
+   "explain": "\"Times as many\" means multiply. The two numbers are {1 1/5} and {1 7/8}. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Change {1 7/8} to an improper fraction. Multiply the denominator times the whole number: 8 × 1 = 8. Then add the numerator: 8 + 7 = 15. So {1 7/8} = {15/8}. So you multiply {6/5} × {15/8}.",
    "check": {
     "kind": "mm",
     "a": [
@@ -5007,14 +5007,14 @@ window.SETS = {
    "traps": [
     {
      "v": "1 7/40",
-     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/5} × {7/8}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+     "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/5} × {7/8}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
     },
     {
      "v": "3 3/40",
      "why": "You added the two mixed numbers. \"Times as many\" means multiply."
     }
    ],
-   "explain": "{1 1/5} × {1 7/8}: Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Rename {1 7/8} as a fraction greater than 1: 1 × 8 + 7 = 15. So {1 7/8} = {15/8}. Multiply the tops: 6 × 15 = 90. Multiply the bottoms: 5 × 8 = 40. The product is {90/40}. As a mixed number: {2 10/40} = {2 1/4} jugs.",
+   "explain": "{1 1/5} × {1 7/8}: Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Change {1 7/8} to an improper fraction. Multiply the denominator times the whole number: 8 × 1 = 8. Then add the numerator: 8 + 7 = 15. So {1 7/8} = {15/8}. Multiply the numerators: 6 × 15 = 90. Multiply the denominators: 5 × 8 = 40. The product is {90/40}. As a mixed number: {2 10/40} = {2 1/4} jugs.",
    "check": {
     "kind": "mm",
     "a": [
@@ -5052,23 +5052,23 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{2/5}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{2/6}"
      },
      {
       "t": "{4/3}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      },
      {
       "t": "{3/5}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      }
     ],
     "answer": 1,
-    "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-    "explain": "Area = length × width = {2/3} × {1/2}. Multiply the tops: 2 × 1 = 2. Multiply the bottoms: 3 × 2 = 6. The product is {2/6}. In simplest form: {2/6} = {1/3}. So the area is {2/6} square unit.",
+    "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+    "explain": "Area = length × width = {2/3} × {1/2}. Multiply the numerators: 2 × 1 = 2. Multiply the denominators: 3 × 2 = 6. The product is {2/6}. In simplest form: {2/6} = {1/3}. So the area is {2/6} square unit.",
     "check": {
      "kind": "ff",
      "a": 2,
@@ -5095,23 +5095,23 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{1/6}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{2/4}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      },
      {
       "t": "{2/6}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{1/8}"
      }
     ],
     "answer": 3,
-    "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-    "explain": "Area = length × width = {1/4} × {1/2}. Multiply the tops: 1 × 1 = 1. Multiply the bottoms: 4 × 2 = 8. The product is {1/8}. So the area is {1/8} square unit.",
+    "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+    "explain": "Area = length × width = {1/4} × {1/2}. Multiply the numerators: 1 × 1 = 1. Multiply the denominators: 4 × 2 = 8. The product is {1/8}. So the area is {1/8} square unit.",
     "check": {
      "kind": "ff",
      "a": 1,
@@ -5142,16 +5142,16 @@ window.FOLLOW = {
      },
      {
       "t": "{1/4}",
-      "why": "You found {1/4} of the whole number 1 only. Use all of {1 3/4}: rename it as a fraction greater than 1."
+      "why": "You found {1/4} of the whole number 1 only. Use all of {1 3/4}: change it to an improper fraction."
      },
      {
       "t": "{1 3/16}",
-      "why": "You found {1/4} of the fraction part only, and kept the 1. Rename {1 3/4} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {1/4} of the fraction part only, and kept the 1. Change {1 3/4} to an improper fraction first. Then multiply."
      }
     ],
     "answer": 1,
-    "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Find {1/4} of {1 3/4}. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. {1/4} × {7/4}: Multiply the tops: 1 × 7 = 7. Multiply the bottoms: 4 × 4 = 16. The product is {7/16}.",
+    "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Find {1/4} of {1 3/4}. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. {1/4} × {7/4}: Multiply the numerators: 1 × 7 = 7. Multiply the denominators: 4 × 4 = 16. The product is {7/16}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -5174,11 +5174,11 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{2 1/8}",
-      "why": "You found {1/4} of the fraction part only, and kept the 2. Rename {2 1/2} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {1/4} of the fraction part only, and kept the 2. Change {2 1/2} to an improper fraction first. Then multiply."
      },
      {
       "t": "{1/2}",
-      "why": "You found {1/4} of the whole number 2 only. Use all of {2 1/2}: rename it as a fraction greater than 1."
+      "why": "You found {1/4} of the whole number 2 only. Use all of {2 1/2}: change it to an improper fraction."
      },
      {
       "t": "{2 3/4}",
@@ -5189,8 +5189,8 @@ window.FOLLOW = {
      }
     ],
     "answer": 3,
-    "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Find {1/4} of {2 1/2}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. {1/4} × {5/2}: Multiply the tops: 1 × 5 = 5. Multiply the bottoms: 4 × 2 = 8. The product is {5/8}.",
+    "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Find {1/4} of {2 1/2}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. {1/4} × {5/2}: Multiply the numerators: 1 × 5 = 5. Multiply the denominators: 4 × 2 = 8. The product is {5/8}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -5222,22 +5222,22 @@ window.FOLLOW = {
      },
      {
       "t": "{3/3} × {5/3} = {15/9}",
-      "why": "{1 1/3} is not {3/3}. Multiply the whole number by the bottom, then add the top: 1 × 3 + 1 = 4."
+      "why": "{1 1/3} is not {3/3}. Multiply the denominator times the whole number, then add the numerator: 3 × 1 + 1 = 4."
      },
      {
       "t": "{4/3} × {5/3} = {20/9}"
      },
      {
       "t": "{1 1/3} × {1 2/3} = {1 2/9}",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      }
     ],
     "answer": [
      1,
      3
     ],
-    "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 4 × 5 = 20. Multiply the bottoms: 3 × 3 = 9. The product is {20/9}. As a mixed number: {2 2/9}. So {4/3} × {5/3} = {20/9} and {1 1/3} × {1 2/3} = {2 2/9} both model the problem.",
+    "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 4 × 5 = 20. Multiply the denominators: 3 × 3 = 9. The product is {20/9}. As a mixed number: {2 2/9}. So {4/3} × {5/3} = {20/9} and {1 1/3} × {1 2/3} = {2 2/9} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -5265,7 +5265,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{1 1/2} × {2 1/3} = {2 1/6}",
-      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{1 1/2} × {2 1/3} = {3 5/6}",
@@ -5276,7 +5276,7 @@ window.FOLLOW = {
      },
      {
       "t": "{2/2} × {7/3} = {14/6}",
-      "why": "{1 1/2} is not {2/2}. Multiply the whole number by the bottom, then add the top: 1 × 2 + 1 = 3."
+      "why": "{1 1/2} is not {2/2}. Multiply the denominator times the whole number, then add the numerator: 2 × 1 + 1 = 3."
      },
      {
       "t": "{3/2} × {7/3} = {21/6}"
@@ -5286,8 +5286,8 @@ window.FOLLOW = {
      2,
      4
     ],
-    "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Multiply the tops: 3 × 7 = 21. Multiply the bottoms: 2 × 3 = 6. The product is {21/6}. As a mixed number: {3 3/6} = {3 1/2}. So {3/2} × {7/3} = {21/6} and {1 1/2} × {2 1/3} = {3 1/2} both model the problem.",
+    "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Multiply the numerators: 3 × 7 = 21. Multiply the denominators: 2 × 3 = 6. The product is {21/6}. As a mixed number: {3 3/6} = {3 1/2}. So {3/2} × {7/3} = {21/6} and {1 1/2} × {2 1/3} = {3 1/2} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -5317,7 +5317,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{3 1/8}",
-      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({1/4} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({1/4} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{4 3/4}",
@@ -5332,8 +5332,8 @@ window.FOLLOW = {
      }
     ],
     "answer": 3,
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = length × width = {3 1/4} × {1 1/2}. Rename {3 1/4} as a fraction greater than 1: 3 × 4 + 1 = 13. So {3 1/4} = {13/4}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 13 × 3 = 39. Multiply the bottoms: 4 × 2 = 8. The product is {39/8}. As a mixed number: {4 7/8}. The area is {4 7/8} square feet.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = length × width = {3 1/4} × {1 1/2}. Change {3 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 1 = 13. So {3 1/4} = {13/4}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 13 × 3 = 39. Multiply the denominators: 4 × 2 = 8. The product is {39/8}. As a mixed number: {4 7/8}. The area is {4 7/8} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -5365,7 +5365,7 @@ window.FOLLOW = {
      },
      {
       "t": "{1 2/9}",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "6",
@@ -5376,8 +5376,8 @@ window.FOLLOW = {
      }
     ],
     "answer": 3,
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = length × width = {1 2/3} × {1 1/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 5 × 4 = 20. Multiply the bottoms: 3 × 3 = 9. The product is {20/9}. As a mixed number: {2 2/9}. The area is {2 2/9} square yards.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = length × width = {1 2/3} × {1 1/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 5 × 4 = 20. Multiply the denominators: 3 × 3 = 9. The product is {20/9}. As a mixed number: {2 2/9}. The area is {2 2/9} square yards.",
     "check": {
      "kind": "mm",
      "a": [
@@ -5412,19 +5412,19 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1 3/8",
-      "why": "You multiplied only the fraction part of {1 3/4} and kept the 1. Rename {1 3/4} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {1 3/4} and kept the 1. Change {1 3/4} to an improper fraction first."
      },
      {
       "v": "1/2",
-      "why": "You multiplied only the whole number part of {1 3/4}. Rename all of {1 3/4} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {1 3/4}. Change all of {1 3/4} to an improper fraction."
      },
      {
       "v": "2 1/4",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the tops: 7 × 1 = 7. Multiply the bottoms: 4 × 2 = 8. The product is {7/8}.",
+    "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the numerators: 7 × 1 = 7. Multiply the denominators: 4 × 2 = 8. The product is {7/8}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -5452,19 +5452,19 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 1/4",
-      "why": "You multiplied only the fraction part of {3 1/2} and kept the 3. Rename {3 1/2} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {3 1/2} and kept the 3. Change {3 1/2} to an improper fraction first."
      },
      {
       "v": "1 1/2",
-      "why": "You multiplied only the whole number part of {3 1/2}. Rename all of {3 1/2} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {3 1/2}. Change all of {3 1/2} to an improper fraction."
      },
      {
       "v": "4",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 7 × 1 = 7. Multiply the bottoms: 2 × 2 = 4. The product is {7/4}. As a mixed number: {1 3/4}.",
+    "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 7 × 1 = 7. Multiply the denominators: 2 × 2 = 4. The product is {7/4}. As a mixed number: {1 3/4}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -5502,11 +5502,11 @@ window.FOLLOW = {
      },
      {
       "v": "2 1/2",
-      "why": "Your answer is {2 1/2}, the number you started with. Multiply only the top by 3, not the bottom."
+      "why": "Your answer is {2 1/2}, the number you started with. Multiply only the numerator by 3, not the denominator."
      }
     ],
-    "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Write 3 as {3/1}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 3 × 5 = 15. Multiply the bottoms: 1 × 2 = 2. The product is {15/2}. As a mixed number: {7 1/2}.",
+    "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Write 3 as {3/1}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 3 × 5 = 15. Multiply the denominators: 1 × 2 = 2. The product is {15/2}. As a mixed number: {7 1/2}.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -5541,11 +5541,11 @@ window.FOLLOW = {
      },
      {
       "v": "1 2/3",
-      "why": "Your answer is {1 2/3}, the number you started with. Multiply only the top by 4, not the bottom."
+      "why": "Your answer is {1 2/3}, the number you started with. Multiply only the numerator by 4, not the denominator."
      }
     ],
-    "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Write 4 as {4/1}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 4 × 5 = 20. Multiply the bottoms: 1 × 3 = 3. The product is {20/3}. As a mixed number: {6 2/3}.",
+    "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Write 4 as {4/1}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 4 × 5 = 20. Multiply the denominators: 1 × 3 = 3. The product is {20/3}. As a mixed number: {6 2/3}.",
     "check": {
      "kind": "wm",
      "k": 4,
@@ -5574,15 +5574,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/4",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 5 × 3 = 15. Multiply the bottoms: 2 × 2 = 4. The product is {15/4}. As a mixed number: {3 3/4}.",
+    "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 5 × 3 = 15. Multiply the denominators: 2 × 2 = 4. The product is {15/4}. As a mixed number: {3 3/4}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -5615,15 +5615,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1 1/3",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 1/6",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 5 × 3 = 15. Multiply the bottoms: 3 × 2 = 6. The product is {15/6}. As a mixed number: {2 3/6} = {2 1/2}.",
+    "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 5 × 3 = 15. Multiply the denominators: 3 × 2 = 6. The product is {15/6}. As a mixed number: {2 3/6} = {2 1/2}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -5665,8 +5665,8 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{2/3} × {7/3}",
     "traps": [],
-    "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-    "explain": "Area = length × width. The two side lengths are {2/3} and {2 1/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. So you multiply {2/3} × {7/3}.",
+    "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+    "explain": "Area = length × width. The two side lengths are {2/3} and {2 1/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. So you multiply {2/3} × {7/3}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -5701,8 +5701,8 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{1/4} × {8/3}",
     "traps": [],
-    "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-    "explain": "Area = length × width. The two side lengths are {1/4} and {2 2/3}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. So you multiply {1/4} × {8/3}.",
+    "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+    "explain": "Area = length × width. The two side lengths are {1/4} and {2 2/3}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. So you multiply {1/4} × {8/3}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -5738,15 +5738,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1/4",
-      "why": "You multiplied {1/4} by 1 only. Use all of {1 1/2}: rename it as a fraction greater than 1."
+      "why": "You multiplied {1/4} by 1 only. Use all of {1 1/2}: change it to an improper fraction."
      },
      {
       "v": "1 3/4",
       "why": "You added {1/4} and {1 1/2}. For the area, multiply."
      }
     ],
-    "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1/4} × {1 1/2}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 1 × 3 = 3. Multiply the bottoms: 4 × 2 = 8. The product is {3/8}.",
+    "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1/4} × {1 1/2}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 1 × 3 = 3. Multiply the denominators: 4 × 2 = 8. The product is {3/8}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -5780,15 +5780,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1",
-      "why": "You multiplied {1/2} by 2 only. Use all of {2 1/2}: rename it as a fraction greater than 1."
+      "why": "You multiplied {1/2} by 2 only. Use all of {2 1/2}: change it to an improper fraction."
      },
      {
       "v": "3",
       "why": "You added {1/2} and {2 1/2}. For the area, multiply."
      }
     ],
-    "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1/2} × {2 1/2}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 1 × 5 = 5. Multiply the bottoms: 2 × 2 = 4. The product is {5/4}. As a mixed number: {1 1/4} square feet.",
+    "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1/2} × {2 1/2}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 1 × 5 = 5. Multiply the denominators: 2 × 2 = 4. The product is {5/4}. As a mixed number: {1 1/4} square feet.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -5818,7 +5818,7 @@ window.FOLLOW = {
     "key": "{3/2} × {3/1}",
     "traps": [],
     "hint": "The same amount 3 times: multiply {1 1/2} by 3.",
-    "explain": "The same amount, 3 times: multiply. The two numbers are {1 1/2} and 3. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Write 3 as {3/1}. So you multiply {3/2} × {3/1}.",
+    "explain": "The same amount, 3 times: multiply. The two numbers are {1 1/2} and 3. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Write 3 as {3/1}. So you multiply {3/2} × {3/1}.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -5845,7 +5845,7 @@ window.FOLLOW = {
     "key": "{5/3} × {2/1}",
     "traps": [],
     "hint": "The same amount 2 times: multiply {1 2/3} by 2.",
-    "explain": "The same amount, 2 times: multiply. The two numbers are {1 2/3} and 2. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Write 2 as {2/1}. So you multiply {5/3} × {2/1}.",
+    "explain": "The same amount, 2 times: multiply. The two numbers are {1 2/3} and 2. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Write 2 as {2/1}. So you multiply {5/3} × {2/1}.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -5880,7 +5880,7 @@ window.FOLLOW = {
      }
     ],
     "hint": "The same amount 2 times: multiply {1 1/3} by 2.",
-    "explain": "Multiply {1 1/3} by 2. Write 2 as {2/1}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 4 × 2 = 8. Multiply the bottoms: 3 × 1 = 3. The product is {8/3}. As a mixed number: {2 2/3} yards.",
+    "explain": "Multiply {1 1/3} by 2. Write 2 as {2/1}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 4 × 2 = 8. Multiply the denominators: 3 × 1 = 3. The product is {8/3}. As a mixed number: {2 2/3} yards.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -5909,7 +5909,7 @@ window.FOLLOW = {
      }
     ],
     "hint": "The same amount 3 times: multiply {1 1/2} by 3.",
-    "explain": "Multiply {1 1/2} by 3. Write 3 as {3/1}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 3 × 3 = 9. Multiply the bottoms: 2 × 1 = 2. The product is {9/2}. As a mixed number: {4 1/2} liters.",
+    "explain": "Multiply {1 1/2} by 3. Write 3 as {3/1}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 3 × 3 = 9. Multiply the denominators: 2 × 1 = 2. The product is {9/2}. As a mixed number: {4 1/2} liters.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -5936,15 +5936,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/6",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 5/6",
       "why": "You added. \"{1 1/2} times as much\" means multiply."
      }
     ],
-    "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-    "explain": "Multiply: {2 1/3} × {1 1/2}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 7 × 3 = 21. Multiply the bottoms: 3 × 2 = 6. The product is {21/6}. As a mixed number: {3 3/6} = {3 1/2} feet.",
+    "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+    "explain": "Multiply: {2 1/3} × {1 1/2}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 7 × 3 = 21. Multiply the denominators: 3 × 2 = 6. The product is {21/6}. As a mixed number: {3 3/6} = {3 1/2} feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -5975,15 +5975,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/4",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4",
       "why": "You added. \"{1 1/2} times as much\" means multiply."
      }
     ],
-    "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-    "explain": "Multiply: {2 1/2} × {1 1/2}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 5 × 3 = 15. Multiply the bottoms: 2 × 2 = 4. The product is {15/4}. As a mixed number: {3 3/4} hours.",
+    "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+    "explain": "Multiply: {2 1/2} × {1 1/2}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 5 × 3 = 15. Multiply the denominators: 2 × 2 = 4. The product is {15/4}. As a mixed number: {3 3/4} hours.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6016,7 +6016,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 2/12",
-      "why": "You found {2/3} of the fraction part only, and kept the 2. Rename {2 1/4} as a fraction greater than 1 first."
+      "why": "You found {2/3} of the fraction part only, and kept the 2. Change {2 1/4} to an improper fraction first."
      },
      {
       "v": "1 1/3",
@@ -6027,8 +6027,8 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/3} of {2 1/4}."
      }
     ],
-    "hint": "Find {2/3} of {2 1/4}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-    "explain": "Find {2/3} of {2 1/4}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. {2/3} × {9/4}: Multiply the tops: 2 × 9 = 18. Multiply the bottoms: 3 × 4 = 12. The product is {18/12}. As a mixed number: {1 6/12} = {1 1/2} hours.",
+    "hint": "Find {2/3} of {2 1/4}: multiply. Change the mixed number to an improper fraction first.",
+    "explain": "Find {2/3} of {2 1/4}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. {2/3} × {9/4}: Multiply the numerators: 2 × 9 = 18. Multiply the denominators: 3 × 4 = 12. The product is {18/12}. As a mixed number: {1 6/12} = {1 1/2} hours.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -6054,7 +6054,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 3/8",
-      "why": "You found {3/4} of the fraction part only, and kept the 3. Rename {3 1/2} as a fraction greater than 1 first."
+      "why": "You found {3/4} of the fraction part only, and kept the 3. Change {3 1/2} to an improper fraction first."
      },
      {
       "v": "2 1/4",
@@ -6065,8 +6065,8 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {3/4} of {3 1/2}."
      }
     ],
-    "hint": "Find {3/4} of {3 1/2}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-    "explain": "Find {3/4} of {3 1/2}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. {3/4} × {7/2}: Multiply the tops: 3 × 7 = 21. Multiply the bottoms: 4 × 2 = 8. The product is {21/8}. As a mixed number: {2 5/8} liters.",
+    "hint": "Find {3/4} of {3 1/2}: multiply. Change the mixed number to an improper fraction first.",
+    "explain": "Find {3/4} of {3 1/2}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. {3/4} × {7/2}: Multiply the numerators: 3 × 7 = 21. Multiply the denominators: 4 × 2 = 8. The product is {21/8}. As a mixed number: {2 5/8} liters.",
     "check": {
      "kind": "fm",
      "u": 3,
@@ -6102,7 +6102,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/6",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "7 2/3",
@@ -6113,8 +6113,8 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {2 1/2} × {1 1/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 5 × 4 = 20. Multiply the bottoms: 2 × 3 = 6. The product is {20/6}. As a mixed number: {3 2/6} = {3 1/3} square inches.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {2 1/2} × {1 1/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 5 × 4 = 20. Multiply the denominators: 2 × 3 = 6. The product is {20/6}. As a mixed number: {3 2/6} = {3 1/3} square inches.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6153,7 +6153,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/4",
-      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "8",
@@ -6164,8 +6164,8 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1 1/2} × {2 1/2}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 3 × 5 = 15. Multiply the bottoms: 2 × 2 = 4. The product is {15/4}. As a mixed number: {3 3/4} square feet.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1 1/2} × {2 1/2}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 3 × 5 = 15. Multiply the denominators: 2 × 2 = 4. The product is {15/4}. As a mixed number: {3 3/4} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6200,7 +6200,7 @@ window.FOLLOW = {
     "key": "{7/3} × {5/2}",
     "traps": [],
     "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-    "explain": "\"Times as many\" means multiply. The two numbers are {2 1/3} and {2 1/2}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. So you multiply {7/3} × {5/2}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {2 1/3} and {2 1/2}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. So you multiply {7/3} × {5/2}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6233,7 +6233,7 @@ window.FOLLOW = {
     "key": "{4/3} × {7/3}",
     "traps": [],
     "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/3} and {2 1/3}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. So you multiply {4/3} × {7/3}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/3} and {2 1/3}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. So you multiply {4/3} × {7/3}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6266,15 +6266,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1 2/9",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-    "explain": "{1 1/3} × {1 2/3}: Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 4 × 5 = 20. Multiply the bottoms: 3 × 3 = 9. The product is {20/9}. As a mixed number: {2 2/9} buckets.",
+    "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+    "explain": "{1 1/3} × {1 2/3}: Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 4 × 5 = 20. Multiply the denominators: 3 × 3 = 9. The product is {20/9}. As a mixed number: {2 2/9} buckets.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6305,15 +6305,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1 1/3",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 1/6",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-    "explain": "{1 1/2} × {1 2/3}: Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 3 × 5 = 15. Multiply the bottoms: 2 × 3 = 6. The product is {15/6}. As a mixed number: {2 3/6} = {2 1/2} jugs.",
+    "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+    "explain": "{1 1/2} × {1 2/3}: Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 3 × 5 = 15. Multiply the denominators: 2 × 3 = 6. The product is {15/6}. As a mixed number: {2 3/6} = {2 1/2} jugs.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6350,23 +6350,23 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{1/5}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{2/5}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{2/3}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      },
      {
       "t": "{1/6}"
      }
     ],
     "answer": 3,
-    "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-    "explain": "Area = length × width = {1/3} × {1/2}. Multiply the tops: 1 × 1 = 1. Multiply the bottoms: 3 × 2 = 6. The product is {1/6}. So the area is {1/6} square unit.",
+    "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+    "explain": "Area = length × width = {1/3} × {1/2}. Multiply the numerators: 1 × 1 = 1. Multiply the denominators: 3 × 2 = 6. The product is {1/6}. So the area is {1/6} square unit.",
     "check": {
      "kind": "ff",
      "a": 1,
@@ -6393,23 +6393,23 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{3/6}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{3/8}"
      },
      {
       "t": "{4/6}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{6/4}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      }
     ],
     "answer": 1,
-    "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-    "explain": "Area = length × width = {3/4} × {1/2}. Multiply the tops: 3 × 1 = 3. Multiply the bottoms: 4 × 2 = 8. The product is {3/8}. So the area is {3/8} square unit.",
+    "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+    "explain": "Area = length × width = {3/4} × {1/2}. Multiply the numerators: 3 × 1 = 3. Multiply the denominators: 4 × 2 = 8. The product is {3/8}. So the area is {3/8} square unit.",
     "check": {
      "kind": "ff",
      "a": 3,
@@ -6437,19 +6437,19 @@ window.FOLLOW = {
      },
      {
       "t": "{1 1/3}",
-      "why": "You found {2/3} of the whole number 2 only. Use all of {2 1/3}: rename it as a fraction greater than 1."
+      "why": "You found {2/3} of the whole number 2 only. Use all of {2 1/3}: change it to an improper fraction."
      },
      {
       "t": "{2 2/9}",
-      "why": "You found {2/3} of the fraction part only, and kept the 2. Rename {2 1/3} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {2/3} of the fraction part only, and kept the 2. Change {2 1/3} to an improper fraction first. Then multiply."
      },
      {
       "t": "{1 5/9}"
      }
     ],
     "answer": 3,
-    "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Find {2/3} of {2 1/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. {2/3} × {7/3}: Multiply the tops: 2 × 7 = 14. Multiply the bottoms: 3 × 3 = 9. The product is {14/9}. As a mixed number: {1 5/9}.",
+    "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Find {2/3} of {2 1/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. {2/3} × {7/3}: Multiply the numerators: 2 × 7 = 14. Multiply the denominators: 3 × 3 = 9. The product is {14/9}. As a mixed number: {1 5/9}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -6472,11 +6472,11 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{3 1/3}",
-      "why": "You found {2/3} of the fraction part only, and kept the 3. Rename {3 1/2} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {2/3} of the fraction part only, and kept the 3. Change {3 1/2} to an improper fraction first. Then multiply."
      },
      {
       "t": "2",
-      "why": "You found {2/3} of the whole number 3 only. Use all of {3 1/2}: rename it as a fraction greater than 1."
+      "why": "You found {2/3} of the whole number 3 only. Use all of {3 1/2}: change it to an improper fraction."
      },
      {
       "t": "{4 1/6}",
@@ -6487,8 +6487,8 @@ window.FOLLOW = {
      }
     ],
     "answer": 3,
-    "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Find {2/3} of {3 1/2}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. {2/3} × {7/2}: Multiply the tops: 2 × 7 = 14. Multiply the bottoms: 3 × 2 = 6. The product is {14/6}. As a mixed number: {2 2/6} = {2 1/3}.",
+    "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Find {2/3} of {3 1/2}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. {2/3} × {7/2}: Multiply the numerators: 2 × 7 = 14. Multiply the denominators: 3 × 2 = 6. The product is {14/6}. As a mixed number: {2 2/6} = {2 1/3}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -6520,11 +6520,11 @@ window.FOLLOW = {
      },
      {
       "t": "{3/3} × {5/4} = {15/12}",
-      "why": "{1 1/3} is not {3/3}. Multiply the whole number by the bottom, then add the top: 1 × 3 + 1 = 4."
+      "why": "{1 1/3} is not {3/3}. Multiply the denominator times the whole number, then add the numerator: 3 × 1 + 1 = 4."
      },
      {
       "t": "{1 1/3} × {1 1/4} = {1 1/12}",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{4/3} × {5/4} = {20/12}"
@@ -6534,8 +6534,8 @@ window.FOLLOW = {
      1,
      4
     ],
-    "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the tops: 4 × 5 = 20. Multiply the bottoms: 3 × 4 = 12. The product is {20/12}. As a mixed number: {1 8/12} = {1 2/3}. So {4/3} × {5/4} = {20/12} and {1 1/3} × {1 1/4} = {1 2/3} both model the problem.",
+    "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the numerators: 4 × 5 = 20. Multiply the denominators: 3 × 4 = 12. The product is {20/12}. As a mixed number: {1 8/12} = {1 2/3}. So {4/3} × {5/4} = {20/12} and {1 1/3} × {1 1/4} = {1 2/3} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6570,22 +6570,22 @@ window.FOLLOW = {
      },
      {
       "t": "{2/2} × {7/4} = {14/8}",
-      "why": "{1 1/2} is not {2/2}. Multiply the whole number by the bottom, then add the top: 1 × 2 + 1 = 3."
+      "why": "{1 1/2} is not {2/2}. Multiply the denominator times the whole number, then add the numerator: 2 × 1 + 1 = 3."
      },
      {
       "t": "{1 1/2} × {1 3/4} = {2 5/8}"
      },
      {
       "t": "{1 1/2} × {1 3/4} = {1 3/8}",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/2} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/2} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      }
     ],
     "answer": [
      0,
      3
     ],
-    "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the tops: 3 × 7 = 21. Multiply the bottoms: 2 × 4 = 8. The product is {21/8}. As a mixed number: {2 5/8}. So {3/2} × {7/4} = {21/8} and {1 1/2} × {1 3/4} = {2 5/8} both model the problem.",
+    "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the numerators: 3 × 7 = 21. Multiply the denominators: 2 × 4 = 8. The product is {21/8}. As a mixed number: {2 5/8}. So {3/2} × {7/4} = {21/8} and {1 1/2} × {1 3/4} = {2 5/8} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6615,7 +6615,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{6 1/4}",
-      "why": "You multiplied the whole numbers (3 × 2) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (3 × 2) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{8 3/4}"
@@ -6630,8 +6630,8 @@ window.FOLLOW = {
      }
     ],
     "answer": 1,
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = length × width = {3 1/2} × {2 1/2}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 7 × 5 = 35. Multiply the bottoms: 2 × 2 = 4. The product is {35/4}. As a mixed number: {8 3/4}. The area is {8 3/4} square feet.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = length × width = {3 1/2} × {2 1/2}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 7 × 5 = 35. Multiply the denominators: 2 × 2 = 4. The product is {35/4}. As a mixed number: {8 3/4}. The area is {8 3/4} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6670,12 +6670,12 @@ window.FOLLOW = {
      },
      {
       "t": "{2 1/6}",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      }
     ],
     "answer": 2,
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = length × width = {2 1/2} × {1 1/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 5 × 4 = 20. Multiply the bottoms: 2 × 3 = 6. The product is {20/6}. As a mixed number: {3 2/6} = {3 1/3}. The area is {3 1/3} square meters.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = length × width = {2 1/2} × {1 1/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 5 × 4 = 20. Multiply the denominators: 2 × 3 = 6. The product is {20/6}. As a mixed number: {3 2/6} = {3 1/3}. The area is {3 1/3} square meters.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6710,19 +6710,19 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1 1/10",
-      "why": "You multiplied only the fraction part of {1 1/2} and kept the 1. Rename {1 1/2} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {1 1/2} and kept the 1. Change {1 1/2} to an improper fraction first."
      },
      {
       "v": "1/5",
-      "why": "You multiplied only the whole number part of {1 1/2}. Rename all of {1 1/2} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {1 1/2}. Change all of {1 1/2} to an improper fraction."
      },
      {
       "v": "1 7/10",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 1 × 3 = 3. Multiply the bottoms: 5 × 2 = 10. The product is {3/10}.",
+    "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 1 × 3 = 3. Multiply the denominators: 5 × 2 = 10. The product is {3/10}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -6750,19 +6750,19 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 1/8",
-      "why": "You multiplied only the fraction part of {3 1/4} and kept the 3. Rename {3 1/4} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {3 1/4} and kept the 3. Change {3 1/4} to an improper fraction first."
      },
      {
       "v": "1 1/2",
-      "why": "You multiplied only the whole number part of {3 1/4}. Rename all of {3 1/4} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {3 1/4}. Change all of {3 1/4} to an improper fraction."
      },
      {
       "v": "3 3/4",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {3 1/4} as a fraction greater than 1: 3 × 4 + 1 = 13. So {3 1/4} = {13/4}. Multiply the tops: 1 × 13 = 13. Multiply the bottoms: 2 × 4 = 8. The product is {13/8}. As a mixed number: {1 5/8}.",
+    "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {3 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 1 = 13. So {3 1/4} = {13/4}. Multiply the numerators: 1 × 13 = 13. Multiply the denominators: 2 × 4 = 8. The product is {13/8}. As a mixed number: {1 5/8}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -6800,11 +6800,11 @@ window.FOLLOW = {
      },
      {
       "v": "1 2/3",
-      "why": "Your answer is {1 2/3}, the number you started with. Multiply only the top by 2, not the bottom."
+      "why": "Your answer is {1 2/3}, the number you started with. Multiply only the numerator by 2, not the denominator."
      }
     ],
-    "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Write 2 as {2/1}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 5 × 2 = 10. Multiply the bottoms: 3 × 1 = 3. The product is {10/3}. As a mixed number: {3 1/3}.",
+    "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Write 2 as {2/1}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 5 × 2 = 10. Multiply the denominators: 3 × 1 = 3. The product is {10/3}. As a mixed number: {3 1/3}.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -6835,11 +6835,11 @@ window.FOLLOW = {
      },
      {
       "v": "2 1/4",
-      "why": "Your answer is {2 1/4}, the number you started with. Multiply only the top by 2, not the bottom."
+      "why": "Your answer is {2 1/4}, the number you started with. Multiply only the numerator by 2, not the denominator."
      }
     ],
-    "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Write 2 as {2/1}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Multiply the tops: 9 × 2 = 18. Multiply the bottoms: 4 × 1 = 4. The product is {18/4}. As a mixed number: {4 2/4} = {4 1/2}.",
+    "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Write 2 as {2/1}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Multiply the numerators: 9 × 2 = 18. Multiply the denominators: 4 × 1 = 4. The product is {18/4}. As a mixed number: {4 2/4} = {4 1/2}.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -6868,15 +6868,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 1/3",
-      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "5 1/6",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 8 × 5 = 40. Multiply the bottoms: 3 × 2 = 6. The product is {40/6}. As a mixed number: {6 4/6} = {6 2/3}.",
+    "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 8 × 5 = 40. Multiply the denominators: 3 × 2 = 6. The product is {40/6}. As a mixed number: {6 4/6} = {6 2/3}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6909,15 +6909,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 1/6",
-      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4 5/6",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 7 × 5 = 35. Multiply the bottoms: 3 × 2 = 6. The product is {35/6}. As a mixed number: {5 5/6}.",
+    "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 7 × 5 = 35. Multiply the denominators: 3 × 2 = 6. The product is {35/6}. As a mixed number: {5 5/6}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -6959,8 +6959,8 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{1/4} × {5/4}",
     "traps": [],
-    "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-    "explain": "Area = length × width. The two side lengths are {1/4} and {1 1/4}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. So you multiply {1/4} × {5/4}.",
+    "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+    "explain": "Area = length × width. The two side lengths are {1/4} and {1 1/4}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. So you multiply {1/4} × {5/4}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -6995,8 +6995,8 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{1/3} × {7/3}",
     "traps": [],
-    "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-    "explain": "Area = length × width. The two side lengths are {1/3} and {2 1/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. So you multiply {1/3} × {7/3}.",
+    "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+    "explain": "Area = length × width. The two side lengths are {1/3} and {2 1/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. So you multiply {1/3} × {7/3}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -7032,15 +7032,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1 1/2",
-      "why": "You multiplied {3/4} by 2 only. Use all of {2 1/3}: rename it as a fraction greater than 1."
+      "why": "You multiplied {3/4} by 2 only. Use all of {2 1/3}: change it to an improper fraction."
      },
      {
       "v": "3 1/12",
       "why": "You added {3/4} and {2 1/3}. For the area, multiply."
      }
     ],
-    "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {3/4} × {2 1/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Multiply the tops: 3 × 7 = 21. Multiply the bottoms: 4 × 3 = 12. The product is {21/12}. As a mixed number: {1 9/12} = {1 3/4} square meters.",
+    "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {3/4} × {2 1/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Multiply the numerators: 3 × 7 = 21. Multiply the denominators: 4 × 3 = 12. The product is {21/12}. As a mixed number: {1 9/12} = {1 3/4} square meters.",
     "check": {
      "kind": "fm",
      "u": 3,
@@ -7074,15 +7074,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2/3",
-      "why": "You multiplied {2/3} by 1 only. Use all of {1 3/4}: rename it as a fraction greater than 1."
+      "why": "You multiplied {2/3} by 1 only. Use all of {1 3/4}: change it to an improper fraction."
      },
      {
       "v": "2 5/12",
       "why": "You added {2/3} and {1 3/4}. For the area, multiply."
      }
     ],
-    "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {2/3} × {1 3/4}. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the tops: 2 × 7 = 14. Multiply the bottoms: 3 × 4 = 12. The product is {14/12}. As a mixed number: {1 2/12} = {1 1/6} square feet.",
+    "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {2/3} × {1 3/4}. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the numerators: 2 × 7 = 14. Multiply the denominators: 3 × 4 = 12. The product is {14/12}. As a mixed number: {1 2/12} = {1 1/6} square feet.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -7112,7 +7112,7 @@ window.FOLLOW = {
     "key": "{7/4} × {2/1}",
     "traps": [],
     "hint": "The same amount 2 times: multiply {1 3/4} by 2.",
-    "explain": "The same amount, 2 times: multiply. The two numbers are {1 3/4} and 2. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. Write 2 as {2/1}. So you multiply {7/4} × {2/1}.",
+    "explain": "The same amount, 2 times: multiply. The two numbers are {1 3/4} and 2. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. Write 2 as {2/1}. So you multiply {7/4} × {2/1}.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -7139,7 +7139,7 @@ window.FOLLOW = {
     "key": "{4/3} × {2/1}",
     "traps": [],
     "hint": "The same amount 2 times: multiply {1 1/3} by 2.",
-    "explain": "The same amount, 2 times: multiply. The two numbers are {1 1/3} and 2. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Write 2 as {2/1}. So you multiply {4/3} × {2/1}.",
+    "explain": "The same amount, 2 times: multiply. The two numbers are {1 1/3} and 2. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Write 2 as {2/1}. So you multiply {4/3} × {2/1}.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -7174,7 +7174,7 @@ window.FOLLOW = {
      }
     ],
     "hint": "The same amount 2 times: multiply {1 2/3} by 2.",
-    "explain": "Multiply {1 2/3} by 2. Write 2 as {2/1}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 5 × 2 = 10. Multiply the bottoms: 3 × 1 = 3. The product is {10/3}. As a mixed number: {3 1/3} cups.",
+    "explain": "Multiply {1 2/3} by 2. Write 2 as {2/1}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 5 × 2 = 10. Multiply the denominators: 3 × 1 = 3. The product is {10/3}. As a mixed number: {3 1/3} cups.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -7207,7 +7207,7 @@ window.FOLLOW = {
      }
     ],
     "hint": "The same amount 2 times: multiply {1 1/5} by 2.",
-    "explain": "Multiply {1 1/5} by 2. Write 2 as {2/1}. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the tops: 6 × 2 = 12. Multiply the bottoms: 5 × 1 = 5. The product is {12/5}. As a mixed number: {2 2/5} miles.",
+    "explain": "Multiply {1 1/5} by 2. Write 2 as {2/1}. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the numerators: 6 × 2 = 12. Multiply the denominators: 5 × 1 = 5. The product is {12/5}. As a mixed number: {2 2/5} miles.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -7234,15 +7234,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1 1/3",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 1/6",
       "why": "You added. \"{1 2/3} times as much\" means multiply."
      }
     ],
-    "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-    "explain": "Multiply: {1 1/2} × {1 2/3}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 3 × 5 = 15. Multiply the bottoms: 2 × 3 = 6. The product is {15/6}. As a mixed number: {2 3/6} = {2 1/2} pounds.",
+    "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+    "explain": "Multiply: {1 1/2} × {1 2/3}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 3 × 5 = 15. Multiply the denominators: 2 × 3 = 6. The product is {15/6}. As a mixed number: {2 3/6} = {2 1/2} pounds.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7273,15 +7273,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 1/3",
-      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "5 1/6",
       "why": "You added. \"{2 1/2} times as much\" means multiply."
      }
     ],
-    "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-    "explain": "Multiply: {2 2/3} × {2 1/2}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 8 × 5 = 40. Multiply the bottoms: 3 × 2 = 6. The product is {40/6}. As a mixed number: {6 4/6} = {6 2/3} miles.",
+    "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+    "explain": "Multiply: {2 2/3} × {2 1/2}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 8 × 5 = 40. Multiply the denominators: 3 × 2 = 6. The product is {40/6}. As a mixed number: {6 4/6} = {6 2/3} miles.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7314,7 +7314,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 2/9",
-      "why": "You found {2/3} of the fraction part only, and kept the 2. Rename {2 1/3} as a fraction greater than 1 first."
+      "why": "You found {2/3} of the fraction part only, and kept the 2. Change {2 1/3} to an improper fraction first."
      },
      {
       "v": "1 1/3",
@@ -7325,8 +7325,8 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/3} of {2 1/3}."
      }
     ],
-    "hint": "Find {2/3} of {2 1/3}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-    "explain": "Find {2/3} of {2 1/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. {2/3} × {7/3}: Multiply the tops: 2 × 7 = 14. Multiply the bottoms: 3 × 3 = 9. The product is {14/9}. As a mixed number: {1 5/9} hours.",
+    "hint": "Find {2/3} of {2 1/3}: multiply. Change the mixed number to an improper fraction first.",
+    "explain": "Find {2/3} of {2 1/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. {2/3} × {7/3}: Multiply the numerators: 2 × 7 = 14. Multiply the denominators: 3 × 3 = 9. The product is {14/9}. As a mixed number: {1 5/9} hours.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -7352,7 +7352,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 2/6",
-      "why": "You found {2/3} of the fraction part only, and kept the 3. Rename {3 1/2} as a fraction greater than 1 first."
+      "why": "You found {2/3} of the fraction part only, and kept the 3. Change {3 1/2} to an improper fraction first."
      },
      {
       "v": "2",
@@ -7363,8 +7363,8 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/3} of {3 1/2}."
      }
     ],
-    "hint": "Find {2/3} of {3 1/2}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-    "explain": "Find {2/3} of {3 1/2}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. {2/3} × {7/2}: Multiply the tops: 2 × 7 = 14. Multiply the bottoms: 3 × 2 = 6. The product is {14/6}. As a mixed number: {2 2/6} = {2 1/3} quarts.",
+    "hint": "Find {2/3} of {3 1/2}: multiply. Change the mixed number to an improper fraction first.",
+    "explain": "Find {2/3} of {3 1/2}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. {2/3} × {7/2}: Multiply the numerators: 2 × 7 = 14. Multiply the denominators: 3 × 2 = 6. The product is {14/6}. As a mixed number: {2 2/6} = {2 1/3} quarts.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -7400,7 +7400,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1 1/12",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "5 1/6",
@@ -7411,8 +7411,8 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1 1/3} × {1 1/4}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the tops: 4 × 5 = 20. Multiply the bottoms: 3 × 4 = 12. The product is {20/12}. As a mixed number: {1 8/12} = {1 2/3} square feet.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1 1/3} × {1 1/4}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the numerators: 4 × 5 = 20. Multiply the denominators: 3 × 4 = 12. The product is {20/12}. As a mixed number: {1 8/12} = {1 2/3} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7451,7 +7451,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/9",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/3} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/3} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "7 1/3",
@@ -7462,8 +7462,8 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {2 1/3} × {1 1/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 7 × 4 = 28. Multiply the bottoms: 3 × 3 = 9. The product is {28/9}. As a mixed number: {3 1/9} square meters.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {2 1/3} × {1 1/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 7 × 4 = 28. Multiply the denominators: 3 × 3 = 9. The product is {28/9}. As a mixed number: {3 1/9} square meters.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7498,7 +7498,7 @@ window.FOLLOW = {
     "key": "{7/3} × {3/2}",
     "traps": [],
     "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-    "explain": "\"Times as many\" means multiply. The two numbers are {2 1/3} and {1 1/2}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. So you multiply {7/3} × {3/2}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {2 1/3} and {1 1/2}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. So you multiply {7/3} × {3/2}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7531,7 +7531,7 @@ window.FOLLOW = {
     "key": "{5/3} × {4/3}",
     "traps": [],
     "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-    "explain": "\"Times as many\" means multiply. The two numbers are {1 2/3} and {1 1/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. So you multiply {5/3} × {4/3}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {1 2/3} and {1 1/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. So you multiply {5/3} × {4/3}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7564,15 +7564,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/6",
-      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 5/6",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-    "explain": "{1 1/2} × {2 1/3}: Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Multiply the tops: 3 × 7 = 21. Multiply the bottoms: 2 × 3 = 6. The product is {21/6}. As a mixed number: {3 3/6} = {3 1/2} rolls.",
+    "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+    "explain": "{1 1/2} × {2 1/3}: Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Multiply the numerators: 3 × 7 = 21. Multiply the denominators: 2 × 3 = 6. The product is {21/6}. As a mixed number: {3 3/6} = {3 1/2} rolls.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7603,15 +7603,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/6",
-      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 5/6",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-    "explain": "{1 1/3} × {2 1/2}: Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 4 × 5 = 20. Multiply the bottoms: 3 × 2 = 6. The product is {20/6}. As a mixed number: {3 2/6} = {3 1/3} pizzas.",
+    "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+    "explain": "{1 1/3} × {2 1/2}: Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 4 × 5 = 20. Multiply the denominators: 3 × 2 = 6. The product is {20/6}. As a mixed number: {3 2/6} = {3 1/3} pizzas.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7648,23 +7648,23 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{5/8}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      },
      {
       "t": "{4/7}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{5/7}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{4/10}"
      }
     ],
     "answer": 3,
-    "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-    "explain": "Area = length × width = {1/2} × {4/5}. Multiply the tops: 1 × 4 = 4. Multiply the bottoms: 2 × 5 = 10. The product is {4/10}. In simplest form: {4/10} = {2/5}. So the area is {4/10} square unit.",
+    "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+    "explain": "Area = length × width = {1/2} × {4/5}. Multiply the numerators: 1 × 4 = 4. Multiply the denominators: 2 × 5 = 10. The product is {4/10}. In simplest form: {4/10} = {2/5}. So the area is {4/10} square unit.",
     "check": {
      "kind": "ff",
      "a": 1,
@@ -7691,23 +7691,23 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{1/7}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{4/3}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      },
      {
       "t": "{2/7}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{1/12}"
      }
     ],
     "answer": 3,
-    "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-    "explain": "Area = length × width = {1/3} × {1/4}. Multiply the tops: 1 × 1 = 1. Multiply the bottoms: 3 × 4 = 12. The product is {1/12}. So the area is {1/12} square unit.",
+    "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+    "explain": "Area = length × width = {1/3} × {1/4}. Multiply the numerators: 1 × 1 = 1. Multiply the denominators: 3 × 4 = 12. The product is {1/12}. So the area is {1/12} square unit.",
     "check": {
      "kind": "ff",
      "a": 1,
@@ -7735,19 +7735,19 @@ window.FOLLOW = {
      },
      {
       "t": "{5 4/15}",
-      "why": "You found {1/3} of the fraction part only, and kept the 5. Rename {5 4/5} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {1/3} of the fraction part only, and kept the 5. Change {5 4/5} to an improper fraction first. Then multiply."
      },
      {
       "t": "{1 2/3}",
-      "why": "You found {1/3} of the whole number 5 only. Use all of {5 4/5}: rename it as a fraction greater than 1."
+      "why": "You found {1/3} of the whole number 5 only. Use all of {5 4/5}: change it to an improper fraction."
      },
      {
       "t": "{1 14/15}"
      }
     ],
     "answer": 3,
-    "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Find {1/3} of {5 4/5}. Rename {5 4/5} as a fraction greater than 1: 5 × 5 + 4 = 29. So {5 4/5} = {29/5}. {1/3} × {29/5}: Multiply the tops: 1 × 29 = 29. Multiply the bottoms: 3 × 5 = 15. The product is {29/15}. As a mixed number: {1 14/15}.",
+    "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Find {1/3} of {5 4/5}. Change {5 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 5 = 25. Then add the numerator: 25 + 4 = 29. So {5 4/5} = {29/5}. {1/3} × {29/5}: Multiply the numerators: 1 × 29 = 29. Multiply the denominators: 3 × 5 = 15. The product is {29/15}. As a mixed number: {1 14/15}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -7777,16 +7777,16 @@ window.FOLLOW = {
      },
      {
       "t": "{1 2/3}",
-      "why": "You found {1/3} of the whole number 5 only. Use all of {5 1/2}: rename it as a fraction greater than 1."
+      "why": "You found {1/3} of the whole number 5 only. Use all of {5 1/2}: change it to an improper fraction."
      },
      {
       "t": "{5 1/6}",
-      "why": "You found {1/3} of the fraction part only, and kept the 5. Rename {5 1/2} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {1/3} of the fraction part only, and kept the 5. Change {5 1/2} to an improper fraction first. Then multiply."
      }
     ],
     "answer": 1,
-    "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Find {1/3} of {5 1/2}. Rename {5 1/2} as a fraction greater than 1: 5 × 2 + 1 = 11. So {5 1/2} = {11/2}. {1/3} × {11/2}: Multiply the tops: 1 × 11 = 11. Multiply the bottoms: 3 × 2 = 6. The product is {11/6}. As a mixed number: {1 5/6}.",
+    "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Find {1/3} of {5 1/2}. Change {5 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 5 = 10. Then add the numerator: 10 + 1 = 11. So {5 1/2} = {11/2}. {1/3} × {11/2}: Multiply the numerators: 1 × 11 = 11. Multiply the denominators: 3 × 2 = 6. The product is {11/6}. As a mixed number: {1 5/6}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -7821,19 +7821,19 @@ window.FOLLOW = {
      },
      {
       "t": "{2 1/2} × {1 1/3} = {2 1/6}",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{4/2} × {4/3} = {16/6}",
-      "why": "{2 1/2} is not {4/2}. Multiply the whole number by the bottom, then add the top: 2 × 2 + 1 = 5."
+      "why": "{2 1/2} is not {4/2}. Multiply the denominator times the whole number, then add the numerator: 2 × 2 + 1 = 5."
      }
     ],
     "answer": [
      0,
      1
     ],
-    "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 5 × 4 = 20. Multiply the bottoms: 2 × 3 = 6. The product is {20/6}. As a mixed number: {3 2/6} = {3 1/3}. So {5/2} × {4/3} = {20/6} and {2 1/2} × {1 1/3} = {3 1/3} both model the problem.",
+    "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 5 × 4 = 20. Multiply the denominators: 2 × 3 = 6. The product is {20/6}. As a mixed number: {3 2/6} = {3 1/3}. So {5/2} × {4/3} = {20/6} and {2 1/2} × {1 1/3} = {3 1/3} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7861,11 +7861,11 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{2 1/2} × {1 1/4} = {2 1/8}",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{4/2} × {5/4} = {20/8}",
-      "why": "{2 1/2} is not {4/2}. Multiply the whole number by the bottom, then add the top: 2 × 2 + 1 = 5."
+      "why": "{2 1/2} is not {4/2}. Multiply the denominator times the whole number, then add the numerator: 2 × 2 + 1 = 5."
      },
      {
       "t": "{2 1/2} × {1 1/4} = {3 3/4}",
@@ -7882,8 +7882,8 @@ window.FOLLOW = {
      3,
      4
     ],
-    "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the tops: 5 × 5 = 25. Multiply the bottoms: 2 × 4 = 8. The product is {25/8}. As a mixed number: {3 1/8}. So {5/2} × {5/4} = {25/8} and {2 1/2} × {1 1/4} = {3 1/8} both model the problem.",
+    "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the numerators: 5 × 5 = 25. Multiply the denominators: 2 × 4 = 8. The product is {25/8}. As a mixed number: {3 1/8}. So {5/2} × {5/4} = {25/8} and {2 1/2} × {1 1/4} = {3 1/8} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7920,7 +7920,7 @@ window.FOLLOW = {
      },
      {
       "t": "{8 1/9}",
-      "why": "You multiplied the whole numbers (4 × 2) and the fractions ({1/3} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (4 × 2) and the fractions ({1/3} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{13 1/3}",
@@ -7928,8 +7928,8 @@ window.FOLLOW = {
      }
     ],
     "answer": 0,
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = length × width = {4 1/3} × {2 1/3}. Rename {4 1/3} as a fraction greater than 1: 4 × 3 + 1 = 13. So {4 1/3} = {13/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Multiply the tops: 13 × 7 = 91. Multiply the bottoms: 3 × 3 = 9. The product is {91/9}. As a mixed number: {10 1/9}. The area is {10 1/9} square meters.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = length × width = {4 1/3} × {2 1/3}. Change {4 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 4 = 12. Then add the numerator: 12 + 1 = 13. So {4 1/3} = {13/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Multiply the numerators: 13 × 7 = 91. Multiply the denominators: 3 × 3 = 9. The product is {91/9}. As a mixed number: {10 1/9}. The area is {10 1/9} square meters.",
     "check": {
      "kind": "mm",
      "a": [
@@ -7968,12 +7968,12 @@ window.FOLLOW = {
      },
      {
       "t": "{12 1/2}",
-      "why": "You multiplied the whole numbers (4 × 3) and the fractions ({2/3} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (4 × 3) and the fractions ({2/3} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      }
     ],
     "answer": 1,
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = length × width = {4 2/3} × {3 3/4}. Rename {4 2/3} as a fraction greater than 1: 4 × 3 + 2 = 14. So {4 2/3} = {14/3}. Rename {3 3/4} as a fraction greater than 1: 3 × 4 + 3 = 15. So {3 3/4} = {15/4}. Multiply the tops: 14 × 15 = 210. Multiply the bottoms: 3 × 4 = 12. The product is {210/12}. As a mixed number: {17 6/12} = {17 1/2}. The area is {17 1/2} square yards.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = length × width = {4 2/3} × {3 3/4}. Change {4 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 4 = 12. Then add the numerator: 12 + 2 = 14. So {4 2/3} = {14/3}. Change {3 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 3 = 15. So {3 3/4} = {15/4}. Multiply the numerators: 14 × 15 = 210. Multiply the denominators: 3 × 4 = 12. The product is {210/12}. As a mixed number: {17 6/12} = {17 1/2}. The area is {17 1/2} square yards.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8008,19 +8008,19 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "5 1/6",
-      "why": "You multiplied only the fraction part of {5 1/2} and kept the 5. Rename {5 1/2} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {5 1/2} and kept the 5. Change {5 1/2} to an improper fraction first."
      },
      {
       "v": "1 2/3",
-      "why": "You multiplied only the whole number part of {5 1/2}. Rename all of {5 1/2} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {5 1/2}. Change all of {5 1/2} to an improper fraction."
      },
      {
       "v": "5 5/6",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {5 1/2} as a fraction greater than 1: 5 × 2 + 1 = 11. So {5 1/2} = {11/2}. Multiply the tops: 11 × 1 = 11. Multiply the bottoms: 2 × 3 = 6. The product is {11/6}. As a mixed number: {1 5/6}.",
+    "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {5 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 5 = 10. Then add the numerator: 10 + 1 = 11. So {5 1/2} = {11/2}. Multiply the numerators: 11 × 1 = 11. Multiply the denominators: 2 × 3 = 6. The product is {11/6}. As a mixed number: {1 5/6}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -8048,19 +8048,19 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 6/15",
-      "why": "You multiplied only the fraction part of {3 3/5} and kept the 3. Rename {3 3/5} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {3 3/5} and kept the 3. Change {3 3/5} to an improper fraction first."
      },
      {
       "v": "2",
-      "why": "You multiplied only the whole number part of {3 3/5}. Rename all of {3 3/5} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {3 3/5}. Change all of {3 3/5} to an improper fraction."
      },
      {
       "v": "4 4/15",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {3 3/5} as a fraction greater than 1: 3 × 5 + 3 = 18. So {3 3/5} = {18/5}. Multiply the tops: 18 × 2 = 36. Multiply the bottoms: 5 × 3 = 15. The product is {36/15}. As a mixed number: {2 6/15} = {2 2/5}.",
+    "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {3 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 3 = 18. So {3 3/5} = {18/5}. Multiply the numerators: 18 × 2 = 36. Multiply the denominators: 5 × 3 = 15. The product is {36/15}. As a mixed number: {2 6/15} = {2 2/5}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -8098,11 +8098,11 @@ window.FOLLOW = {
      },
      {
       "v": "2 1/3",
-      "why": "Your answer is {2 1/3}, the number you started with. Multiply only the top by 5, not the bottom."
+      "why": "Your answer is {2 1/3}, the number you started with. Multiply only the numerator by 5, not the denominator."
      }
     ],
-    "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Write 5 as {5/1}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Multiply the tops: 5 × 7 = 35. Multiply the bottoms: 1 × 3 = 3. The product is {35/3}. As a mixed number: {11 2/3}.",
+    "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Write 5 as {5/1}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Multiply the numerators: 5 × 7 = 35. Multiply the denominators: 1 × 3 = 3. The product is {35/3}. As a mixed number: {11 2/3}.",
     "check": {
      "kind": "wm",
      "k": 5,
@@ -8137,11 +8137,11 @@ window.FOLLOW = {
      },
      {
       "v": "1 1/5",
-      "why": "Your answer is {1 1/5}, the number you started with. Multiply only the top by 3, not the bottom."
+      "why": "Your answer is {1 1/5}, the number you started with. Multiply only the numerator by 3, not the denominator."
      }
     ],
-    "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Write 3 as {3/1}. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the tops: 3 × 6 = 18. Multiply the bottoms: 1 × 5 = 5. The product is {18/5}. As a mixed number: {3 3/5}.",
+    "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Write 3 as {3/1}. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the numerators: 3 × 6 = 18. Multiply the denominators: 1 × 5 = 5. The product is {18/5}. As a mixed number: {3 3/5}.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -8170,15 +8170,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "6 8/15",
-      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({2/3} × {4/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({2/3} × {4/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "6 7/15",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Rename {3 4/5} as a fraction greater than 1: 3 × 5 + 4 = 19. So {3 4/5} = {19/5}. Multiply the tops: 8 × 19 = 152. Multiply the bottoms: 3 × 5 = 15. The product is {152/15}. As a mixed number: {10 2/15}.",
+    "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Change {3 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 4 = 19. So {3 4/5} = {19/5}. Multiply the numerators: 8 × 19 = 152. Multiply the denominators: 3 × 5 = 15. The product is {152/15}. As a mixed number: {10 2/15}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8211,15 +8211,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/25",
-      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/5} × {1/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/5} × {1/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 2/5",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Rename {2 1/5} as a fraction greater than 1: 2 × 5 + 1 = 11. So {2 1/5} = {11/5}. Multiply the tops: 6 × 11 = 66. Multiply the bottoms: 5 × 5 = 25. The product is {66/25}. As a mixed number: {2 16/25}.",
+    "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Change {2 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 1 = 11. So {2 1/5} = {11/5}. Multiply the numerators: 6 × 11 = 66. Multiply the denominators: 5 × 5 = 25. The product is {66/25}. As a mixed number: {2 16/25}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8261,8 +8261,8 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{2/3} × {5/3}",
     "traps": [],
-    "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-    "explain": "Area = length × width. The two side lengths are {2/3} and {1 2/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {2/3} × {5/3}.",
+    "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+    "explain": "Area = length × width. The two side lengths are {2/3} and {1 2/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {2/3} × {5/3}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -8297,8 +8297,8 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{2/5} × {3/2}",
     "traps": [],
-    "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-    "explain": "Area = length × width. The two side lengths are {2/5} and {1 1/2}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. So you multiply {2/5} × {3/2}.",
+    "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+    "explain": "Area = length × width. The two side lengths are {2/5} and {1 1/2}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. So you multiply {2/5} × {3/2}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -8334,15 +8334,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1/2",
-      "why": "You multiplied {1/2} by 1 only. Use all of {1 1/3}: rename it as a fraction greater than 1."
+      "why": "You multiplied {1/2} by 1 only. Use all of {1 1/3}: change it to an improper fraction."
      },
      {
       "v": "1 5/6",
       "why": "You added {1/2} and {1 1/3}. For the area, multiply."
      }
     ],
-    "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1/2} × {1 1/3}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 1 × 4 = 4. Multiply the bottoms: 2 × 3 = 6. The product is {4/6}. In simplest form: {4/6} = {2/3}.",
+    "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1/2} × {1 1/3}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 1 × 4 = 4. Multiply the denominators: 2 × 3 = 6. The product is {4/6}. In simplest form: {4/6} = {2/3}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -8376,15 +8376,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1/5",
-      "why": "You multiplied {1/5} by 1 only. Use all of {1 1/4}: rename it as a fraction greater than 1."
+      "why": "You multiplied {1/5} by 1 only. Use all of {1 1/4}: change it to an improper fraction."
      },
      {
       "v": "1 9/20",
       "why": "You added {1/5} and {1 1/4}. For the area, multiply."
      }
     ],
-    "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1/5} × {1 1/4}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the tops: 1 × 5 = 5. Multiply the bottoms: 5 × 4 = 20. The product is {5/20}. In simplest form: {5/20} = {1/4}.",
+    "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1/5} × {1 1/4}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the numerators: 1 × 5 = 5. Multiply the denominators: 5 × 4 = 20. The product is {5/20}. In simplest form: {5/20} = {1/4}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -8414,7 +8414,7 @@ window.FOLLOW = {
     "key": "{5/2} × {3/1}",
     "traps": [],
     "hint": "The same amount 3 times: multiply {2 1/2} by 3.",
-    "explain": "The same amount, 3 times: multiply. The two numbers are {2 1/2} and 3. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Write 3 as {3/1}. So you multiply {5/2} × {3/1}.",
+    "explain": "The same amount, 3 times: multiply. The two numbers are {2 1/2} and 3. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Write 3 as {3/1}. So you multiply {5/2} × {3/1}.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -8441,7 +8441,7 @@ window.FOLLOW = {
     "key": "{4/3} × {4/1}",
     "traps": [],
     "hint": "The same amount 4 times: multiply {1 1/3} by 4.",
-    "explain": "The same amount, 4 times: multiply. The two numbers are {1 1/3} and 4. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Write 4 as {4/1}. So you multiply {4/3} × {4/1}.",
+    "explain": "The same amount, 4 times: multiply. The two numbers are {1 1/3} and 4. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Write 4 as {4/1}. So you multiply {4/3} × {4/1}.",
     "check": {
      "kind": "wm",
      "k": 4,
@@ -8472,7 +8472,7 @@ window.FOLLOW = {
      }
     ],
     "hint": "The same amount 4 times: multiply {1 1/3} by 4.",
-    "explain": "Multiply {1 1/3} by 4. Write 4 as {4/1}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 4 × 4 = 16. Multiply the bottoms: 3 × 1 = 3. The product is {16/3}. As a mixed number: {5 1/3} cups.",
+    "explain": "Multiply {1 1/3} by 4. Write 4 as {4/1}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 4 × 4 = 16. Multiply the denominators: 3 × 1 = 3. The product is {16/3}. As a mixed number: {5 1/3} cups.",
     "check": {
      "kind": "wm",
      "k": 4,
@@ -8505,7 +8505,7 @@ window.FOLLOW = {
      }
     ],
     "hint": "The same amount 3 times: multiply {2 1/2} by 3.",
-    "explain": "Multiply {2 1/2} by 3. Write 3 as {3/1}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 5 × 3 = 15. Multiply the bottoms: 2 × 1 = 2. The product is {15/2}. As a mixed number: {7 1/2} pounds.",
+    "explain": "Multiply {2 1/2} by 3. Write 3 as {3/1}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 5 × 3 = 15. Multiply the denominators: 2 × 1 = 2. The product is {15/2}. As a mixed number: {7 1/2} pounds.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -8532,15 +8532,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "6 1/9",
-      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/3} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/3} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "5 2/3",
       "why": "You added. \"{3 1/3} times as much\" means multiply."
      }
     ],
-    "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-    "explain": "Multiply: {2 1/3} × {3 1/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {3 1/3} as a fraction greater than 1: 3 × 3 + 1 = 10. So {3 1/3} = {10/3}. Multiply the tops: 7 × 10 = 70. Multiply the bottoms: 3 × 3 = 9. The product is {70/9}. As a mixed number: {7 7/9} quarts.",
+    "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+    "explain": "Multiply: {2 1/3} × {3 1/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {3 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 1 = 10. So {3 1/3} = {10/3}. Multiply the numerators: 7 × 10 = 70. Multiply the denominators: 3 × 3 = 9. The product is {70/9}. As a mixed number: {7 7/9} quarts.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8571,15 +8571,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1 3/20",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/5} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/5} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "2 19/20",
       "why": "You added. \"{1 3/4} times as much\" means multiply."
      }
     ],
-    "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-    "explain": "Multiply: {1 1/5} × {1 3/4}. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the tops: 6 × 7 = 42. Multiply the bottoms: 5 × 4 = 20. The product is {42/20}. As a mixed number: {2 2/20} = {2 1/10} feet.",
+    "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+    "explain": "Multiply: {1 1/5} × {1 3/4}. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the numerators: 6 × 7 = 42. Multiply the denominators: 5 × 4 = 20. The product is {42/20}. As a mixed number: {2 2/20} = {2 1/10} feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8612,7 +8612,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 2/9",
-      "why": "You found {2/3} of the fraction part only, and kept the 3. Rename {3 1/3} as a fraction greater than 1 first."
+      "why": "You found {2/3} of the fraction part only, and kept the 3. Change {3 1/3} to an improper fraction first."
      },
      {
       "v": "2",
@@ -8623,8 +8623,8 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/3} of {3 1/3}."
      }
     ],
-    "hint": "Find {2/3} of {3 1/3}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-    "explain": "Find {2/3} of {3 1/3}. Rename {3 1/3} as a fraction greater than 1: 3 × 3 + 1 = 10. So {3 1/3} = {10/3}. {2/3} × {10/3}: Multiply the tops: 2 × 10 = 20. Multiply the bottoms: 3 × 3 = 9. The product is {20/9}. As a mixed number: {2 2/9} yards.",
+    "hint": "Find {2/3} of {3 1/3}: multiply. Change the mixed number to an improper fraction first.",
+    "explain": "Find {2/3} of {3 1/3}. Change {3 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 1 = 10. So {3 1/3} = {10/3}. {2/3} × {10/3}: Multiply the numerators: 2 × 10 = 20. Multiply the denominators: 3 × 3 = 9. The product is {20/9}. As a mixed number: {2 2/9} yards.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -8650,7 +8650,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 2/15",
-      "why": "You found {2/5} of the fraction part only, and kept the 2. Rename {2 1/3} as a fraction greater than 1 first."
+      "why": "You found {2/5} of the fraction part only, and kept the 2. Change {2 1/3} to an improper fraction first."
      },
      {
       "v": "4/5",
@@ -8661,8 +8661,8 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/5} of {2 1/3}."
      }
     ],
-    "hint": "Find {2/5} of {2 1/3}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-    "explain": "Find {2/5} of {2 1/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. {2/5} × {7/3}: Multiply the tops: 2 × 7 = 14. Multiply the bottoms: 5 × 3 = 15. The product is {14/15}.",
+    "hint": "Find {2/5} of {2 1/3}: multiply. Change the mixed number to an improper fraction first.",
+    "explain": "Find {2/5} of {2 1/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. {2/5} × {7/3}: Multiply the numerators: 2 × 7 = 14. Multiply the denominators: 5 × 3 = 15. The product is {14/15}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -8698,7 +8698,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 2/5",
-      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {4/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {4/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "8 3/5",
@@ -8709,8 +8709,8 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1 1/2} × {2 4/5}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {2 4/5} as a fraction greater than 1: 2 × 5 + 4 = 14. So {2 4/5} = {14/5}. Multiply the tops: 3 × 14 = 42. Multiply the bottoms: 2 × 5 = 10. The product is {42/10}. As a mixed number: {4 2/10} = {4 1/5} square feet.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1 1/2} × {2 4/5}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {2 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 4 = 14. So {2 4/5} = {14/5}. Multiply the numerators: 3 × 14 = 42. Multiply the denominators: 2 × 5 = 10. The product is {42/10}. As a mixed number: {4 2/10} = {4 1/5} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8749,7 +8749,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 1/10",
-      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/2} × {1/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/2} × {1/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "9 2/5",
@@ -8760,8 +8760,8 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {2 1/2} × {2 1/5}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {2 1/5} as a fraction greater than 1: 2 × 5 + 1 = 11. So {2 1/5} = {11/5}. Multiply the tops: 5 × 11 = 55. Multiply the bottoms: 2 × 5 = 10. The product is {55/10}. As a mixed number: {5 5/10} = {5 1/2} square inches.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {2 1/2} × {2 1/5}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {2 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 1 = 11. So {2 1/5} = {11/5}. Multiply the numerators: 5 × 11 = 55. Multiply the denominators: 2 × 5 = 10. The product is {55/10}. As a mixed number: {5 5/10} = {5 1/2} square inches.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8796,7 +8796,7 @@ window.FOLLOW = {
     "key": "{3/2} × {5/3}",
     "traps": [],
     "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/2} and {1 2/3}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {3/2} × {5/3}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/2} and {1 2/3}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {3/2} × {5/3}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8829,7 +8829,7 @@ window.FOLLOW = {
     "key": "{4/3} × {7/4}",
     "traps": [],
     "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/3} and {1 3/4}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. So you multiply {4/3} × {7/4}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/3} and {1 3/4}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. So you multiply {4/3} × {7/4}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8862,15 +8862,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/4",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-    "explain": "{2 1/2} × {1 1/2}: Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 5 × 3 = 15. Multiply the bottoms: 2 × 2 = 4. The product is {15/4}. As a mixed number: {3 3/4} laps.",
+    "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+    "explain": "{2 1/2} × {1 1/2}: Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 5 × 3 = 15. Multiply the denominators: 2 × 2 = 4. The product is {15/4}. As a mixed number: {3 3/4} laps.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8901,15 +8901,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "6 1/6",
-      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "5 5/6",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-    "explain": "{2 1/3} × {3 1/2}: Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 7 × 7 = 49. Multiply the bottoms: 3 × 2 = 6. The product is {49/6}. As a mixed number: {8 1/6} baskets.",
+    "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+    "explain": "{2 1/3} × {3 1/2}: Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 7 × 7 = 49. Multiply the denominators: 3 × 2 = 6. The product is {49/6}. As a mixed number: {8 1/6} baskets.",
     "check": {
      "kind": "mm",
      "a": [
@@ -8946,23 +8946,23 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{5/6}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      },
      {
       "t": "{3/10}"
      },
      {
       "t": "{3/7}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{4/7}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      }
     ],
     "answer": 1,
-    "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-    "explain": "Area = length × width = {1/2} × {3/5}. Multiply the tops: 1 × 3 = 3. Multiply the bottoms: 2 × 5 = 10. The product is {3/10}. So the area is {3/10} square unit.",
+    "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+    "explain": "Area = length × width = {1/2} × {3/5}. Multiply the numerators: 1 × 3 = 3. Multiply the denominators: 2 × 5 = 10. The product is {3/10}. So the area is {3/10} square unit.",
     "check": {
      "kind": "ff",
      "a": 1,
@@ -8989,23 +8989,23 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{3/6}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{3/8}"
      },
      {
       "t": "{4/6}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{6/4}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      }
     ],
     "answer": 1,
-    "hint": "Area = length × width. Multiply the tops. Multiply the bottoms.",
-    "explain": "Area = length × width = {3/4} × {1/2}. Multiply the tops: 3 × 1 = 3. Multiply the bottoms: 4 × 2 = 8. The product is {3/8}. So the area is {3/8} square unit.",
+    "hint": "Area = length × width. Multiply the numerators. Multiply the denominators.",
+    "explain": "Area = length × width = {3/4} × {1/2}. Multiply the numerators: 3 × 1 = 3. Multiply the denominators: 4 × 2 = 8. The product is {3/8}. So the area is {3/8} square unit.",
     "check": {
      "kind": "ff",
      "a": 3,
@@ -9029,11 +9029,11 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{2 3/8}",
-      "why": "You found {3/4} of the fraction part only, and kept the 2. Rename {2 1/2} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {3/4} of the fraction part only, and kept the 2. Change {2 1/2} to an improper fraction first. Then multiply."
      },
      {
       "t": "{1 1/2}",
-      "why": "You found {3/4} of the whole number 2 only. Use all of {2 1/2}: rename it as a fraction greater than 1."
+      "why": "You found {3/4} of the whole number 2 only. Use all of {2 1/2}: change it to an improper fraction."
      },
      {
       "t": "{3 1/4}",
@@ -9044,8 +9044,8 @@ window.FOLLOW = {
      }
     ],
     "answer": 3,
-    "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Find {3/4} of {2 1/2}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. {3/4} × {5/2}: Multiply the tops: 3 × 5 = 15. Multiply the bottoms: 4 × 2 = 8. The product is {15/8}. As a mixed number: {1 7/8}.",
+    "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Find {3/4} of {2 1/2}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. {3/4} × {5/2}: Multiply the numerators: 3 × 5 = 15. Multiply the denominators: 4 × 2 = 8. The product is {15/8}. As a mixed number: {1 7/8}.",
     "check": {
      "kind": "fm",
      "u": 3,
@@ -9068,7 +9068,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{1 1/3}",
-      "why": "You found {2/3} of the whole number 2 only. Use all of {2 2/3}: rename it as a fraction greater than 1."
+      "why": "You found {2/3} of the whole number 2 only. Use all of {2 2/3}: change it to an improper fraction."
      },
      {
       "t": "{1 7/9}"
@@ -9079,12 +9079,12 @@ window.FOLLOW = {
      },
      {
       "t": "{2 4/9}",
-      "why": "You found {2/3} of the fraction part only, and kept the 2. Rename {2 2/3} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {2/3} of the fraction part only, and kept the 2. Change {2 2/3} to an improper fraction first. Then multiply."
      }
     ],
     "answer": 1,
-    "hint": "To find a fraction of a mixed number, rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Find {2/3} of {2 2/3}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. {2/3} × {8/3}: Multiply the tops: 2 × 8 = 16. Multiply the bottoms: 3 × 3 = 9. The product is {16/9}. As a mixed number: {1 7/9}.",
+    "hint": "To find a fraction of a mixed number, change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Find {2/3} of {2 2/3}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. {2/3} × {8/3}: Multiply the numerators: 2 × 8 = 16. Multiply the denominators: 3 × 3 = 9. The product is {16/9}. As a mixed number: {1 7/9}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -9112,11 +9112,11 @@ window.FOLLOW = {
      },
      {
       "t": "{3/3} × {6/5} = {18/15}",
-      "why": "{1 1/3} is not {3/3}. Multiply the whole number by the bottom, then add the top: 1 × 3 + 1 = 4."
+      "why": "{1 1/3} is not {3/3}. Multiply the denominator times the whole number, then add the numerator: 3 × 1 + 1 = 4."
      },
      {
       "t": "{1 1/3} × {1 1/5} = {1 1/15}",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {1/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/3} × {1/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{1 1/3} × {1 1/5} = {2 8/15}",
@@ -9130,8 +9130,8 @@ window.FOLLOW = {
      0,
      4
     ],
-    "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the tops: 4 × 6 = 24. Multiply the bottoms: 3 × 5 = 15. The product is {24/15}. As a mixed number: {1 9/15} = {1 3/5}. So {4/3} × {6/5} = {24/15} and {1 1/3} × {1 1/5} = {1 3/5} both model the problem.",
+    "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Multiply the numerators: 4 × 6 = 24. Multiply the denominators: 3 × 5 = 15. The product is {24/15}. As a mixed number: {1 9/15} = {1 3/5}. So {4/3} × {6/5} = {24/15} and {1 1/3} × {1 1/5} = {1 3/5} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -9159,14 +9159,14 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{2/2} × {5/3} = {10/6}",
-      "why": "{1 1/2} is not {2/2}. Multiply the whole number by the bottom, then add the top: 1 × 2 + 1 = 3."
+      "why": "{1 1/2} is not {2/2}. Multiply the denominator times the whole number, then add the numerator: 2 × 1 + 1 = 3."
      },
      {
       "t": "{3/2} × {5/3} = {15/6}"
      },
      {
       "t": "{1 1/2} × {1 2/3} = {1 1/3}",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{1 1/2} × {1 2/3} = {2 1/2}"
@@ -9180,8 +9180,8 @@ window.FOLLOW = {
      1,
      3
     ],
-    "hint": "Two equations are right. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 3 × 5 = 15. Multiply the bottoms: 2 × 3 = 6. The product is {15/6}. As a mixed number: {2 3/6} = {2 1/2}. So {3/2} × {5/3} = {15/6} and {1 1/2} × {1 2/3} = {2 1/2} both model the problem.",
+    "hint": "Two equations are right. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 3 × 5 = 15. Multiply the denominators: 2 × 3 = 6. The product is {15/6}. As a mixed number: {2 3/6} = {2 1/2}. So {3/2} × {5/3} = {15/6} and {1 1/2} × {1 2/3} = {2 1/2} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -9211,7 +9211,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{12 1/3}",
-      "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{8 1/6}",
@@ -9226,8 +9226,8 @@ window.FOLLOW = {
      }
     ],
     "answer": 3,
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = length × width = {4 1/2} × {3 2/3}. Rename {4 1/2} as a fraction greater than 1: 4 × 2 + 1 = 9. So {4 1/2} = {9/2}. Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. Multiply the tops: 9 × 11 = 99. Multiply the bottoms: 2 × 3 = 6. The product is {99/6}. As a mixed number: {16 3/6} = {16 1/2}. The area is {16 1/2} square feet.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = length × width = {4 1/2} × {3 2/3}. Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}. Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. Multiply the numerators: 9 × 11 = 99. Multiply the denominators: 2 × 3 = 6. The product is {99/6}. As a mixed number: {16 3/6} = {16 1/2}. The area is {16 1/2} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -9259,7 +9259,7 @@ window.FOLLOW = {
      },
      {
       "t": "{3 1/6}",
-      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({2/3} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({2/3} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{4 7/12}"
@@ -9270,8 +9270,8 @@ window.FOLLOW = {
      }
     ],
     "answer": 2,
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = length × width = {3 2/3} × {1 1/4}. Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the tops: 11 × 5 = 55. Multiply the bottoms: 3 × 4 = 12. The product is {55/12}. As a mixed number: {4 7/12}. The area is {4 7/12} square yards.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = length × width = {3 2/3} × {1 1/4}. Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Multiply the numerators: 11 × 5 = 55. Multiply the denominators: 3 × 4 = 12. The product is {55/12}. As a mixed number: {4 7/12}. The area is {4 7/12} square yards.",
     "check": {
      "kind": "mm",
      "a": [
@@ -9306,19 +9306,19 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "5 4/9",
-      "why": "You multiplied only the fraction part of {5 2/3} and kept the 5. Rename {5 2/3} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {5 2/3} and kept the 5. Change {5 2/3} to an improper fraction first."
      },
      {
       "v": "3 1/3",
-      "why": "You multiplied only the whole number part of {5 2/3}. Rename all of {5 2/3} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {5 2/3}. Change all of {5 2/3} to an improper fraction."
      },
      {
       "v": "6 1/3",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {5 2/3} as a fraction greater than 1: 5 × 3 + 2 = 17. So {5 2/3} = {17/3}. Multiply the tops: 2 × 17 = 34. Multiply the bottoms: 3 × 3 = 9. The product is {34/9}. As a mixed number: {3 7/9}.",
+    "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {5 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 2 = 17. So {5 2/3} = {17/3}. Multiply the numerators: 2 × 17 = 34. Multiply the denominators: 3 × 3 = 9. The product is {34/9}. As a mixed number: {3 7/9}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -9346,19 +9346,19 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 6/12",
-      "why": "You multiplied only the fraction part of {4 3/4} and kept the 4. Rename {4 3/4} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {4 3/4} and kept the 4. Change {4 3/4} to an improper fraction first."
      },
      {
       "v": "2 2/3",
-      "why": "You multiplied only the whole number part of {4 3/4}. Rename all of {4 3/4} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {4 3/4}. Change all of {4 3/4} to an improper fraction."
      },
      {
       "v": "5 5/12",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "hint": "Rename the mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {4 3/4} as a fraction greater than 1: 4 × 4 + 3 = 19. So {4 3/4} = {19/4}. Multiply the tops: 2 × 19 = 38. Multiply the bottoms: 3 × 4 = 12. The product is {38/12}. As a mixed number: {3 2/12} = {3 1/6}.",
+    "hint": "Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {4 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 4 = 16. Then add the numerator: 16 + 3 = 19. So {4 3/4} = {19/4}. Multiply the numerators: 2 × 19 = 38. Multiply the denominators: 3 × 4 = 12. The product is {38/12}. As a mixed number: {3 2/12} = {3 1/6}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -9396,11 +9396,11 @@ window.FOLLOW = {
      },
      {
       "v": "3 1/5",
-      "why": "Your answer is {3 1/5}, the number you started with. Multiply only the top by 4, not the bottom."
+      "why": "Your answer is {3 1/5}, the number you started with. Multiply only the numerator by 4, not the denominator."
      }
     ],
-    "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Write 4 as {4/1}. Rename {3 1/5} as a fraction greater than 1: 3 × 5 + 1 = 16. So {3 1/5} = {16/5}. Multiply the tops: 16 × 4 = 64. Multiply the bottoms: 5 × 1 = 5. The product is {64/5}. As a mixed number: {12 4/5}.",
+    "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Write 4 as {4/1}. Change {3 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 1 = 16. So {3 1/5} = {16/5}. Multiply the numerators: 16 × 4 = 64. Multiply the denominators: 5 × 1 = 5. The product is {64/5}. As a mixed number: {12 4/5}.",
     "check": {
      "kind": "wm",
      "k": 4,
@@ -9435,11 +9435,11 @@ window.FOLLOW = {
      },
      {
       "v": "2 2/5",
-      "why": "Your answer is {2 2/5}, the number you started with. Multiply only the top by 4, not the bottom."
+      "why": "Your answer is {2 2/5}, the number you started with. Multiply only the numerator by 4, not the denominator."
      }
     ],
-    "hint": "Write the whole number over 1. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Write 4 as {4/1}. Rename {2 2/5} as a fraction greater than 1: 2 × 5 + 2 = 12. So {2 2/5} = {12/5}. Multiply the tops: 12 × 4 = 48. Multiply the bottoms: 5 × 1 = 5. The product is {48/5}. As a mixed number: {9 3/5}.",
+    "hint": "Write the whole number over 1. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Write 4 as {4/1}. Change {2 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 2 = 12. So {2 2/5} = {12/5}. Multiply the numerators: 12 × 4 = 48. Multiply the denominators: 5 × 1 = 5. The product is {48/5}. As a mixed number: {9 3/5}.",
     "check": {
      "kind": "wm",
      "k": 4,
@@ -9468,15 +9468,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 1/4",
-      "why": "You multiplied the whole numbers (4 × 1) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (4 × 1) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "6",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {4 1/2} as a fraction greater than 1: 4 × 2 + 1 = 9. So {4 1/2} = {9/2}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 9 × 3 = 27. Multiply the bottoms: 2 × 2 = 4. The product is {27/4}. As a mixed number: {6 3/4}.",
+    "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 9 × 3 = 27. Multiply the denominators: 2 × 2 = 4. The product is {27/4}. As a mixed number: {6 3/4}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -9509,15 +9509,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "12 3/10",
-      "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/2} × {3/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/2} × {3/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "8 1/10",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "hint": "Rename each mixed number as a fraction greater than 1. Multiply the tops. Multiply the bottoms.",
-    "explain": "Rename {4 1/2} as a fraction greater than 1: 4 × 2 + 1 = 9. So {4 1/2} = {9/2}. Rename {3 3/5} as a fraction greater than 1: 3 × 5 + 3 = 18. So {3 3/5} = {18/5}. Multiply the tops: 9 × 18 = 162. Multiply the bottoms: 2 × 5 = 10. The product is {162/10}. As a mixed number: {16 2/10} = {16 1/5}.",
+    "hint": "Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}. Change {3 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 3 = 18. So {3 3/5} = {18/5}. Multiply the numerators: 9 × 18 = 162. Multiply the denominators: 2 × 5 = 10. The product is {162/10}. As a mixed number: {16 2/10} = {16 1/5}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -9559,8 +9559,8 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{2/5} × {7/4}",
     "traps": [],
-    "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-    "explain": "Area = length × width. The two side lengths are {2/5} and {1 3/4}. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. So you multiply {2/5} × {7/4}.",
+    "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+    "explain": "Area = length × width. The two side lengths are {2/5} and {1 3/4}. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. So you multiply {2/5} × {7/4}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -9595,8 +9595,8 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{3/5} × {7/2}",
     "traps": [],
-    "hint": "Area = length × width. Write the two side lengths. You can rename the mixed number as a fraction greater than 1.",
-    "explain": "Area = length × width. The two side lengths are {3/5} and {3 1/2}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. So you multiply {3/5} × {7/2}.",
+    "hint": "Area = length × width. Write the two side lengths. You can change the mixed number to an improper fraction.",
+    "explain": "Area = length × width. The two side lengths are {3/5} and {3 1/2}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. So you multiply {3/5} × {7/2}.",
     "check": {
      "kind": "fm",
      "u": 3,
@@ -9632,15 +9632,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3/4",
-      "why": "You multiplied {1/4} by 3 only. Use all of {3 4/5}: rename it as a fraction greater than 1."
+      "why": "You multiplied {1/4} by 3 only. Use all of {3 4/5}: change it to an improper fraction."
      },
      {
       "v": "4 1/20",
       "why": "You added {1/4} and {3 4/5}. For the area, multiply."
      }
     ],
-    "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1/4} × {3 4/5}. Rename {3 4/5} as a fraction greater than 1: 3 × 5 + 4 = 19. So {3 4/5} = {19/5}. Multiply the tops: 1 × 19 = 19. Multiply the bottoms: 4 × 5 = 20. The product is {19/20}.",
+    "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1/4} × {3 4/5}. Change {3 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 4 = 19. So {3 4/5} = {19/5}. Multiply the numerators: 1 × 19 = 19. Multiply the denominators: 4 × 5 = 20. The product is {19/20}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -9674,15 +9674,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1/4",
-      "why": "You multiplied {1/4} by 1 only. Use all of {1 3/4}: rename it as a fraction greater than 1."
+      "why": "You multiplied {1/4} by 1 only. Use all of {1 3/4}: change it to an improper fraction."
      },
      {
       "v": "2",
       "why": "You added {1/4} and {1 3/4}. For the area, multiply."
      }
     ],
-    "hint": "Area = length × width. Rename the mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1/4} × {1 3/4}. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the tops: 1 × 7 = 7. Multiply the bottoms: 4 × 4 = 16. The product is {7/16}.",
+    "hint": "Area = length × width. Change the mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1/4} × {1 3/4}. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the numerators: 1 × 7 = 7. Multiply the denominators: 4 × 4 = 16. The product is {7/16}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -9712,7 +9712,7 @@ window.FOLLOW = {
     "key": "{6/5} × {2/1}",
     "traps": [],
     "hint": "The same amount 2 times: multiply {1 1/5} by 2.",
-    "explain": "The same amount, 2 times: multiply. The two numbers are {1 1/5} and 2. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Write 2 as {2/1}. So you multiply {6/5} × {2/1}.",
+    "explain": "The same amount, 2 times: multiply. The two numbers are {1 1/5} and 2. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Write 2 as {2/1}. So you multiply {6/5} × {2/1}.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -9739,7 +9739,7 @@ window.FOLLOW = {
     "key": "{8/3} × {2/1}",
     "traps": [],
     "hint": "The same amount 2 times: multiply {2 2/3} by 2.",
-    "explain": "The same amount, 2 times: multiply. The two numbers are {2 2/3} and 2. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Write 2 as {2/1}. So you multiply {8/3} × {2/1}.",
+    "explain": "The same amount, 2 times: multiply. The two numbers are {2 2/3} and 2. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Write 2 as {2/1}. So you multiply {8/3} × {2/1}.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -9774,7 +9774,7 @@ window.FOLLOW = {
      }
     ],
     "hint": "The same amount 2 times: multiply {1 1/3} by 2.",
-    "explain": "Multiply {1 1/3} by 2. Write 2 as {2/1}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 4 × 2 = 8. Multiply the bottoms: 3 × 1 = 3. The product is {8/3}. As a mixed number: {2 2/3} yards.",
+    "explain": "Multiply {1 1/3} by 2. Write 2 as {2/1}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 4 × 2 = 8. Multiply the denominators: 3 × 1 = 3. The product is {8/3}. As a mixed number: {2 2/3} yards.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -9803,7 +9803,7 @@ window.FOLLOW = {
      }
     ],
     "hint": "The same amount 2 times: multiply {2 2/3} by 2.",
-    "explain": "Multiply {2 2/3} by 2. Write 2 as {2/1}. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Multiply the tops: 8 × 2 = 16. Multiply the bottoms: 3 × 1 = 3. The product is {16/3}. As a mixed number: {5 1/3} liters.",
+    "explain": "Multiply {2 2/3} by 2. Write 2 as {2/1}. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Multiply the numerators: 8 × 2 = 16. Multiply the denominators: 3 × 1 = 3. The product is {16/3}. As a mixed number: {5 1/3} liters.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -9830,15 +9830,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 3/8",
-      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/2} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/2} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "5 1/4",
       "why": "You added. \"{2 3/4} times as much\" means multiply."
      }
     ],
-    "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-    "explain": "Multiply: {2 1/2} × {2 3/4}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Multiply the tops: 5 × 11 = 55. Multiply the bottoms: 2 × 4 = 8. The product is {55/8}. As a mixed number: {6 7/8} feet.",
+    "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+    "explain": "Multiply: {2 1/2} × {2 3/4}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Multiply the numerators: 5 × 11 = 55. Multiply the denominators: 2 × 4 = 8. The product is {55/8}. As a mixed number: {6 7/8} feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -9869,15 +9869,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "6 1/6",
-      "why": "You multiplied the whole numbers (3 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (3 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "5 5/6",
       "why": "You added. \"{2 1/2} times as much\" means multiply."
      }
     ],
-    "hint": "\"Times as much\" means multiply. Rename each mixed number as a fraction greater than 1.",
-    "explain": "Multiply: {3 1/3} × {2 1/2}. Rename {3 1/3} as a fraction greater than 1: 3 × 3 + 1 = 10. So {3 1/3} = {10/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 10 × 5 = 50. Multiply the bottoms: 3 × 2 = 6. The product is {50/6}. As a mixed number: {8 2/6} = {8 1/3} hours.",
+    "hint": "\"Times as much\" means multiply. Change each mixed number to an improper fraction (denominator × whole number + numerator).",
+    "explain": "Multiply: {3 1/3} × {2 1/2}. Change {3 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 1 = 10. So {3 1/3} = {10/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 10 × 5 = 50. Multiply the denominators: 3 × 2 = 6. The product is {50/6}. As a mixed number: {8 2/6} = {8 1/3} hours.",
     "check": {
      "kind": "mm",
      "a": [
@@ -9910,7 +9910,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "5 4/9",
-      "why": "You found {2/3} of the fraction part only, and kept the 5. Rename {5 2/3} as a fraction greater than 1 first."
+      "why": "You found {2/3} of the fraction part only, and kept the 5. Change {5 2/3} to an improper fraction first."
      },
      {
       "v": "3 1/3",
@@ -9921,8 +9921,8 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/3} of {5 2/3}."
      }
     ],
-    "hint": "Find {2/3} of {5 2/3}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-    "explain": "Find {2/3} of {5 2/3}. Rename {5 2/3} as a fraction greater than 1: 5 × 3 + 2 = 17. So {5 2/3} = {17/3}. {2/3} × {17/3}: Multiply the tops: 2 × 17 = 34. Multiply the bottoms: 3 × 3 = 9. The product is {34/9}. As a mixed number: {3 7/9} hours.",
+    "hint": "Find {2/3} of {5 2/3}: multiply. Change the mixed number to an improper fraction first.",
+    "explain": "Find {2/3} of {5 2/3}. Change {5 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 2 = 17. So {5 2/3} = {17/3}. {2/3} × {17/3}: Multiply the numerators: 2 × 17 = 34. Multiply the denominators: 3 × 3 = 9. The product is {34/9}. As a mixed number: {3 7/9} hours.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -9948,7 +9948,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 3/12",
-      "why": "You found {3/4} of the fraction part only, and kept the 4. Rename {4 1/3} as a fraction greater than 1 first."
+      "why": "You found {3/4} of the fraction part only, and kept the 4. Change {4 1/3} to an improper fraction first."
      },
      {
       "v": "3",
@@ -9959,8 +9959,8 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {3/4} of {4 1/3}."
      }
     ],
-    "hint": "Find {3/4} of {4 1/3}: multiply. Rename the mixed number as a fraction greater than 1 first.",
-    "explain": "Find {3/4} of {4 1/3}. Rename {4 1/3} as a fraction greater than 1: 4 × 3 + 1 = 13. So {4 1/3} = {13/3}. {3/4} × {13/3}: Multiply the tops: 3 × 13 = 39. Multiply the bottoms: 4 × 3 = 12. The product is {39/12}. As a mixed number: {3 3/12} = {3 1/4} liters.",
+    "hint": "Find {3/4} of {4 1/3}: multiply. Change the mixed number to an improper fraction first.",
+    "explain": "Find {3/4} of {4 1/3}. Change {4 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 4 = 12. Then add the numerator: 12 + 1 = 13. So {4 1/3} = {13/3}. {3/4} × {13/3}: Multiply the numerators: 3 × 13 = 39. Multiply the denominators: 4 × 3 = 12. The product is {39/12}. As a mixed number: {3 3/12} = {3 1/4} liters.",
     "check": {
      "kind": "fm",
      "u": 3,
@@ -9996,7 +9996,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 3/10",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({3/4} × {2/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({3/4} × {2/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "8 3/10",
@@ -10007,8 +10007,8 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {2 3/4} × {1 2/5}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Rename {1 2/5} as a fraction greater than 1: 1 × 5 + 2 = 7. So {1 2/5} = {7/5}. Multiply the tops: 11 × 7 = 77. Multiply the bottoms: 4 × 5 = 20. The product is {77/20}. As a mixed number: {3 17/20} square inches.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {2 3/4} × {1 2/5}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Change {1 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 2 = 7. So {1 2/5} = {7/5}. Multiply the numerators: 11 × 7 = 77. Multiply the denominators: 4 × 5 = 20. The product is {77/20}. As a mixed number: {3 17/20} square inches.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10047,7 +10047,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 3/16",
-      "why": "You multiplied the whole numbers (1 × 3) and the fractions ({1/4} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 3) and the fractions ({1/4} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "10",
@@ -10058,8 +10058,8 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "hint": "Area = length × width. Rename each mixed number as a fraction greater than 1. Then multiply.",
-    "explain": "Area = {1 1/4} × {3 3/4}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Rename {3 3/4} as a fraction greater than 1: 3 × 4 + 3 = 15. So {3 3/4} = {15/4}. Multiply the tops: 5 × 15 = 75. Multiply the bottoms: 4 × 4 = 16. The product is {75/16}. As a mixed number: {4 11/16} square feet.",
+    "hint": "Area = length × width. Change each mixed number to an improper fraction (denominator × whole number + numerator). Then multiply.",
+    "explain": "Area = {1 1/4} × {3 3/4}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Change {3 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 3 = 15. So {3 3/4} = {15/4}. Multiply the numerators: 5 × 15 = 75. Multiply the denominators: 4 × 4 = 16. The product is {75/16}. As a mixed number: {4 11/16} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10094,7 +10094,7 @@ window.FOLLOW = {
     "key": "{5/4} × {11/4}",
     "traps": [],
     "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/4} and {2 3/4}. Rename {1 1/4} as a fraction greater than 1: 1 × 4 + 1 = 5. So {1 1/4} = {5/4}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. So you multiply {5/4} × {11/4}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/4} and {2 3/4}. Change {1 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 1 = 5. So {1 1/4} = {5/4}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. So you multiply {5/4} × {11/4}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10127,7 +10127,7 @@ window.FOLLOW = {
     "key": "{10/3} × {5/3}",
     "traps": [],
     "hint": "\"Times as many\" means multiply. Write the two mixed numbers from the story.",
-    "explain": "\"Times as many\" means multiply. The two numbers are {3 1/3} and {1 2/3}. Rename {3 1/3} as a fraction greater than 1: 3 × 3 + 1 = 10. So {3 1/3} = {10/3}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {10/3} × {5/3}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {3 1/3} and {1 2/3}. Change {3 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 1 = 10. So {3 1/3} = {10/3}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. So you multiply {10/3} × {5/3}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10160,15 +10160,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 1/6",
-      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4 5/6",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-    "explain": "{2 1/3} × {2 1/2}: Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 7 × 5 = 35. Multiply the bottoms: 3 × 2 = 6. The product is {35/6}. As a mixed number: {5 5/6} buckets.",
+    "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+    "explain": "{2 1/3} × {2 1/2}: Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 7 × 5 = 35. Multiply the denominators: 3 × 2 = 6. The product is {35/6}. As a mixed number: {5 5/6} buckets.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10199,15 +10199,15 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/9",
-      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/3} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/3} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 2/3",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "hint": "Multiply the two mixed numbers. Rename each one as a fraction greater than 1 first.",
-    "explain": "{1 1/3} × {2 1/3}: Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Multiply the tops: 4 × 7 = 28. Multiply the bottoms: 3 × 3 = 9. The product is {28/9}. As a mixed number: {3 1/9} jugs.",
+    "hint": "Multiply the two mixed numbers. Change each one to an improper fraction first (denominator × whole number + numerator).",
+    "explain": "{1 1/3} × {2 1/3}: Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Multiply the numerators: 4 × 7 = 28. Multiply the denominators: 3 × 3 = 9. The product is {28/9}. As a mixed number: {3 1/9} jugs.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10244,22 +10244,22 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{4/6}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{3/8}"
      },
      {
       "t": "{3/6}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{6/4}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      }
     ],
     "answer": 1,
-    "explain": "Area = length × width = {3/4} × {1/2}. Multiply the tops: 3 × 1 = 3. Multiply the bottoms: 4 × 2 = 8. The product is {3/8}. So the area is {3/8} square unit.",
+    "explain": "Area = length × width = {3/4} × {1/2}. Multiply the numerators: 3 × 1 = 3. Multiply the denominators: 4 × 2 = 8. The product is {3/8}. So the area is {3/8} square unit.",
     "check": {
      "kind": "ff",
      "a": 3,
@@ -10286,22 +10286,22 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{2/8}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{2/6}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      },
      {
       "t": "{1/8}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{1/12}"
      }
     ],
     "answer": 3,
-    "explain": "Area = length × width = {1/6} × {1/2}. Multiply the tops: 1 × 1 = 1. Multiply the bottoms: 6 × 2 = 12. The product is {1/12}. So the area is {1/12} square unit.",
+    "explain": "Area = length × width = {1/6} × {1/2}. Multiply the numerators: 1 × 1 = 1. Multiply the denominators: 6 × 2 = 12. The product is {1/12}. So the area is {1/12} square unit.",
     "check": {
      "kind": "ff",
      "a": 1,
@@ -10328,11 +10328,11 @@ window.FOLLOW = {
      },
      {
       "t": "{4 1/15}",
-      "why": "You found {1/6} of the fraction part only, and kept the 4. Rename {4 2/5} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {1/6} of the fraction part only, and kept the 4. Change {4 2/5} to an improper fraction first. Then multiply."
      },
      {
       "t": "{2/3}",
-      "why": "You found {1/6} of the whole number 4 only. Use all of {4 2/5}: rename it as a fraction greater than 1."
+      "why": "You found {1/6} of the whole number 4 only. Use all of {4 2/5}: change it to an improper fraction."
      },
      {
       "t": "{4 17/30}",
@@ -10340,7 +10340,7 @@ window.FOLLOW = {
      }
     ],
     "answer": 0,
-    "explain": "Find {1/6} of {4 2/5}. Rename {4 2/5} as a fraction greater than 1: 4 × 5 + 2 = 22. So {4 2/5} = {22/5}. {1/6} × {22/5}: Multiply the tops: 1 × 22 = 22. Multiply the bottoms: 6 × 5 = 30. The product is {22/30}. In simplest form: {22/30} = {11/15}.",
+    "explain": "Find {1/6} of {4 2/5}. Change {4 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 2 = 22. So {4 2/5} = {22/5}. {1/6} × {22/5}: Multiply the numerators: 1 × 22 = 22. Multiply the denominators: 6 × 5 = 30. The product is {22/30}. In simplest form: {22/30} = {11/15}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -10363,7 +10363,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{1 1/6}",
-      "why": "You found {1/6} of the whole number 7 only. Use all of {7 1/4}: rename it as a fraction greater than 1."
+      "why": "You found {1/6} of the whole number 7 only. Use all of {7 1/4}: change it to an improper fraction."
      },
      {
       "t": "{7 5/12}",
@@ -10371,14 +10371,14 @@ window.FOLLOW = {
      },
      {
       "t": "{7 1/24}",
-      "why": "You found {1/6} of the fraction part only, and kept the 7. Rename {7 1/4} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {1/6} of the fraction part only, and kept the 7. Change {7 1/4} to an improper fraction first. Then multiply."
      },
      {
       "t": "{1 5/24}"
      }
     ],
     "answer": 3,
-    "explain": "Find {1/6} of {7 1/4}. Rename {7 1/4} as a fraction greater than 1: 7 × 4 + 1 = 29. So {7 1/4} = {29/4}. {1/6} × {29/4}: Multiply the tops: 1 × 29 = 29. Multiply the bottoms: 6 × 4 = 24. The product is {29/24}. As a mixed number: {1 5/24}.",
+    "explain": "Find {1/6} of {7 1/4}. Change {7 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 7 = 28. Then add the numerator: 28 + 1 = 29. So {7 1/4} = {29/4}. {1/6} × {29/4}: Multiply the numerators: 1 × 29 = 29. Multiply the denominators: 6 × 4 = 24. The product is {29/24}. As a mixed number: {1 5/24}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -10406,7 +10406,7 @@ window.FOLLOW = {
      },
      {
       "t": "{4/2} × {7/2} = {28/4}",
-      "why": "{2 1/2} is not {4/2}. Multiply the whole number by the bottom, then add the top: 2 × 2 + 1 = 5."
+      "why": "{2 1/2} is not {4/2}. Multiply the denominator times the whole number, then add the numerator: 2 × 2 + 1 = 5."
      },
      {
       "t": "{5/2} × {7/2} = {35/4}"
@@ -10417,14 +10417,14 @@ window.FOLLOW = {
      },
      {
       "t": "{2 1/2} × {3 1/2} = {6 1/4}",
-      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      }
     ],
     "answer": [
      0,
      2
     ],
-    "explain": "Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 5 × 7 = 35. Multiply the bottoms: 2 × 2 = 4. The product is {35/4}. As a mixed number: {8 3/4}. So {5/2} × {7/2} = {35/4} and {2 1/2} × {3 1/2} = {8 3/4} both model the problem.",
+    "explain": "Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 5 × 7 = 35. Multiply the denominators: 2 × 2 = 4. The product is {35/4}. As a mixed number: {8 3/4}. So {5/2} × {7/2} = {35/4} and {2 1/2} × {3 1/2} = {8 3/4} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10459,11 +10459,11 @@ window.FOLLOW = {
      },
      {
       "t": "{2/2} × {7/2} = {14/4}",
-      "why": "{1 1/2} is not {2/2}. Multiply the whole number by the bottom, then add the top: 1 × 2 + 1 = 3."
+      "why": "{1 1/2} is not {2/2}. Multiply the denominator times the whole number, then add the numerator: 2 × 1 + 1 = 3."
      },
      {
       "t": "{1 1/2} × {3 1/2} = {3 1/4}",
-      "why": "You multiplied the whole numbers (1 × 3) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 3) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{1 1/2} × {3 1/2} = {5 1/4}"
@@ -10473,7 +10473,7 @@ window.FOLLOW = {
      1,
      4
     ],
-    "explain": "Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 3 × 7 = 21. Multiply the bottoms: 2 × 2 = 4. The product is {21/4}. As a mixed number: {5 1/4}. So {3/2} × {7/2} = {21/4} and {1 1/2} × {3 1/2} = {5 1/4} both model the problem.",
+    "explain": "Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 3 × 7 = 21. Multiply the denominators: 2 × 2 = 4. The product is {21/4}. As a mixed number: {5 1/4}. So {3/2} × {7/2} = {21/4} and {1 1/2} × {3 1/2} = {5 1/4} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10503,7 +10503,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{18 1/3}",
-      "why": "You multiplied the whole numbers (6 × 3) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (6 × 3) and the fractions ({2/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{23 1/3}"
@@ -10518,7 +10518,7 @@ window.FOLLOW = {
      }
     ],
     "answer": 1,
-    "explain": "Area = length × width = {6 2/3} × {3 1/2}. Rename {6 2/3} as a fraction greater than 1: 6 × 3 + 2 = 20. So {6 2/3} = {20/3}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 20 × 7 = 140. Multiply the bottoms: 3 × 2 = 6. The product is {140/6}. As a mixed number: {23 2/6} = {23 1/3}. The area is {23 1/3} square feet.",
+    "explain": "Area = length × width = {6 2/3} × {3 1/2}. Change {6 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 6 = 18. Then add the numerator: 18 + 2 = 20. So {6 2/3} = {20/3}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 20 × 7 = 140. Multiply the denominators: 3 × 2 = 6. The product is {140/6}. As a mixed number: {23 2/6} = {23 1/3}. The area is {23 1/3} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10557,11 +10557,11 @@ window.FOLLOW = {
      },
      {
       "t": "{20 2/9}",
-      "why": "You multiplied the whole numbers (5 × 4) and the fractions ({1/3} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (5 × 4) and the fractions ({1/3} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      }
     ],
     "answer": 1,
-    "explain": "Area = length × width = {5 1/3} × {4 2/3}. Rename {5 1/3} as a fraction greater than 1: 5 × 3 + 1 = 16. So {5 1/3} = {16/3}. Rename {4 2/3} as a fraction greater than 1: 4 × 3 + 2 = 14. So {4 2/3} = {14/3}. Multiply the tops: 16 × 14 = 224. Multiply the bottoms: 3 × 3 = 9. The product is {224/9}. As a mixed number: {24 8/9}. The area is {24 8/9} square meters.",
+    "explain": "Area = length × width = {5 1/3} × {4 2/3}. Change {5 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 1 = 16. So {5 1/3} = {16/3}. Change {4 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 4 = 12. Then add the numerator: 12 + 2 = 14. So {4 2/3} = {14/3}. Multiply the numerators: 16 × 14 = 224. Multiply the denominators: 3 × 3 = 9. The product is {224/9}. As a mixed number: {24 8/9}. The area is {24 8/9} square meters.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10596,18 +10596,18 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "5 1/15",
-      "why": "You multiplied only the fraction part of {5 1/3} and kept the 5. Rename {5 1/3} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {5 1/3} and kept the 5. Change {5 1/3} to an improper fraction first."
      },
      {
       "v": "1",
-      "why": "You multiplied only the whole number part of {5 1/3}. Rename all of {5 1/3} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {5 1/3}. Change all of {5 1/3} to an improper fraction."
      },
      {
       "v": "5 8/15",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "explain": "Rename {5 1/3} as a fraction greater than 1: 5 × 3 + 1 = 16. So {5 1/3} = {16/3}. Multiply the tops: 16 × 1 = 16. Multiply the bottoms: 3 × 5 = 15. The product is {16/15}. As a mixed number: {1 1/15}.",
+    "explain": "Change {5 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 1 = 16. So {5 1/3} = {16/3}. Multiply the numerators: 16 × 1 = 16. Multiply the denominators: 3 × 5 = 15. The product is {16/15}. As a mixed number: {1 1/15}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -10635,18 +10635,18 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "5 2/15",
-      "why": "You multiplied only the fraction part of {5 1/3} and kept the 5. Rename {5 1/3} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {5 1/3} and kept the 5. Change {5 1/3} to an improper fraction first."
      },
      {
       "v": "2",
-      "why": "You multiplied only the whole number part of {5 1/3}. Rename all of {5 1/3} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {5 1/3}. Change all of {5 1/3} to an improper fraction."
      },
      {
       "v": "5 11/15",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "explain": "Rename {5 1/3} as a fraction greater than 1: 5 × 3 + 1 = 16. So {5 1/3} = {16/3}. Multiply the tops: 16 × 2 = 32. Multiply the bottoms: 3 × 5 = 15. The product is {32/15}. As a mixed number: {2 2/15}.",
+    "explain": "Change {5 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 1 = 16. So {5 1/3} = {16/3}. Multiply the numerators: 16 × 2 = 32. Multiply the denominators: 3 × 5 = 15. The product is {32/15}. As a mixed number: {2 2/15}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -10684,10 +10684,10 @@ window.FOLLOW = {
      },
      {
       "v": "3 1/4",
-      "why": "Your answer is {3 1/4}, the number you started with. Multiply only the top by 3, not the bottom."
+      "why": "Your answer is {3 1/4}, the number you started with. Multiply only the numerator by 3, not the denominator."
      }
     ],
-    "explain": "Write 3 as {3/1}. Rename {3 1/4} as a fraction greater than 1: 3 × 4 + 1 = 13. So {3 1/4} = {13/4}. Multiply the tops: 3 × 13 = 39. Multiply the bottoms: 1 × 4 = 4. The product is {39/4}. As a mixed number: {9 3/4}.",
+    "explain": "Write 3 as {3/1}. Change {3 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 1 = 13. So {3 1/4} = {13/4}. Multiply the numerators: 3 × 13 = 39. Multiply the denominators: 1 × 4 = 4. The product is {39/4}. As a mixed number: {9 3/4}.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -10722,10 +10722,10 @@ window.FOLLOW = {
      },
      {
       "v": "5 1/2",
-      "why": "Your answer is {5 1/2}, the number you started with. Multiply only the top by 7, not the bottom."
+      "why": "Your answer is {5 1/2}, the number you started with. Multiply only the numerator by 7, not the denominator."
      }
     ],
-    "explain": "Write 7 as {7/1}. Rename {5 1/2} as a fraction greater than 1: 5 × 2 + 1 = 11. So {5 1/2} = {11/2}. Multiply the tops: 7 × 11 = 77. Multiply the bottoms: 1 × 2 = 2. The product is {77/2}. As a mixed number: {38 1/2}.",
+    "explain": "Write 7 as {7/1}. Change {5 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 5 = 10. Then add the numerator: 10 + 1 = 11. So {5 1/2} = {11/2}. Multiply the numerators: 7 × 11 = 77. Multiply the denominators: 1 × 2 = 2. The product is {77/2}. As a mixed number: {38 1/2}.",
     "check": {
      "kind": "wm",
      "k": 7,
@@ -10754,14 +10754,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 2/7",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({6/7} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({6/7} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4 4/21",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "explain": "Rename {2 6/7} as a fraction greater than 1: 2 × 7 + 6 = 20. So {2 6/7} = {20/7}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 20 × 4 = 80. Multiply the bottoms: 7 × 3 = 21. The product is {80/21}. As a mixed number: {3 17/21}.",
+    "explain": "Change {2 6/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 2 = 14. Then add the numerator: 14 + 6 = 20. So {2 6/7} = {20/7}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 20 × 4 = 80. Multiply the denominators: 7 × 3 = 21. The product is {80/21}. As a mixed number: {3 17/21}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10794,14 +10794,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/2",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({3/4} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({3/4} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4 5/12",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "explain": "Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 11 × 5 = 55. Multiply the bottoms: 4 × 3 = 12. The product is {55/12}. As a mixed number: {4 7/12}.",
+    "explain": "Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 11 × 5 = 55. Multiply the denominators: 4 × 3 = 12. The product is {55/12}. As a mixed number: {4 7/12}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -10843,7 +10843,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{4/7} × {11/7}",
     "traps": [],
-    "explain": "Area = length × width. The two side lengths are {4/7} and {1 4/7}. Rename {1 4/7} as a fraction greater than 1: 1 × 7 + 4 = 11. So {1 4/7} = {11/7}. So you multiply {4/7} × {11/7}.",
+    "explain": "Area = length × width. The two side lengths are {4/7} and {1 4/7}. Change {1 4/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 1 = 7. Then add the numerator: 7 + 4 = 11. So {1 4/7} = {11/7}. So you multiply {4/7} × {11/7}.",
     "check": {
      "kind": "fm",
      "u": 4,
@@ -10878,7 +10878,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{1/4} × {4/3}",
     "traps": [],
-    "explain": "Area = length × width. The two side lengths are {1/4} and {1 1/3}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. So you multiply {1/4} × {4/3}.",
+    "explain": "Area = length × width. The two side lengths are {1/4} and {1 1/3}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. So you multiply {1/4} × {4/3}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -10914,14 +10914,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3/7",
-      "why": "You multiplied {3/7} by 1 only. Use all of {1 3/8}: rename it as a fraction greater than 1."
+      "why": "You multiplied {3/7} by 1 only. Use all of {1 3/8}: change it to an improper fraction."
      },
      {
       "v": "1 45/56",
       "why": "You added {3/7} and {1 3/8}. For the area, multiply."
      }
     ],
-    "explain": "Area = {3/7} × {1 3/8}. Rename {1 3/8} as a fraction greater than 1: 1 × 8 + 3 = 11. So {1 3/8} = {11/8}. Multiply the tops: 3 × 11 = 33. Multiply the bottoms: 7 × 8 = 56. The product is {33/56}.",
+    "explain": "Area = {3/7} × {1 3/8}. Change {1 3/8} to an improper fraction. Multiply the denominator times the whole number: 8 × 1 = 8. Then add the numerator: 8 + 3 = 11. So {1 3/8} = {11/8}. Multiply the numerators: 3 × 11 = 33. Multiply the denominators: 7 × 8 = 56. The product is {33/56}.",
     "check": {
      "kind": "fm",
      "u": 3,
@@ -10955,14 +10955,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "5/6",
-      "why": "You multiplied {5/6} by 1 only. Use all of {1 4/7}: rename it as a fraction greater than 1."
+      "why": "You multiplied {5/6} by 1 only. Use all of {1 4/7}: change it to an improper fraction."
      },
      {
       "v": "2 17/42",
       "why": "You added {5/6} and {1 4/7}. For the area, multiply."
      }
     ],
-    "explain": "Area = {5/6} × {1 4/7}. Rename {1 4/7} as a fraction greater than 1: 1 × 7 + 4 = 11. So {1 4/7} = {11/7}. Multiply the tops: 5 × 11 = 55. Multiply the bottoms: 6 × 7 = 42. The product is {55/42}. As a mixed number: {1 13/42} square feet.",
+    "explain": "Area = {5/6} × {1 4/7}. Change {1 4/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 1 = 7. Then add the numerator: 7 + 4 = 11. So {1 4/7} = {11/7}. Multiply the numerators: 5 × 11 = 55. Multiply the denominators: 6 × 7 = 42. The product is {55/42}. As a mixed number: {1 13/42} square feet.",
     "check": {
      "kind": "fm",
      "u": 5,
@@ -10991,7 +10991,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{5/2} × {3/1}",
     "traps": [],
-    "explain": "The same amount, 3 times: multiply. The two numbers are {2 1/2} and 3. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Write 3 as {3/1}. So you multiply {5/2} × {3/1}.",
+    "explain": "The same amount, 3 times: multiply. The two numbers are {2 1/2} and 3. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Write 3 as {3/1}. So you multiply {5/2} × {3/1}.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -11017,7 +11017,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{3/2} × {5/1}",
     "traps": [],
-    "explain": "The same amount, 5 times: multiply. The two numbers are {1 1/2} and 5. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Write 5 as {5/1}. So you multiply {3/2} × {5/1}.",
+    "explain": "The same amount, 5 times: multiply. The two numbers are {1 1/2} and 5. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Write 5 as {5/1}. So you multiply {3/2} × {5/1}.",
     "check": {
      "kind": "wm",
      "k": 5,
@@ -11051,7 +11051,7 @@ window.FOLLOW = {
       "why": "You added 4. The same amount 4 times means multiply."
      }
     ],
-    "explain": "Multiply {1 2/3} by 4. Write 4 as {4/1}. Rename {1 2/3} as a fraction greater than 1: 1 × 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the tops: 5 × 4 = 20. Multiply the bottoms: 3 × 1 = 3. The product is {20/3}. As a mixed number: {6 2/3} cups.",
+    "explain": "Multiply {1 2/3} by 4. Write 4 as {4/1}. Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}. Multiply the numerators: 5 × 4 = 20. Multiply the denominators: 3 × 1 = 3. The product is {20/3}. As a mixed number: {6 2/3} cups.",
     "check": {
      "kind": "wm",
      "k": 4,
@@ -11083,7 +11083,7 @@ window.FOLLOW = {
       "why": "You added 3. The same amount 3 times means multiply."
      }
     ],
-    "explain": "Multiply {2 1/2} by 3. Write 3 as {3/1}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 5 × 3 = 15. Multiply the bottoms: 2 × 1 = 2. The product is {15/2}. As a mixed number: {7 1/2} miles.",
+    "explain": "Multiply {2 1/2} by 3. Write 3 as {3/1}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 5 × 3 = 15. Multiply the denominators: 2 × 1 = 2. The product is {15/2}. As a mixed number: {7 1/2} miles.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -11110,14 +11110,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 1/6",
-      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4 5/6",
       "why": "You added. \"{2 1/2} times as much\" means multiply."
      }
     ],
-    "explain": "Multiply: {2 1/3} × {2 1/2}. Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 7 × 5 = 35. Multiply the bottoms: 3 × 2 = 6. The product is {35/6}. As a mixed number: {5 5/6} pounds.",
+    "explain": "Multiply: {2 1/3} × {2 1/2}. Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 7 × 5 = 35. Multiply the denominators: 3 × 2 = 6. The product is {35/6}. As a mixed number: {5 5/6} pounds.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11148,14 +11148,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "8 1/4",
-      "why": "You multiplied the whole numbers (4 × 2) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (4 × 2) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "7",
       "why": "You added. \"{2 1/2} times as much\" means multiply."
      }
     ],
-    "explain": "Multiply: {4 1/2} × {2 1/2}. Rename {4 1/2} as a fraction greater than 1: 4 × 2 + 1 = 9. So {4 1/2} = {9/2}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 9 × 5 = 45. Multiply the bottoms: 2 × 2 = 4. The product is {45/4}. As a mixed number: {11 1/4} miles.",
+    "explain": "Multiply: {4 1/2} × {2 1/2}. Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 9 × 5 = 45. Multiply the denominators: 2 × 2 = 4. The product is {45/4}. As a mixed number: {11 1/4} miles.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11188,7 +11188,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "7 2/15",
-      "why": "You found {2/5} of the fraction part only, and kept the 7. Rename {7 1/3} as a fraction greater than 1 first."
+      "why": "You found {2/5} of the fraction part only, and kept the 7. Change {7 1/3} to an improper fraction first."
      },
      {
       "v": "2 4/5",
@@ -11199,7 +11199,7 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/5} of {7 1/3}."
      }
     ],
-    "explain": "Find {2/5} of {7 1/3}. Rename {7 1/3} as a fraction greater than 1: 7 × 3 + 1 = 22. So {7 1/3} = {22/3}. {2/5} × {22/3}: Multiply the tops: 2 × 22 = 44. Multiply the bottoms: 5 × 3 = 15. The product is {44/15}. As a mixed number: {2 14/15} hours.",
+    "explain": "Find {2/5} of {7 1/3}. Change {7 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 7 = 21. Then add the numerator: 21 + 1 = 22. So {7 1/3} = {22/3}. {2/5} × {22/3}: Multiply the numerators: 2 × 22 = 44. Multiply the denominators: 5 × 3 = 15. The product is {44/15}. As a mixed number: {2 14/15} hours.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -11225,7 +11225,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "6 2/28",
-      "why": "You found {2/7} of the fraction part only, and kept the 6. Rename {6 1/4} as a fraction greater than 1 first."
+      "why": "You found {2/7} of the fraction part only, and kept the 6. Change {6 1/4} to an improper fraction first."
      },
      {
       "v": "1 5/7",
@@ -11236,7 +11236,7 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/7} of {6 1/4}."
      }
     ],
-    "explain": "Find {2/7} of {6 1/4}. Rename {6 1/4} as a fraction greater than 1: 6 × 4 + 1 = 25. So {6 1/4} = {25/4}. {2/7} × {25/4}: Multiply the tops: 2 × 25 = 50. Multiply the bottoms: 7 × 4 = 28. The product is {50/28}. As a mixed number: {1 22/28} = {1 11/14} quarts.",
+    "explain": "Find {2/7} of {6 1/4}. Change {6 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 6 = 24. Then add the numerator: 24 + 1 = 25. So {6 1/4} = {25/4}. {2/7} × {25/4}: Multiply the numerators: 2 × 25 = 50. Multiply the denominators: 7 × 4 = 28. The product is {50/28}. As a mixed number: {1 22/28} = {1 11/14} quarts.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -11272,7 +11272,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "6 1/5",
-      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/2} × {2/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/2} × {2/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "11 4/5",
@@ -11283,7 +11283,7 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "explain": "Area = {2 1/2} × {3 2/5}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {3 2/5} as a fraction greater than 1: 3 × 5 + 2 = 17. So {3 2/5} = {17/5}. Multiply the tops: 5 × 17 = 85. Multiply the bottoms: 2 × 5 = 10. The product is {85/10}. As a mixed number: {8 5/10} = {8 1/2} square feet.",
+    "explain": "Area = {2 1/2} × {3 2/5}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {3 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 2 = 17. So {3 2/5} = {17/5}. Multiply the numerators: 5 × 17 = 85. Multiply the denominators: 2 × 5 = 10. The product is {85/10}. As a mixed number: {8 5/10} = {8 1/2} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11322,7 +11322,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 9/20",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({3/4} × {3/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({3/4} × {3/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "8 7/10",
@@ -11333,7 +11333,7 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "explain": "Area = {2 3/4} × {1 3/5}. Rename {2 3/4} as a fraction greater than 1: 2 × 4 + 3 = 11. So {2 3/4} = {11/4}. Rename {1 3/5} as a fraction greater than 1: 1 × 5 + 3 = 8. So {1 3/5} = {8/5}. Multiply the tops: 11 × 8 = 88. Multiply the bottoms: 4 × 5 = 20. The product is {88/20}. As a mixed number: {4 8/20} = {4 2/5} square meters.",
+    "explain": "Area = {2 3/4} × {1 3/5}. Change {2 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 3 = 11. So {2 3/4} = {11/4}. Change {1 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 3 = 8. So {1 3/5} = {8/5}. Multiply the numerators: 11 × 8 = 88. Multiply the denominators: 4 × 5 = 20. The product is {88/20}. As a mixed number: {4 8/20} = {4 2/5} square meters.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11367,7 +11367,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{9/4} × {5/2}",
     "traps": [],
-    "explain": "\"Times as many\" means multiply. The two numbers are {2 1/4} and {2 1/2}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. So you multiply {9/4} × {5/2}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {2 1/4} and {2 1/2}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. So you multiply {9/4} × {5/2}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11399,7 +11399,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{6/5} × {13/4}",
     "traps": [],
-    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/5} and {3 1/4}. Rename {1 1/5} as a fraction greater than 1: 1 × 5 + 1 = 6. So {1 1/5} = {6/5}. Rename {3 1/4} as a fraction greater than 1: 3 × 4 + 1 = 13. So {3 1/4} = {13/4}. So you multiply {6/5} × {13/4}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/5} and {3 1/4}. Change {1 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 1 = 6. So {1 1/5} = {6/5}. Change {3 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 1 = 13. So {3 1/4} = {13/4}. So you multiply {6/5} × {13/4}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11432,14 +11432,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 2/5",
-      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({4/5} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({4/5} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "5 3/10",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "explain": "{3 4/5} × {1 1/2}: Rename {3 4/5} as a fraction greater than 1: 3 × 5 + 4 = 19. So {3 4/5} = {19/5}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 19 × 3 = 57. Multiply the bottoms: 5 × 2 = 10. The product is {57/10}. As a mixed number: {5 7/10} rolls.",
+    "explain": "{3 4/5} × {1 1/2}: Change {3 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 4 = 19. So {3 4/5} = {19/5}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 19 × 3 = 57. Multiply the denominators: 5 × 2 = 10. The product is {57/10}. As a mixed number: {5 7/10} rolls.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11470,14 +11470,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/5",
-      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {2/5}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 2) and the fractions ({1/2} × {2/5}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 9/10",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "explain": "{1 1/2} × {2 2/5}: Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {2 2/5} as a fraction greater than 1: 2 × 5 + 2 = 12. So {2 2/5} = {12/5}. Multiply the tops: 3 × 12 = 36. Multiply the bottoms: 2 × 5 = 10. The product is {36/10}. As a mixed number: {3 6/10} = {3 3/5} pizzas.",
+    "explain": "{1 1/2} × {2 2/5}: Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {2 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 2 = 12. So {2 2/5} = {12/5}. Multiply the numerators: 3 × 12 = 36. Multiply the denominators: 2 × 5 = 10. The product is {36/10}. As a mixed number: {3 6/10} = {3 3/5} pizzas.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11514,22 +11514,22 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{3/5}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      },
      {
       "t": "{2/8}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{1/8}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      },
      {
       "t": "{1/15}"
      }
     ],
     "answer": 3,
-    "explain": "Area = length × width = {1/5} × {1/3}. Multiply the tops: 1 × 1 = 1. Multiply the bottoms: 5 × 3 = 15. The product is {1/15}. So the area is {1/15} square unit.",
+    "explain": "Area = length × width = {1/5} × {1/3}. Multiply the numerators: 1 × 1 = 1. Multiply the denominators: 5 × 3 = 15. The product is {1/15}. So the area is {1/15} square unit.",
     "check": {
      "kind": "ff",
      "a": 1,
@@ -11556,22 +11556,22 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{3/4}",
-      "why": "You multiplied each top by the other bottom. Multiply the tops. Multiply the bottoms."
+      "why": "You multiplied each numerator by the other denominator. Multiply the numerators. Multiply the denominators."
      },
      {
       "t": "{2/6}"
      },
      {
       "t": "{3/5}",
-      "why": "You added the tops and you added the bottoms. To find the area, multiply."
+      "why": "You added the numerators and you added the denominators. To find the area, multiply."
      },
      {
       "t": "{2/5}",
-      "why": "You added the bottoms. Multiply the bottoms too."
+      "why": "You added the denominators. Multiply the denominators too."
      }
     ],
     "answer": 1,
-    "explain": "Area = length × width = {1/2} × {2/3}. Multiply the tops: 1 × 2 = 2. Multiply the bottoms: 2 × 3 = 6. The product is {2/6}. In simplest form: {2/6} = {1/3}. So the area is {2/6} square unit.",
+    "explain": "Area = length × width = {1/2} × {2/3}. Multiply the numerators: 1 × 2 = 2. Multiply the denominators: 2 × 3 = 6. The product is {2/6}. In simplest form: {2/6} = {1/3}. So the area is {2/6} square unit.",
     "check": {
      "kind": "ff",
      "a": 1,
@@ -11602,15 +11602,15 @@ window.FOLLOW = {
      },
      {
       "t": "4",
-      "why": "You found {2/3} of the whole number 6 only. Use all of {6 1/2}: rename it as a fraction greater than 1."
+      "why": "You found {2/3} of the whole number 6 only. Use all of {6 1/2}: change it to an improper fraction."
      },
      {
       "t": "{6 1/3}",
-      "why": "You found {2/3} of the fraction part only, and kept the 6. Rename {6 1/2} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {2/3} of the fraction part only, and kept the 6. Change {6 1/2} to an improper fraction first. Then multiply."
      }
     ],
     "answer": 0,
-    "explain": "Find {2/3} of {6 1/2}. Rename {6 1/2} as a fraction greater than 1: 6 × 2 + 1 = 13. So {6 1/2} = {13/2}. {2/3} × {13/2}: Multiply the tops: 2 × 13 = 26. Multiply the bottoms: 3 × 2 = 6. The product is {26/6}. As a mixed number: {4 2/6} = {4 1/3}.",
+    "explain": "Find {2/3} of {6 1/2}. Change {6 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 6 = 12. Then add the numerator: 12 + 1 = 13. So {6 1/2} = {13/2}. {2/3} × {13/2}: Multiply the numerators: 2 × 13 = 26. Multiply the denominators: 3 × 2 = 6. The product is {26/6}. As a mixed number: {4 2/6} = {4 1/3}.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -11633,7 +11633,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{3 1/2}",
-      "why": "You found {3/4} of the fraction part only, and kept the 3. Rename {3 2/3} as a fraction greater than 1 first. Then multiply."
+      "why": "You found {3/4} of the fraction part only, and kept the 3. Change {3 2/3} to an improper fraction first. Then multiply."
      },
      {
       "t": "{4 5/12}",
@@ -11641,14 +11641,14 @@ window.FOLLOW = {
      },
      {
       "t": "{2 1/4}",
-      "why": "You found {3/4} of the whole number 3 only. Use all of {3 2/3}: rename it as a fraction greater than 1."
+      "why": "You found {3/4} of the whole number 3 only. Use all of {3 2/3}: change it to an improper fraction."
      },
      {
       "t": "{2 3/4}"
      }
     ],
     "answer": 3,
-    "explain": "Find {3/4} of {3 2/3}. Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. {3/4} × {11/3}: Multiply the tops: 3 × 11 = 33. Multiply the bottoms: 4 × 3 = 12. The product is {33/12}. As a mixed number: {2 9/12} = {2 3/4}.",
+    "explain": "Find {3/4} of {3 2/3}. Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. {3/4} × {11/3}: Multiply the numerators: 3 × 11 = 33. Multiply the denominators: 4 × 3 = 12. The product is {33/12}. As a mixed number: {2 9/12} = {2 3/4}.",
     "check": {
      "kind": "fm",
      "u": 3,
@@ -11673,11 +11673,11 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{6/6} × {3/2} = {18/12}",
-      "why": "{1 5/6} is not {6/6}. Multiply the whole number by the bottom, then add the top: 1 × 6 + 5 = 11."
+      "why": "{1 5/6} is not {6/6}. Multiply the denominator times the whole number, then add the numerator: 6 × 1 + 5 = 11."
      },
      {
       "t": "{1 5/6} × {1 1/2} = {1 5/12}",
-      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({5/6} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (1 × 1) and the fractions ({5/6} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "{11/6} × {3/2} = {33/12}"
@@ -11694,7 +11694,7 @@ window.FOLLOW = {
      2,
      3
     ],
-    "explain": "Rename {1 5/6} as a fraction greater than 1: 1 × 6 + 5 = 11. So {1 5/6} = {11/6}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the tops: 11 × 3 = 33. Multiply the bottoms: 6 × 2 = 12. The product is {33/12}. As a mixed number: {2 9/12} = {2 3/4}. So {11/6} × {3/2} = {33/12} and {1 5/6} × {1 1/2} = {2 3/4} both model the problem.",
+    "explain": "Change {1 5/6} to an improper fraction. Multiply the denominator times the whole number: 6 × 1 = 6. Then add the numerator: 6 + 5 = 11. So {1 5/6} = {11/6}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Multiply the numerators: 11 × 3 = 33. Multiply the denominators: 6 × 2 = 12. The product is {33/12}. As a mixed number: {2 9/12} = {2 3/4}. So {11/6} × {3/2} = {33/12} and {1 5/6} × {1 1/2} = {2 3/4} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11732,18 +11732,18 @@ window.FOLLOW = {
      },
      {
       "t": "{6/3} × {5/2} = {30/6}",
-      "why": "{2 1/3} is not {6/3}. Multiply the whole number by the bottom, then add the top: 2 × 3 + 1 = 7."
+      "why": "{2 1/3} is not {6/3}. Multiply the denominator times the whole number, then add the numerator: 3 × 2 + 1 = 7."
      },
      {
       "t": "{2 1/3} × {2 1/2} = {4 1/6}",
-      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      }
     ],
     "answer": [
      0,
      1
     ],
-    "explain": "Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 7 × 5 = 35. Multiply the bottoms: 3 × 2 = 6. The product is {35/6}. As a mixed number: {5 5/6}. So {7/3} × {5/2} = {35/6} and {2 1/3} × {2 1/2} = {5 5/6} both model the problem.",
+    "explain": "Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 7 × 5 = 35. Multiply the denominators: 3 × 2 = 6. The product is {35/6}. As a mixed number: {5 5/6}. So {7/3} × {5/2} = {35/6} and {2 1/3} × {2 1/2} = {5 5/6} both model the problem.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11773,7 +11773,7 @@ window.FOLLOW = {
     "choices": [
      {
       "t": "{12 1/4}",
-      "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (4 × 3) and the fractions ({1/2} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "t": "16",
@@ -11788,7 +11788,7 @@ window.FOLLOW = {
      }
     ],
     "answer": 3,
-    "explain": "Area = length × width = {4 1/2} × {3 1/2}. Rename {4 1/2} as a fraction greater than 1: 4 × 2 + 1 = 9. So {4 1/2} = {9/2}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 9 × 7 = 63. Multiply the bottoms: 2 × 2 = 4. The product is {63/4}. As a mixed number: {15 3/4}. The area is {15 3/4} square meters.",
+    "explain": "Area = length × width = {4 1/2} × {3 1/2}. Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 9 × 7 = 63. Multiply the denominators: 2 × 2 = 4. The product is {63/4}. As a mixed number: {15 3/4}. The area is {15 3/4} square meters.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11827,11 +11827,11 @@ window.FOLLOW = {
      },
      {
       "t": "{15 1/2}",
-      "why": "You multiplied the whole numbers (5 × 3) and the fractions ({2/3} × {3/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (5 × 3) and the fractions ({2/3} × {3/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      }
     ],
     "answer": 1,
-    "explain": "Area = length × width = {5 2/3} × {3 3/4}. Rename {5 2/3} as a fraction greater than 1: 5 × 3 + 2 = 17. So {5 2/3} = {17/3}. Rename {3 3/4} as a fraction greater than 1: 3 × 4 + 3 = 15. So {3 3/4} = {15/4}. Multiply the tops: 17 × 15 = 255. Multiply the bottoms: 3 × 4 = 12. The product is {255/12}. As a mixed number: {21 3/12} = {21 1/4}. The area is {21 1/4} square yards.",
+    "explain": "Area = length × width = {5 2/3} × {3 3/4}. Change {5 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 2 = 17. So {5 2/3} = {17/3}. Change {3 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 3 = 15. So {3 3/4} = {15/4}. Multiply the numerators: 17 × 15 = 255. Multiply the denominators: 3 × 4 = 12. The product is {255/12}. As a mixed number: {21 3/12} = {21 1/4}. The area is {21 1/4} square yards.",
     "check": {
      "kind": "mm",
      "a": [
@@ -11866,18 +11866,18 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 4/10",
-      "why": "You multiplied only the fraction part of {3 1/2} and kept the 3. Rename {3 1/2} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {3 1/2} and kept the 3. Change {3 1/2} to an improper fraction first."
      },
      {
       "v": "2 2/5",
-      "why": "You multiplied only the whole number part of {3 1/2}. Rename all of {3 1/2} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {3 1/2}. Change all of {3 1/2} to an improper fraction."
      },
      {
       "v": "4 3/10",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "explain": "Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 4 × 7 = 28. Multiply the bottoms: 5 × 2 = 10. The product is {28/10}. As a mixed number: {2 8/10} = {2 4/5}.",
+    "explain": "Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 4 × 7 = 28. Multiply the denominators: 5 × 2 = 10. The product is {28/10}. As a mixed number: {2 8/10} = {2 4/5}.",
     "check": {
      "kind": "fm",
      "u": 4,
@@ -11905,18 +11905,18 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "6 1/16",
-      "why": "You multiplied only the fraction part of {6 1/4} and kept the 6. Rename {6 1/4} as a fraction greater than 1 first."
+      "why": "You multiplied only the fraction part of {6 1/4} and kept the 6. Change {6 1/4} to an improper fraction first."
      },
      {
       "v": "1 1/2",
-      "why": "You multiplied only the whole number part of {6 1/4}. Rename all of {6 1/4} as a fraction greater than 1."
+      "why": "You multiplied only the whole number part of {6 1/4}. Change all of {6 1/4} to an improper fraction."
      },
      {
       "v": "6 1/2",
       "why": "You added the two numbers. Multiply them."
      }
     ],
-    "explain": "Rename {6 1/4} as a fraction greater than 1: 6 × 4 + 1 = 25. So {6 1/4} = {25/4}. Multiply the tops: 1 × 25 = 25. Multiply the bottoms: 4 × 4 = 16. The product is {25/16}. As a mixed number: {1 9/16}.",
+    "explain": "Change {6 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 6 = 24. Then add the numerator: 24 + 1 = 25. So {6 1/4} = {25/4}. Multiply the numerators: 1 × 25 = 25. Multiply the denominators: 4 × 4 = 16. The product is {25/16}. As a mixed number: {1 9/16}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -11954,10 +11954,10 @@ window.FOLLOW = {
      },
      {
       "v": "2 3/7",
-      "why": "Your answer is {2 3/7}, the number you started with. Multiply only the top by 3, not the bottom."
+      "why": "Your answer is {2 3/7}, the number you started with. Multiply only the numerator by 3, not the denominator."
      }
     ],
-    "explain": "Write 3 as {3/1}. Rename {2 3/7} as a fraction greater than 1: 2 × 7 + 3 = 17. So {2 3/7} = {17/7}. Multiply the tops: 17 × 3 = 51. Multiply the bottoms: 7 × 1 = 7. The product is {51/7}. As a mixed number: {7 2/7}.",
+    "explain": "Write 3 as {3/1}. Change {2 3/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 2 = 14. Then add the numerator: 14 + 3 = 17. So {2 3/7} = {17/7}. Multiply the numerators: 17 × 3 = 51. Multiply the denominators: 7 × 1 = 7. The product is {51/7}. As a mixed number: {7 2/7}.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -11992,10 +11992,10 @@ window.FOLLOW = {
      },
      {
       "v": "2 4/5",
-      "why": "Your answer is {2 4/5}, the number you started with. Multiply only the top by 4, not the bottom."
+      "why": "Your answer is {2 4/5}, the number you started with. Multiply only the numerator by 4, not the denominator."
      }
     ],
-    "explain": "Write 4 as {4/1}. Rename {2 4/5} as a fraction greater than 1: 2 × 5 + 4 = 14. So {2 4/5} = {14/5}. Multiply the tops: 14 × 4 = 56. Multiply the bottoms: 5 × 1 = 5. The product is {56/5}. As a mixed number: {11 1/5}.",
+    "explain": "Write 4 as {4/1}. Change {2 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 4 = 14. So {2 4/5} = {14/5}. Multiply the numerators: 14 × 4 = 56. Multiply the denominators: 5 × 1 = 5. The product is {56/5}. As a mixed number: {11 1/5}.",
     "check": {
      "kind": "wm",
      "k": 4,
@@ -12024,14 +12024,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "6 1/6",
-      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 3) and the fractions ({1/3} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "5 5/6",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "explain": "Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 7 × 7 = 49. Multiply the bottoms: 3 × 2 = 6. The product is {49/6}. As a mixed number: {8 1/6}.",
+    "explain": "Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 7 × 7 = 49. Multiply the denominators: 3 × 2 = 6. The product is {49/6}. As a mixed number: {8 1/6}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -12064,14 +12064,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "9 1/7",
-      "why": "You multiplied the whole numbers (3 × 3) and the fractions ({2/7} × {1/2}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (3 × 3) and the fractions ({2/7} × {1/2}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "6 11/14",
       "why": "You added the two mixed numbers. Multiply them."
      }
     ],
-    "explain": "Rename {3 2/7} as a fraction greater than 1: 3 × 7 + 2 = 23. So {3 2/7} = {23/7}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. Multiply the tops: 23 × 7 = 161. Multiply the bottoms: 7 × 2 = 14. The product is {161/14}. As a mixed number: {11 7/14} = {11 1/2}.",
+    "explain": "Change {3 2/7} to an improper fraction. Multiply the denominator times the whole number: 7 × 3 = 21. Then add the numerator: 21 + 2 = 23. So {3 2/7} = {23/7}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. Multiply the numerators: 23 × 7 = 161. Multiply the denominators: 7 × 2 = 14. The product is {161/14}. As a mixed number: {11 7/14} = {11 1/2}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -12113,7 +12113,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{3/4} × {5/2}",
     "traps": [],
-    "explain": "Area = length × width. The two side lengths are {3/4} and {2 1/2}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. So you multiply {3/4} × {5/2}.",
+    "explain": "Area = length × width. The two side lengths are {3/4} and {2 1/2}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. So you multiply {3/4} × {5/2}.",
     "check": {
      "kind": "fm",
      "u": 3,
@@ -12148,7 +12148,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{1/6} × {24/5}",
     "traps": [],
-    "explain": "Area = length × width. The two side lengths are {1/6} and {4 4/5}. Rename {4 4/5} as a fraction greater than 1: 4 × 5 + 4 = 24. So {4 4/5} = {24/5}. So you multiply {1/6} × {24/5}.",
+    "explain": "Area = length × width. The two side lengths are {1/6} and {4 4/5}. Change {4 4/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 4 = 24. So {4 4/5} = {24/5}. So you multiply {1/6} × {24/5}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -12184,14 +12184,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "1/5",
-      "why": "You multiplied {1/5} by 1 only. Use all of {1 3/4}: rename it as a fraction greater than 1."
+      "why": "You multiplied {1/5} by 1 only. Use all of {1 3/4}: change it to an improper fraction."
      },
      {
       "v": "1 19/20",
       "why": "You added {1/5} and {1 3/4}. For the area, multiply."
      }
     ],
-    "explain": "Area = {1/5} × {1 3/4}. Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the tops: 1 × 7 = 7. Multiply the bottoms: 5 × 4 = 20. The product is {7/20}.",
+    "explain": "Area = {1/5} × {1 3/4}. Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}. Multiply the numerators: 1 × 7 = 7. Multiply the denominators: 5 × 4 = 20. The product is {7/20}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -12225,14 +12225,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2/3",
-      "why": "You multiplied {1/6} by 4 only. Use all of {4 1/2}: rename it as a fraction greater than 1."
+      "why": "You multiplied {1/6} by 4 only. Use all of {4 1/2}: change it to an improper fraction."
      },
      {
       "v": "4 2/3",
       "why": "You added {1/6} and {4 1/2}. For the area, multiply."
      }
     ],
-    "explain": "Area = {1/6} × {4 1/2}. Rename {4 1/2} as a fraction greater than 1: 4 × 2 + 1 = 9. So {4 1/2} = {9/2}. Multiply the tops: 1 × 9 = 9. Multiply the bottoms: 6 × 2 = 12. The product is {9/12}. In simplest form: {9/12} = {3/4}.",
+    "explain": "Area = {1/6} × {4 1/2}. Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}. Multiply the numerators: 1 × 9 = 9. Multiply the denominators: 6 × 2 = 12. The product is {9/12}. In simplest form: {9/12} = {3/4}.",
     "check": {
      "kind": "fm",
      "u": 1,
@@ -12261,7 +12261,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{8/3} × {2/1}",
     "traps": [],
-    "explain": "The same amount, 2 times: multiply. The two numbers are {2 2/3} and 2. Rename {2 2/3} as a fraction greater than 1: 2 × 3 + 2 = 8. So {2 2/3} = {8/3}. Write 2 as {2/1}. So you multiply {8/3} × {2/1}.",
+    "explain": "The same amount, 2 times: multiply. The two numbers are {2 2/3} and 2. Change {2 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 2 = 8. So {2 2/3} = {8/3}. Write 2 as {2/1}. So you multiply {8/3} × {2/1}.",
     "check": {
      "kind": "wm",
      "k": 2,
@@ -12287,7 +12287,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{4/3} × {5/1}",
     "traps": [],
-    "explain": "The same amount, 5 times: multiply. The two numbers are {1 1/3} and 5. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Write 5 as {5/1}. So you multiply {4/3} × {5/1}.",
+    "explain": "The same amount, 5 times: multiply. The two numbers are {1 1/3} and 5. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Write 5 as {5/1}. So you multiply {4/3} × {5/1}.",
     "check": {
      "kind": "wm",
      "k": 5,
@@ -12321,7 +12321,7 @@ window.FOLLOW = {
       "why": "You added 3. The same amount 3 times means multiply."
      }
     ],
-    "explain": "Multiply {1 2/5} by 3. Write 3 as {3/1}. Rename {1 2/5} as a fraction greater than 1: 1 × 5 + 2 = 7. So {1 2/5} = {7/5}. Multiply the tops: 7 × 3 = 21. Multiply the bottoms: 5 × 1 = 5. The product is {21/5}. As a mixed number: {4 1/5} cups.",
+    "explain": "Multiply {1 2/5} by 3. Write 3 as {3/1}. Change {1 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 1 = 5. Then add the numerator: 5 + 2 = 7. So {1 2/5} = {7/5}. Multiply the numerators: 7 × 3 = 21. Multiply the denominators: 5 × 1 = 5. The product is {21/5}. As a mixed number: {4 1/5} cups.",
     "check": {
      "kind": "wm",
      "k": 3,
@@ -12353,7 +12353,7 @@ window.FOLLOW = {
       "why": "You added 5. The same amount 5 times means multiply."
      }
     ],
-    "explain": "Multiply {2 1/2} by 5. Write 5 as {5/1}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Multiply the tops: 5 × 5 = 25. Multiply the bottoms: 2 × 1 = 2. The product is {25/2}. As a mixed number: {12 1/2} pounds.",
+    "explain": "Multiply {2 1/2} by 5. Write 5 as {5/1}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Multiply the numerators: 5 × 5 = 25. Multiply the denominators: 2 × 1 = 2. The product is {25/2}. As a mixed number: {12 1/2} pounds.",
     "check": {
      "kind": "wm",
      "k": 5,
@@ -12380,14 +12380,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "4 1/8",
-      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/2} × {1/4}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 2) and the fractions ({1/2} × {1/4}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4 3/4",
       "why": "You added. \"{2 1/4} times as much\" means multiply."
      }
     ],
-    "explain": "Multiply: {2 1/2} × {2 1/4}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {2 1/4} as a fraction greater than 1: 2 × 4 + 1 = 9. So {2 1/4} = {9/4}. Multiply the tops: 5 × 9 = 45. Multiply the bottoms: 2 × 4 = 8. The product is {45/8}. As a mixed number: {5 5/8} quarts.",
+    "explain": "Multiply: {2 1/2} × {2 1/4}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {2 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 2 = 8. Then add the numerator: 8 + 1 = 9. So {2 1/4} = {9/4}. Multiply the numerators: 5 × 9 = 45. Multiply the denominators: 2 × 4 = 8. The product is {45/8}. As a mixed number: {5 5/8} quarts.",
     "check": {
      "kind": "mm",
      "a": [
@@ -12418,14 +12418,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "10 1/3",
-      "why": "You multiplied the whole numbers (2 × 5) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 5) and the fractions ({1/2} × {2/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "8 1/6",
       "why": "You added. \"{5 2/3} times as much\" means multiply."
      }
     ],
-    "explain": "Multiply: {2 1/2} × {5 2/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. Rename {5 2/3} as a fraction greater than 1: 5 × 3 + 2 = 17. So {5 2/3} = {17/3}. Multiply the tops: 5 × 17 = 85. Multiply the bottoms: 2 × 3 = 6. The product is {85/6}. As a mixed number: {14 1/6} feet.",
+    "explain": "Multiply: {2 1/2} × {5 2/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. Change {5 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 5 = 15. Then add the numerator: 15 + 2 = 17. So {5 2/3} = {17/3}. Multiply the numerators: 5 × 17 = 85. Multiply the denominators: 2 × 3 = 6. The product is {85/6}. As a mixed number: {14 1/6} feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -12458,7 +12458,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "7 6/12",
-      "why": "You found {2/3} of the fraction part only, and kept the 7. Rename {7 3/4} as a fraction greater than 1 first."
+      "why": "You found {2/3} of the fraction part only, and kept the 7. Change {7 3/4} to an improper fraction first."
      },
      {
       "v": "4 2/3",
@@ -12469,7 +12469,7 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/3} of {7 3/4}."
      }
     ],
-    "explain": "Find {2/3} of {7 3/4}. Rename {7 3/4} as a fraction greater than 1: 7 × 4 + 3 = 31. So {7 3/4} = {31/4}. {2/3} × {31/4}: Multiply the tops: 2 × 31 = 62. Multiply the bottoms: 3 × 4 = 12. The product is {62/12}. As a mixed number: {5 2/12} = {5 1/6} yards.",
+    "explain": "Find {2/3} of {7 3/4}. Change {7 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 7 = 28. Then add the numerator: 28 + 3 = 31. So {7 3/4} = {31/4}. {2/3} × {31/4}: Multiply the numerators: 2 × 31 = 62. Multiply the denominators: 3 × 4 = 12. The product is {62/12}. As a mixed number: {5 2/12} = {5 1/6} yards.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -12495,7 +12495,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 6/25",
-      "why": "You found {2/5} of the fraction part only, and kept the 3. Rename {3 3/5} as a fraction greater than 1 first."
+      "why": "You found {2/5} of the fraction part only, and kept the 3. Change {3 3/5} to an improper fraction first."
      },
      {
       "v": "1 1/5",
@@ -12506,7 +12506,7 @@ window.FOLLOW = {
       "why": "You found the part that is left. The question asks about {2/5} of {3 3/5}."
      }
     ],
-    "explain": "Find {2/5} of {3 3/5}. Rename {3 3/5} as a fraction greater than 1: 3 × 5 + 3 = 18. So {3 3/5} = {18/5}. {2/5} × {18/5}: Multiply the tops: 2 × 18 = 36. Multiply the bottoms: 5 × 5 = 25. The product is {36/25}. As a mixed number: {1 11/25} pounds.",
+    "explain": "Find {2/5} of {3 3/5}. Change {3 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 3 = 15. Then add the numerator: 15 + 3 = 18. So {3 3/5} = {18/5}. {2/5} × {18/5}: Multiply the numerators: 2 × 18 = 36. Multiply the denominators: 5 × 5 = 25. The product is {36/25}. As a mixed number: {1 11/25} pounds.",
     "check": {
      "kind": "fm",
      "u": 2,
@@ -12542,7 +12542,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "6 1/6",
-      "why": "You multiplied the whole numbers (6 × 1) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (6 × 1) and the fractions ({1/2} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "15 2/3",
@@ -12553,7 +12553,7 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "explain": "Area = {6 1/2} × {1 1/3}. Rename {6 1/2} as a fraction greater than 1: 6 × 2 + 1 = 13. So {6 1/2} = {13/2}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 13 × 4 = 52. Multiply the bottoms: 2 × 3 = 6. The product is {52/6}. As a mixed number: {8 4/6} = {8 2/3} square feet.",
+    "explain": "Area = {6 1/2} × {1 1/3}. Change {6 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 6 = 12. Then add the numerator: 12 + 1 = 13. So {6 1/2} = {13/2}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 13 × 4 = 52. Multiply the denominators: 2 × 3 = 6. The product is {52/6}. As a mixed number: {8 4/6} = {8 2/3} square feet.",
     "check": {
      "kind": "mm",
      "a": [
@@ -12592,7 +12592,7 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 2/9",
-      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({2/3} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "10",
@@ -12603,7 +12603,7 @@ window.FOLLOW = {
       "why": "You added the two sides. To find the area, multiply them."
      }
     ],
-    "explain": "Area = {3 2/3} × {1 1/3}. Rename {3 2/3} as a fraction greater than 1: 3 × 3 + 2 = 11. So {3 2/3} = {11/3}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 11 × 4 = 44. Multiply the bottoms: 3 × 3 = 9. The product is {44/9}. As a mixed number: {4 8/9} square inches.",
+    "explain": "Area = {3 2/3} × {1 1/3}. Change {3 2/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 3 = 9. Then add the numerator: 9 + 2 = 11. So {3 2/3} = {11/3}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 11 × 4 = 44. Multiply the denominators: 3 × 3 = 9. The product is {44/9}. As a mixed number: {4 8/9} square inches.",
     "check": {
      "kind": "mm",
      "a": [
@@ -12637,7 +12637,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{3/2} × {7/2}",
     "traps": [],
-    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/2} and {3 1/2}. Rename {1 1/2} as a fraction greater than 1: 1 × 2 + 1 = 3. So {1 1/2} = {3/2}. Rename {3 1/2} as a fraction greater than 1: 3 × 2 + 1 = 7. So {3 1/2} = {7/2}. So you multiply {3/2} × {7/2}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/2} and {3 1/2}. Change {1 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 1 = 2. Then add the numerator: 2 + 1 = 3. So {1 1/2} = {3/2}. Change {3 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 3 = 6. Then add the numerator: 6 + 1 = 7. So {3 1/2} = {7/2}. So you multiply {3/2} × {7/2}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -12669,7 +12669,7 @@ window.FOLLOW = {
     "eqp": null,
     "key": "{4/3} × {5/2}",
     "traps": [],
-    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/3} and {2 1/2}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Rename {2 1/2} as a fraction greater than 1: 2 × 2 + 1 = 5. So {2 1/2} = {5/2}. So you multiply {4/3} × {5/2}.",
+    "explain": "\"Times as many\" means multiply. The two numbers are {1 1/3} and {2 1/2}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Change {2 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 2 = 4. Then add the numerator: 4 + 1 = 5. So {2 1/2} = {5/2}. So you multiply {4/3} × {5/2}.",
     "check": {
      "kind": "mm",
      "a": [
@@ -12702,14 +12702,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "2 1/18",
-      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/6} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (2 × 1) and the fractions ({1/6} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "3 1/2",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "explain": "{2 1/6} × {1 1/3}: Rename {2 1/6} as a fraction greater than 1: 2 × 6 + 1 = 13. So {2 1/6} = {13/6}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 13 × 4 = 52. Multiply the bottoms: 6 × 3 = 18. The product is {52/18}. As a mixed number: {2 16/18} = {2 8/9} laps.",
+    "explain": "{2 1/6} × {1 1/3}: Change {2 1/6} to an improper fraction. Multiply the denominator times the whole number: 6 × 2 = 12. Then add the numerator: 12 + 1 = 13. So {2 1/6} = {13/6}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 13 × 4 = 52. Multiply the denominators: 6 × 3 = 18. The product is {52/18}. As a mixed number: {2 16/18} = {2 8/9} laps.",
     "check": {
      "kind": "mm",
      "a": [
@@ -12740,14 +12740,14 @@ window.FOLLOW = {
     "traps": [
      {
       "v": "3 1/12",
-      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({1/4} × {1/3}) apart. That leaves out part of the product. Rename each mixed number as a fraction greater than 1. Then multiply."
+      "why": "You multiplied the whole numbers (3 × 1) and the fractions ({1/4} × {1/3}) apart. That leaves out part of the product. Change each mixed number to an improper fraction. Then multiply."
      },
      {
       "v": "4 7/12",
       "why": "You added the two mixed numbers. \"Times as many\" means multiply."
      }
     ],
-    "explain": "{3 1/4} × {1 1/3}: Rename {3 1/4} as a fraction greater than 1: 3 × 4 + 1 = 13. So {3 1/4} = {13/4}. Rename {1 1/3} as a fraction greater than 1: 1 × 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the tops: 13 × 4 = 52. Multiply the bottoms: 4 × 3 = 12. The product is {52/12}. As a mixed number: {4 4/12} = {4 1/3} baskets.",
+    "explain": "{3 1/4} × {1 1/3}: Change {3 1/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 3 = 12. Then add the numerator: 12 + 1 = 13. So {3 1/4} = {13/4}. Change {1 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 1 = 3. Then add the numerator: 3 + 1 = 4. So {1 1/3} = {4/3}. Multiply the numerators: 13 × 4 = 52. Multiply the denominators: 4 × 3 = 12. The product is {52/12}. As a mixed number: {4 4/12} = {4 1/3} baskets.",
     "check": {
      "kind": "mm",
      "a": [

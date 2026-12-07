@@ -323,6 +323,26 @@
       + `<text x="${x0 + w / 2}" y="22" class="r-unit" text-anchor="middle">${esc(wl)}</text><text x="${x0 + w + 10}" y="${y0 + h / 2 + 5}" class="r-unit">${esc(hl)}</text>`;
     return `<div class="model-wrap"><svg class="model grid" viewBox="0 0 ${w + 110} ${h + 50}" width="${w + 110}" height="${h + 50}" role="img" aria-label="A rectangle on a grid of small squares">${svg}</svg></div>`;
   }
+  /* Mrs. Olivera's way to change a mixed number to an improper fraction (Marcos 12/6: "multiply the denominator times the
+     whole number and then add the numerator", "use arrows if need be"): an orange arrow from the denominator to the whole
+     number (×), a green arrow from the whole number to the numerator (+), the two steps written out, then the improper
+     fraction. Every fraction stacked. One picture per mixed number; the worked examples in the lessons and on the slides. */
+  let impN = 0;
+  function impSVG(list) {
+    const one = ([w, n, d]) => {
+      const k = ++impN, dw = d * w, t = dw + n;
+      const head = (id, cls) => `<marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="${cls}"/></marker>`;
+      const fr = (x, a, b, big) => `<g class="imp-frac${big ? ' big' : ''}" transform="translate(${x} 70)"><text y="-8">${esc(a)}</text><line x1="${big ? -22 : -16}" x2="${big ? 22 : 16}"/><text y="27">${esc(b)}</text></g>`;
+      const svg = `<defs>${head(`imp-x${k}`, 'imp-hx')}${head(`imp-p${k}`, 'imp-hp')}</defs>
+        <text x="44" y="84" class="imp-w">${esc(w)}</text>${fr(86, n, d)}
+        <path d="M86 108 Q 64 138 46 98" class="imp-ax" marker-end="url(#imp-x${k})"/><text x="58" y="140" class="imp-lx">×</text>
+        <path d="M44 46 Q 60 10 82 36" class="imp-ap" marker-end="url(#imp-p${k})"/><text x="54" y="20" class="imp-lp">+</text>
+        <text x="126" y="64" class="imp-sx">${esc(`${d} × ${w} = ${dw}`)}</text><text x="126" y="98" class="imp-sp">${esc(`${dw} + ${n} = ${t}`)}</text>
+        <text x="272" y="82" class="imp-to">→</text>${fr(320, t, d, true)}`;
+      return `<svg class="model imp" viewBox="0 0 360 150" width="360" height="150" role="img" aria-label="${esc(`Change ${w} and ${n} over ${d} to an improper fraction: ${d} times ${w} is ${dw}, plus ${n} is ${t}. ${t} over ${d}.`)}">${svg}</svg>`;
+    };
+    return `<div class="model-wrap">${list.map(one).join('')}</div>`;
+  }
   /* 9.1 (Slide Mode): the area model broken apart — each mixed number = a whole number + a fraction, 4 smaller rectangles */
   function partsSVG({ a, b }) {
     // the fraction parts at least 72 wide and 38 tall, so "1/4 × 1/2" fits inside (12/6: it ran over a 34-wide part)
@@ -382,6 +402,7 @@
     if (p.area) return areaSVG(p.area);
     if (p.nline) return nlineSVG(p.nline);
     if (p.rect) return rectSVG(p.rect);
+    if (p.imp) return impSVG(p.imp);
     if (p.groups) return groupsSVG(p.groups);
     if (p.wholes) return wholesSVG(p.wholes);
     if (p.grid) return gridSVG(p.grid);
@@ -490,7 +511,7 @@
   }
   const lessonChipHTML = (x, name) => {
     const n = x.L.steps.length;
-    const label = x.state === 'now' ? (x.step ? ` ${x.step}/${n}` : ' ex') : x.state === 'done' ? '✓' : '';
+    const label = x.state === 'now' ? (x.step ? ` ${x.step} of ${n}` : ' ex') : x.state === 'done' ? '✓' : '';   // "2 of 3", not 2/3 (12/6)
     const what = x.state === 'now' ? (x.step ? `on step ${x.step} of ${n}` : 'reading the worked example') : x.state === 'done' ? 'done' : 'not yet';
     return `<span class="ts-lesson ts-l-${x.state}" title="${esc(name)} · Lesson ${x.li + 1}: ${esc(x.L.title)} · ${what}${x.misses ? ` · ${x.misses} ${x.misses === 1 ? 'step' : 'steps'} missed on the first try` : ''}">📘${label}${x.misses ? `<em>${x.misses}✗</em>` : ''}</span>`;
   };
@@ -1710,7 +1731,7 @@
     const cell = (d, si, c, ci) => {
       const { right, of, pct } = skScore(d, c.qs);
       const what = `${esc(d.name)} · ${esc(c.label)}: ${right} of ${of} right`;
-      return `<td class="${heatClass(pct)}"><button type="button" class="sk-cell" data-c="${ci}" data-s="${si}" aria-expanded="false" aria-controls="t-skbox" aria-label="${what}. Show the answers." title="${what} · tap to see the answers">${right}/${of}</button></td>`;
+      return `<td class="${heatClass(pct)}"><button type="button" class="sk-cell" data-c="${ci}" data-s="${si}" aria-expanded="false" aria-controls="t-skbox" aria-label="${what}. Show the answers." title="${what} · tap to see the answers">${right} of ${of}</button></td>`;   // "2 of 3", never 2/3 (Marcos 12/6: every fraction stacked; a count is words)
     };
     const body = heatDone.map((d, si) => `<tr><th scope="row">${esc(d.name)}${takeNo(d.r.set) > 1 ? ` <span class="t-take">${levelOf(d.r.set) === 'T' ? 'retake' : 'take 2'}</span>` : ''}</th>${cols.map((c, ci) => cell(d, si, c, ci)).join('')}</tr>`).join('');
     const foot = cols.map((c, ci) => {

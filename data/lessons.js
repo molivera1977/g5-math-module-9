@@ -22,14 +22,14 @@ window.LESSONS = [
    ],
    "lines": [
     "Area = length × width.",
-    "Multiply the tops: 2 × 3 = 6.",
-    "Multiply the bottoms: 3 × 5 = 15.",
+    "Multiply the numerators: 2 × 3 = 6.",
+    "Multiply the denominators: 3 × 5 = 15.",
     "The area is {6/15} square unit."
    ]
   },
   "steps": [
    {
-    "q": "Now you. Find the area: {2/5} × {3/7}. First, multiply the tops: 2 × 3 = ?",
+    "q": "Now you. Find the area: {2/5} × {3/7}. First, multiply the numerators: 2 × 3 = ?",
     "choices": [
      "5",
      "14",
@@ -38,8 +38,8 @@ window.LESSONS = [
     "answer": 2,
     "yes": "2 × 3 = 6.",
     "notes": [
-     "That is 2 + 3. Multiply the tops: 2 × 3.",
-     "That is 2 × 7, a top times a bottom. Multiply the two tops: 2 × 3.",
+     "That is 2 + 3. Multiply the numerators: 2 × 3.",
+     "That is 2 × 7, a numerator times a denominator. Multiply the two numerators: 2 × 3.",
      ""
     ],
     "check": {
@@ -47,7 +47,7 @@ window.LESSONS = [
     }
    },
    {
-    "q": "Next, multiply the bottoms: 5 × 7 = ?",
+    "q": "Next, multiply the denominators: 5 × 7 = ?",
     "choices": [
      "12",
      "35",
@@ -56,9 +56,9 @@ window.LESSONS = [
     "answer": 1,
     "yes": "5 × 7 = 35.",
     "notes": [
-     "That is 5 + 7. Multiply the bottoms: 5 × 7.",
+     "That is 5 + 7. Multiply the denominators: 5 × 7.",
      "",
-     "That is 5 × 3, a bottom times a top. Multiply the two bottoms: 5 × 7."
+     "That is 5 × 3, a denominator times a numerator. Multiply the two denominators: 5 × 7."
     ],
     "check": {
      "expr": "5 × 7"
@@ -74,9 +74,9 @@ window.LESSONS = [
     "answer": 1,
     "yes": "{2/5} × {3/7} = {6/35}.",
     "notes": [
-     "Those are the sums. Multiply the tops and multiply the bottoms.",
+     "Those are the sums. Multiply the numerators and multiply the denominators.",
      "",
-     "Multiply the bottoms too, do not add them."
+     "Multiply the denominators too, do not add them."
     ],
     "check": {
      "expr": "{2/5} × {3/7}"
@@ -103,31 +103,40 @@ window.LESSONS = [
    "parts": [
     {
      "eq": "{2/3} × {4 1/5} = □"
+    },
+    {
+     "imp": [
+      [
+       4,
+       1,
+       5
+      ]
+     ]
     }
    ],
    "lines": [
-    "Rename {4 1/5} as a fraction greater than 1: 4 × 5 + 1 = 21. So {4 1/5} = {21/5}.",
-    "Multiply the tops: 2 × 21 = 42. Multiply the bottoms: 3 × 5 = 15.",
+    "Change {4 1/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 4 = 20. Then add the numerator: 20 + 1 = 21. So {4 1/5} = {21/5}.",
+    "Multiply the numerators: 2 × 21 = 42. Multiply the denominators: 3 × 5 = 15.",
     "{42/15} = {2 4/5}."
    ]
   },
   "steps": [
    {
-    "q": "Now you. Find {4/5} × {2 1/6}. First: Rename {2 1/6} as a fraction greater than 1. 2 × 6 + 1 = ?",
+    "q": "Now you. Find {4/5} × {2 1/6}. First: Change {2 1/6} to an improper fraction. Multiply the denominator times the whole number, then add the numerator: 6 × 2 + 1 = ?",
     "choices": [
      "13",
      "12",
      "9"
     ],
     "answer": 0,
-    "yes": "2 × 6 = 12. Then add 1: 13. So {2 1/6} = {13/6}.",
+    "yes": "6 × 2 = 12. Then add the numerator: 12 + 1 = 13. So {2 1/6} = {13/6}.",
     "notes": [
      "",
-     "2 × 6 = 12. Now add the top, 1.",
-     "Multiply first: 2 × 6 = 12. Then add 1."
+     "6 × 2 = 12. Now add the numerator, 1.",
+     "Multiply first: 6 × 2 = 12. Then add the numerator, 1."
     ],
     "check": {
-     "expr": "2 × 6 + 1"
+     "expr": "6 × 2 + 1"
     }
    },
    {
@@ -138,11 +147,11 @@ window.LESSONS = [
      "{52/11}"
     ],
     "answer": 1,
-    "yes": "Tops: 4 × 13 = 52. Bottoms: 5 × 6 = 30.",
+    "yes": "Numerators: 4 × 13 = 52. Denominators: 5 × 6 = 30.",
     "notes": [
-     "Those are the sums. Multiply the tops and multiply the bottoms.",
+     "Those are the sums. Multiply the numerators and multiply the denominators.",
      "",
-     "Multiply the bottoms too, do not add them."
+     "Multiply the denominators too, do not add them."
     ],
     "check": {
      "expr": "{4/5} × {13/6}"
@@ -187,47 +196,61 @@ window.LESSONS = [
    "parts": [
     {
      "eq": "{2 1/3} × {1 3/4} = □"
+    },
+    {
+     "imp": [
+      [
+       2,
+       1,
+       3
+      ],
+      [
+       1,
+       3,
+       4
+      ]
+     ]
     }
    ],
    "lines": [
-    "Rename {2 1/3} as a fraction greater than 1: 2 × 3 + 1 = 7. So {2 1/3} = {7/3}.",
-    "Rename {1 3/4} as a fraction greater than 1: 1 × 4 + 3 = 7. So {1 3/4} = {7/4}.",
-    "Multiply the tops: 7 × 7 = 49. Multiply the bottoms: 3 × 4 = 12.",
+    "Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}.",
+    "Change {1 3/4} to an improper fraction. Multiply the denominator times the whole number: 4 × 1 = 4. Then add the numerator: 4 + 3 = 7. So {1 3/4} = {7/4}.",
+    "Multiply the numerators: 7 × 7 = 49. Multiply the denominators: 3 × 4 = 12.",
     "{49/12} = {4 1/12}."
    ]
   },
   "steps": [
    {
-    "q": "Now you. Find {1 2/3} × {2 1/5}. First: Rename {1 2/3} as a fraction greater than 1. 1 × 3 + 2 = ?",
+    "q": "Now you. Find {1 2/3} × {2 1/5}. First: Change {1 2/3} to an improper fraction. Multiply the denominator times the whole number, then add the numerator: 3 × 1 + 2 = ?",
     "choices": [
      "3",
      "5",
      "6"
     ],
     "answer": 1,
-    "yes": "1 × 3 = 3. Then add 2: 5. So {1 2/3} = {5/3}.",
+    "yes": "3 × 1 = 3. Then add the numerator: 3 + 2 = 5. So {1 2/3} = {5/3}.",
     "notes": [
-     "1 × 3 = 3. Now add the top, 2.",
+     "3 × 1 = 3. Now add the numerator, 2.",
      "",
-     "Multiply first: 1 × 3 = 3. Then add 2."
+     "Multiply first: 3 × 1 = 3. Then add the numerator, 2."
     ],
     "check": {
-     "expr": "1 × 3 + 2"
+     "expr": "3 × 1 + 2"
     }
    },
    {
-    "q": "Next, rename {2 1/5}. {2 1/5} = ?",
+    "q": "Next, change {2 1/5} to an improper fraction. {2 1/5} = ?",
     "choices": [
      "{1/5}",
      "{11/5}",
      "{10/5}"
     ],
     "answer": 1,
-    "yes": "2 × 5 + 1 = 11. So {2 1/5} = {11/5}.",
+    "yes": "5 × 2 + 1 = 11. So {2 1/5} = {11/5}.",
     "notes": [
-     "{1/5} is only the fraction part. Multiply the whole number by the bottom, then add the top.",
+     "{1/5} is only the fraction part. Multiply the denominator times the whole number, then add the numerator.",
      "",
-     "Add the top too: 2 × 5 + 1 = 11."
+     "Add the numerator too: 5 × 2 + 1 = 11."
     ],
     "check": {
      "expr": "{2 1/5}"
@@ -241,11 +264,11 @@ window.LESSONS = [
      "{55/8}"
     ],
     "answer": 0,
-    "yes": "Tops: 5 × 11 = 55. Bottoms: 3 × 5 = 15.",
+    "yes": "Numerators: 5 × 11 = 55. Denominators: 3 × 5 = 15.",
     "notes": [
      "",
-     "Those are the sums. Multiply the tops and multiply the bottoms.",
-     "Multiply the bottoms too, do not add them."
+     "Those are the sums. Multiply the numerators and multiply the denominators.",
+     "Multiply the denominators too, do not add them."
     ],
     "check": {
      "expr": "{5/3} × {11/5}"
@@ -283,104 +306,98 @@ window.LESSONS = [
  },
  {
   "at": 3,
-  "lesson": "9.1",
+  "lesson": "9.4",
   "skill": "area",
-  "title": "Break apart the mixed numbers",
+  "title": "The area of a rectangle with mixed-number sides",
   "card": {
    "parts": [
     {
-     "eq": "{4 1/2} × {2 1/3} = □"
+     "p": "A quilt is {4 1/2} feet long and {2 1/3} feet wide."
     },
     {
-     "parts": {
-      "a": [
+     "rect": {
+      "w": "{4 1/2} ft",
+      "h": "{2 1/3} ft",
+      "wv": 4.5,
+      "hv": 2.3333333333333335
+     }
+    },
+    {
+     "imp": [
+      [
        4,
        1,
        2
       ],
-      "b": [
+      [
        2,
        1,
        3
       ]
-     }
+     ]
     }
    ],
    "lines": [
-    "{4 1/2} = 4 + {1/2}. {2 1/3} = 2 + {1/3}.",
-    "The 4 areas: 4 × 2 = 8. 4 × {1/3} = {1 1/3}. {1/2} × 2 = 1. {1/2} × {1/3} = {1/6}.",
-    "Add all 4 areas: 8 + {1 1/3} + 1 + {1/6} = {10 1/2}."
+    "Area = length × width.",
+    "Change {4 1/2} to an improper fraction. Multiply the denominator times the whole number: 2 × 4 = 8. Then add the numerator: 8 + 1 = 9. So {4 1/2} = {9/2}.",
+    "Change {2 1/3} to an improper fraction. Multiply the denominator times the whole number: 3 × 2 = 6. Then add the numerator: 6 + 1 = 7. So {2 1/3} = {7/3}.",
+    "Multiply the numerators: 9 × 7 = 63. Multiply the denominators: 2 × 3 = 6.",
+    "{63/6} = {10 1/2}. The area is {10 1/2} square feet."
    ]
   },
   "steps": [
    {
-    "q": "Now you. Find {4 1/4} × {2 1/2}. The big area: 4 × 2 = ?",
-    "parts": [
-     {
-      "parts": {
-       "a": [
-        4,
-        1,
-        4
-       ],
-       "b": [
-        2,
-        1,
-        2
-       ]
-      }
-     }
-    ],
+    "q": "Now you. A mat is {4 1/4} feet long and {2 1/2} feet wide. Find the area. First: Change {4 1/4} to an improper fraction. Multiply the denominator times the whole number, then add the numerator: 4 × 4 + 1 = ?",
     "choices": [
-     "6",
-     "8",
+     "16",
+     "17",
      "9"
     ],
     "answer": 1,
-    "yes": "4 × 2 = 8.",
+    "yes": "4 × 4 = 16. Then add the numerator: 16 + 1 = 17. So {4 1/4} = {17/4}.",
     "notes": [
-     "That is 4 + 2. Multiply: 4 × 2.",
+     "4 × 4 = 16. Now add the numerator, 1.",
      "",
-     "4 × 2 = 8."
+     "Multiply first: 4 × 4 = 16. Then add the numerator, 1."
     ],
     "check": {
-     "expr": "4 × 2"
+     "expr": "4 × 4 + 1"
     }
    },
    {
-    "q": "The small corner: {1/4} × {1/2} = ?",
+    "q": "{2 1/2} = {5/2}. Now multiply: {17/4} × {5/2} = ?",
     "choices": [
-     "{2/6}",
-     "{1/8}",
-     "{1/6}"
+     "{22/6}",
+     "{85/8}",
+     "{85/6}"
     ],
     "answer": 1,
-    "yes": "Tops: 1 × 1 = 1. Bottoms: 4 × 2 = 8.",
+    "yes": "Numerators: 17 × 5 = 85. Denominators: 4 × 2 = 8.",
     "notes": [
-     "Those are the sums. Multiply the tops and multiply the bottoms.",
+     "Those are the sums. Multiply the numerators and multiply the denominators.",
      "",
-     "Multiply the bottoms too, do not add them."
+     "Multiply the denominators too, do not add them."
     ],
     "check": {
-     "expr": "{1/4} × {1/2}"
+     "expr": "{17/4} × {5/2}"
     }
    },
    {
-    "q": "The 4 areas are 8 + 2 + {1/2} + {1/8}. Add all 4. {4 1/4} × {2 1/2} = ?",
+    "q": "Write {85/8} as a mixed number.",
     "choices": [
-     "{8 1/8}",
-     "{6 3/4}",
+     "{11 5/8}",
+     "{9 5/8}",
      "{10 5/8}"
     ],
     "answer": 2,
-    "yes": "8 + 2 + {1/2} + {1/8} = {10 5/8}.",
+    "yes": "8 goes into 85 10 times, with 5 left over. So {85/8} = {10 5/8}.",
     "notes": [
-     "You added only 8 and {1/8}. Add the two middle areas too.",
-     "That is {4 1/4} + {2 1/2}. Add the 4 areas.",
+     "8 goes into 85 10 times, with 5 left over. So {85/8} = {10 5/8}.",
+     "8 goes into 85 10 times, with 5 left over. So {85/8} = {10 5/8}.",
      ""
     ],
     "check": {
-     "expr": "{4 1/4} × {2 1/2}"
+     "expr": "{85/8}"
     }
    }
   ],
@@ -404,12 +421,21 @@ window.LESSONS = [
    "parts": [
     {
      "eq": "3 × {2 3/5} = □"
+    },
+    {
+     "imp": [
+      [
+       2,
+       3,
+       5
+      ]
+     ]
     }
    ],
    "lines": [
     "Write 3 as {3/1}.",
-    "Rename {2 3/5} as a fraction greater than 1: 2 × 5 + 3 = 13. So {2 3/5} = {13/5}.",
-    "Multiply the tops: 3 × 13 = 39. Multiply the bottoms: 1 × 5 = 5.",
+    "Change {2 3/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 3 = 13. So {2 3/5} = {13/5}.",
+    "Multiply the numerators: 3 × 13 = 39. Multiply the denominators: 1 × 5 = 5.",
     "{39/5} = {7 4/5}."
    ]
   },
@@ -433,21 +459,21 @@ window.LESSONS = [
     }
    },
    {
-    "q": "Next: Rename {2 2/7} as a fraction greater than 1. 2 × 7 + 2 = ?",
+    "q": "Next: Change {2 2/7} to an improper fraction. Multiply the denominator times the whole number, then add the numerator: 7 × 2 + 2 = ?",
     "choices": [
      "16",
      "14",
      "11"
     ],
     "answer": 0,
-    "yes": "2 × 7 = 14. Then add 2: 16. So {2 2/7} = {16/7}.",
+    "yes": "7 × 2 = 14. Then add the numerator: 14 + 2 = 16. So {2 2/7} = {16/7}.",
     "notes": [
      "",
-     "2 × 7 = 14. Now add the top, 2.",
-     "Multiply first: 2 × 7 = 14. Then add 2."
+     "7 × 2 = 14. Now add the numerator, 2.",
+     "Multiply first: 7 × 2 = 14. Then add the numerator, 2."
     ],
     "check": {
-     "expr": "2 × 7 + 2"
+     "expr": "7 × 2 + 2"
     }
    },
    {
@@ -458,11 +484,11 @@ window.LESSONS = [
      "{20/8}"
     ],
     "answer": 0,
-    "yes": "Tops: 4 × 16 = 64. Bottoms: 1 × 7 = 7.",
+    "yes": "Numerators: 4 × 16 = 64. Denominators: 1 × 7 = 7.",
     "notes": [
      "",
-     "Multiply the bottoms: 1 × 7 = 7.",
-     "Those are the sums. Multiply the tops and multiply the bottoms."
+     "Multiply the denominators: 1 × 7 = 7.",
+     "Those are the sums. Multiply the numerators and multiply the denominators."
     ],
     "check": {
      "expr": "{4/1} × {16/7}"
@@ -515,11 +541,20 @@ window.LESSONS = [
       "wv": 0.75,
       "hv": 2.4
      }
+    },
+    {
+     "imp": [
+      [
+       2,
+       2,
+       5
+      ]
+     ]
     }
    ],
    "lines": [
     "Part A: the two numbers you multiply are the side lengths: {3/4} × {2 2/5}.",
-    "Part B: Rename {2 2/5} as a fraction greater than 1: 2 × 5 + 2 = 12. So {2 2/5} = {12/5}. {3/4} × {12/5} = {36/20} = {1 4/5}. The area is {1 4/5} square yards."
+    "Part B: Change {2 2/5} to an improper fraction. Multiply the denominator times the whole number: 5 × 2 = 10. Then add the numerator: 10 + 2 = 12. So {2 2/5} = {12/5}. {3/4} × {12/5} = {36/20} = {1 4/5}. The area is {1 4/5} square yards."
    ]
   },
   "steps": [
@@ -561,7 +596,7 @@ window.LESSONS = [
     "answer": 2,
     "yes": "{3 3/4} = {15/4}. {2/5} × {15/4} = {30/20} = {1 1/2}.",
     "notes": [
-     "That is {2/5} × 3. Rename all of {3 3/4} first.",
+     "That is {2/5} × 3. Change all of {3 3/4} to an improper fraction first.",
      "That is the two sides added. Multiply them.",
      ""
     ],

@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2914b7ba">
+<link rel="stylesheet" href="style.css?v=5f690f4c">
 </head>
 <body>
 <div class="container">
@@ -23,25 +23,25 @@
       <div class="sub-title">Math Module 9 Review and Test</div>
       <div class="topic-line">Multiply mixed numbers</div>
 
-      <!-- the picture (Lesson 9.1): 2 1/2 × 1 1/3 = 3 1/3 — the rectangle broken apart into a whole number and a fraction
-           each way, 4 smaller rectangles (2 × 1, 1/2 × 1, 2 × 1/3, 1/2 × 1/3) -->
-      <svg class="home-pic" viewBox="0 0 470 150" role="img" aria-label="An area model broken apart: two and one half times one and one third equals three and one third">
-        <g transform="translate(46 32)">
-          <rect x="0" y="0" width="120" height="72" class="hp-c2"/><rect x="120" y="0" width="30" height="72" class="hp-c1"/>
-          <rect x="0" y="72" width="120" height="24" class="hp-c1"/><rect x="120" y="72" width="30" height="24" class="hp-c0"/>
-          <text class="hp-lab" x="60" y="-5">2</text>
-          <g class="hp-frac hp-small" transform="translate(135 -14)"><text y="-3">1</text><line x1="-7" x2="7"/><text y="12">2</text></g>
-          <text class="hp-lab" x="-10" y="42" text-anchor="end">1</text>
-          <g class="hp-frac hp-small" transform="translate(-16 82)"><text y="-3">1</text><line x1="-7" x2="7"/><text y="12">3</text></g>
-        </g>
-        <text class="hp-whole" x="238" y="84">2</text>
-        <g class="hp-frac" transform="translate(262 64)"><text y="-5">1</text><line x1="-12" x2="12"/><text y="18">2</text></g>
-        <text class="hp-sign" x="292" y="76">×</text>
-        <text class="hp-whole" x="314" y="84">1</text>
-        <g class="hp-frac" transform="translate(338 64)"><text y="-5">1</text><line x1="-12" x2="12"/><text y="18">3</text></g>
-        <text class="hp-sign" x="368" y="76">=</text>
-        <text class="hp-whole" x="390" y="84">3</text>
-        <g class="hp-frac" transform="translate(414 64)"><text y="-5">1</text><line x1="-12" x2="12"/><text y="18">3</text></g>
+      <!-- the picture (Marcos 12/6: no area models — her way): 2 1/2 × 1 1/3, each mixed number changed to an improper fraction
+           (denominator × whole number + numerator, the arrows), then multiplied: 5/2 × 4/3 = 20/6 = 3 1/3. Every fraction stacked. -->
+      <svg class="home-pic" viewBox="0 0 370 164" role="img" aria-label="Two and one half times one and one third. Change each to an improper fraction: five halves times four thirds equals twenty sixths, which is three and one third.">
+        <defs><marker id="hp-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="hp-ah"/></marker></defs>
+        <text class="hp-whole" x="62" y="48">2</text>
+        <g class="hp-frac" transform="translate(86 28)"><text y="-5">1</text><line x1="-12" x2="12"/><text y="18">2</text></g>
+        <text class="hp-sign" x="124" y="42">×</text>
+        <text class="hp-whole" x="158" y="48">1</text>
+        <g class="hp-frac" transform="translate(182 28)"><text y="-5">1</text><line x1="-12" x2="12"/><text y="18">3</text></g>
+        <path d="M74 62 V 96" class="hp-arrow" marker-end="url(#hp-ah)"/><text class="hp-note" x="86" y="86">2 × 2 + 1</text>
+        <path d="M170 62 V 96" class="hp-arrow" marker-end="url(#hp-ah)"/><text class="hp-note" x="182" y="86">3 × 1 + 1</text>
+        <g class="hp-frac" transform="translate(74 128)"><text y="-5">5</text><line x1="-12" x2="12"/><text y="18">2</text></g>
+        <text class="hp-sign" x="122" y="138">×</text>
+        <g class="hp-frac" transform="translate(170 128)"><text y="-5">4</text><line x1="-12" x2="12"/><text y="18">3</text></g>
+        <text class="hp-sign" x="210" y="138">=</text>
+        <g class="hp-frac" transform="translate(248 128)"><text y="-5">20</text><line x1="-16" x2="16"/><text y="18">6</text></g>
+        <text class="hp-sign" x="288" y="138">=</text>
+        <text class="hp-whole" x="314" y="148">3</text>
+        <g class="hp-frac" transform="translate(338 128)"><text y="-5">1</text><line x1="-12" x2="12"/><text y="18">3</text></g>
       </svg>
 
       <div id="home-lead" class="home-lead" data-read-box>
@@ -272,7 +272,7 @@
 </div>
 <!-- Ava voice (Marcos 11/24: "Using Ava?"): recordings first, then the player, then the page that speaks.
      2,150 lines recorded 11/24–25 at 12 kbps (make_ava_kokoro.py; work files in ~/kokoro-work/g5-math-module-9). -->
-<script src="kokoro/lines.js?v=e05e10fb"></script>
+<script src="kokoro/lines.js?v=f34686e0"></script>
 <script src="kokoro-voice.js?v=ks1116"></script>
 <!-- Next waits for the voice (Marcos 11/25 "Yes, add it"; his 10/30 rule). The master copy is site-tests/lib/next-waits.js.
      After the player it listens to and before every script of the site's own. On the Warm Up, Practice and Review the
@@ -280,10 +280,10 @@
 <script src="next-waits.js?v=7afc611d" data-hold='.fb-next'></script>
 <!-- the confetti on a good score (moved here from the head 11/25: nothing of the page's loads before next-waits.js) -->
 <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-<script src="data/sets.js?v=f489500c"></script>
-<script src="data/slides.js?v=381934c9"></script>
-<script src="data/lessons.js?v=4bc2d52e"></script>
+<script src="data/sets.js?v=2ccfd3b5"></script>
+<script src="data/slides.js?v=e4f71726"></script>
+<script src="data/lessons.js?v=a6efcf06"></script>
 <script src="sheet.js?v=5126df71"></script>
-<script src="app.js?v=ed1b5569"></script>
+<script src="app.js?v=d03e4125"></script>
 </body>
 </html>

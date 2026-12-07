@@ -757,3 +757,20 @@ body[data-screen="slides"] .container { max-width: 1320px; }
 .t-strip .ts-l-now { border-color: #f59e0b; background: #fef3c7; color: #92400e; box-shadow: 0 0 0 2px #fde68a; }
 .t-strip .ts-lesson em { font-style: normal; color: #b91c1c; margin-left: 3px; font-size: .78rem; }
 .t-working .t-lessons { display: block; margin: 4px 0 2px; font-size: .95rem; color: #3730a3; }
+/* the improper-fraction arrows (Marcos 12/6: "multiply the denominator times the whole number and then add the numerator") */
+.model.imp text { font-weight: 800; fill: var(--pd); }
+.model.imp .imp-w { font-size: 46px; text-anchor: middle; }
+.model.imp .imp-frac text { font-size: 28px; text-anchor: middle; }
+.model.imp .imp-frac.big text { font-size: 32px; }
+.model.imp .imp-frac line { stroke: var(--pd); stroke-width: 3; stroke-linecap: round; }
+.model.imp .imp-ax { fill: none; stroke: #ea580c; stroke-width: 3.5; }
+.model.imp .imp-ap { fill: none; stroke: #16a34a; stroke-width: 3.5; }
+.model.imp .imp-hx { fill: #ea580c; }
+.model.imp .imp-hp { fill: #16a34a; }
+.model.imp .imp-lx, .model.imp .imp-sx { fill: #c2410c; font-size: 22px; }
+.model.imp .imp-lp, .model.imp .imp-sp { fill: #15803d; font-size: 22px; }
+.model.imp .imp-lx, .model.imp .imp-lp { font-size: 26px; text-anchor: middle; }
+.model.imp .imp-to { font-size: 34px; text-anchor: middle; }
+.hp-arrow { fill: none; stroke: #ea580c; stroke-width: 3; }
+.hp-ah { fill: #ea580c; }
+.hp-note { font-size: 14px; font-weight: 800; fill: #c2410c; }
