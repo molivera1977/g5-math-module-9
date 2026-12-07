@@ -2312,27 +2312,45 @@
      her sheet and no place or score is kept on this computer (Marcos 11/2: "teacher mode where
      she can go through it like a student"). Her bar at the bottom moves around the set. */
   let preview = false;
+  // Her bar goes in the order a student meets the set (Marcos 12/6: "it should go in perfect chronological order"):
+  // on the Warm Up, each lesson's example and each of its steps, then the question it teaches. A question keeps its
+  // number as its value ("0" = Question 1); a lesson screen is "L<question index>-<step>" (step 0 = the example).
+  let screens = [];
+  const previewScreens = set => SETS[set].flatMap((it, i) => {
+    const L = lessonAt(set, i), n = LESSONS.indexOf(L) + 1;
+    const lesson = L ? [{ v: `L${i}-0`, t: `📘 Lesson ${n} · example`, lesson: { at: i, k: 0 } },
+      ...L.steps.map((st, k) => ({ v: `L${i}-${k + 1}`, t: `📘 Lesson ${n} · step ${k + 1} of ${L.steps.length}`, lesson: { at: i, k: k + 1 } }))] : [];
+    return [...lesson, { v: String(i), t: `Question ${i + 1}`, q: i }];
+  });
   function tryAsStudent(set) {
     preview = true;
     state = { name: 'Teacher preview', set, idx: 0, results: {}, started: Date.now(), saveId: null, fu: null, fuNext: null };
-    $('#tb-jump').innerHTML = SETS[set].map((it, i) => `<option value="${i}">Question ${i + 1}</option>`).join('');
+    screens = previewScreens(set);
+    $('#tb-jump').innerHTML = screens.map(s => `<option value="${s.v}">${esc(s.t)}</option>`).join('');
     renderItem();
   }
+  // the screen showing: a lesson's example or step, else the question (a "Try one like it" stays with its question)
+  const screenNow = () => (state.lesson ? `L${state.lesson.at}-${state.lesson.k}`
+    : String(state.fu ? SETS[state.set].findIndex(x => x.id === state.fu.of) : state.idx));
   function syncTeachBar() {
     $('#teach-bar').hidden = !preview;
     document.body.classList.toggle('previewing', preview);
     if (!preview) return;
-    $('#tb-jump').value = String(state.idx);
-    $('#tb-prev').disabled = state.idx === 0;
-    $('#tb-next').disabled = state.idx + 1 >= SETS[state.set].length;
-    if (state.fu) $('#tb-jump').value = String(SETS[state.set].findIndex(x => x.id === state.fu.of));
+    const at = screens.findIndex(s => s.v === screenNow());
+    $('#tb-jump').selectedIndex = at;
+    $('#tb-prev').disabled = at <= 0;
+    $('#tb-next').disabled = at < 0 || at + 1 >= screens.length;
   }
-  function previewGo(i) {
-    if (!preview || !state || i < 0 || i >= SETS[state.set].length) return;
-    state.idx = i;
+  function previewGo(j) {
+    const s = screens[j];
+    if (!preview || !state || !s) return;
+    const at = s.lesson ? s.lesson.at : s.q;
+    state.idx = at;
     state.fu = null;
     state.fuNext = null;
-    state.lesson = null;
+    state.lesson = s.lesson ? { ...s.lesson } : null;
+    // the lessons before this screen count as seen, so the page's own Next goes on from here in the same order
+    state.lessonsSeen = LESSONS.filter(L => (s.lesson ? L.at < at : L.at <= at)).map(L => L.at);
     renderItem();
   }
   function leavePreview() {
@@ -2564,9 +2582,11 @@
   $('#t-try').addEventListener('click', () => show('try'));
   document.querySelectorAll('.try-btn').forEach(b => b.addEventListener('click', () => tryAsStudent(b.dataset.set)));
   $('#try-back').addEventListener('click', e => { e.preventDefault(); show('teacher'); });
-  $('#tb-prev').addEventListener('click', () => previewGo(state.idx - 1));
-  $('#tb-next').addEventListener('click', () => previewGo(state.idx + 1));
-  $('#tb-jump').addEventListener('change', e => { previewGo(Number(e.target.value)); e.target.blur(); });
+  // ◀ ▶ = one screen back or ahead from the one showing (the list is set when a screen opens, so after an answer
+  // ▶ goes to the next screen, never past it)
+  $('#tb-prev').addEventListener('click', () => previewGo($('#tb-jump').selectedIndex - 1));
+  $('#tb-next').addEventListener('click', () => previewGo($('#tb-jump').selectedIndex + 1));
+  $('#tb-jump').addEventListener('change', e => { previewGo(e.target.selectedIndex); e.target.blur(); });
   $('#tb-back').addEventListener('click', leavePreview);
   $('#t-slides').addEventListener('click', openSlides);
   $('#sl-step').addEventListener('click', slideForward);
